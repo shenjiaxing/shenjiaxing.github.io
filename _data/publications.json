@@ -115,7 +115,7 @@
           "pdf": "/pdf/2026/li2026adaptive.pdf",
           "priority": 0,
           "source_order": 6,
-          "bibtex": "@article{li2026adaptive,\n  title = {Adaptive Level-Aware Sketch for Efficient Traffic Measurement in Software Switches},\n  author = {Li, Fuliang and Guo, Kejun and Liu, Yuting and Shen*, Jiaxing and Wang, Xingwei and Cao, Jiannong},\n  journal = {IEEE Transactions on Computers},\n  year = {2026},\n  publisher = {IEEE},\n}"
+          "bibtex": "@article{li2026adaptive,\n  title = {Adaptive Level-Aware Sketch for Efficient Traffic Measurement in Software Switches},\n  author = {Li, Fuliang and Guo, Kejun and Liu, Yuting and Shen, Jiaxing and Wang, Xingwei and Cao, Jiannong},\n  journal = {IEEE Transactions on Computers},\n  year = {2026},\n  publisher = {IEEE},\n}"
         },
         {
           "id": "pub-guo2026unified",
@@ -157,7 +157,7 @@
           "pdf": "/pdf/2026/liaunified.pdf",
           "priority": 0,
           "source_order": 9,
-          "bibtex": "@article{li2026aunified,\n  title = {A Unified Configuration Framework for Heterogeneous Sketches},\n  author = {Li, Fuliang and Guo, Kejun and Liu, Yuting and Shen*, Jiaxing and Wang*, Xingwei and Cao, Jiannong},\n  journal = {IEEE Transactions on Networking},\n  year = {2026},\n  doi = {10.1109/TON.2026.3695163},\n}"
+          "bibtex": "@article{li2026aunified,\n  title = {A Unified Configuration Framework for Heterogeneous Sketches},\n  author = {Li, Fuliang and Guo, Kejun and Liu, Yuting and Shen, Jiaxing and Wang, Xingwei and Cao, Jiannong},\n  journal = {IEEE Transactions on Networking},\n  year = {2026},\n  doi = {10.1109/TON.2026.3695163},\n}"
         },
         {
           "id": "pub-chen2026density",
@@ -236,12 +236,12 @@
           "ccf": "CCF-A",
           "jcr": "",
           "award": "",
-          "doi": "10.1145/3774904.3793048",
-          "url": "https://doi.org/10.1145/3774904.3793048",
+          "doi": "",
+          "url": "https://scholars.ln.edu.hk/en/publications/the-chatbot-knows-its-you-dialogue-attribution-in-unauthenticated/",
           "pdf": "/pdf/2026/wangchatbot.pdf",
           "priority": 0,
           "source_order": 13,
-          "bibtex": "@inproceedings{wangchatbot26,\n  title = {The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions},\n  author = {Wang, Wenxuan and Liu, Zirui and Kou, Haoxuan and Liu, Xuefeng and Shen*, Jiaxing},\n  booktitle = {The Web Conference (WWW)},\n  year = {2026},\n  pages = {8797--8807},\n  doi = {10.1145/3774904.3793048},\n  url = {https://doi.org/10.1145/3774904.3793048},\n}"
+          "bibtex": "@inproceedings{wangchatbot26,\n  title = {The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions},\n  author = {Wang, Wenxuan and Liu, Zirui and Kou, Haoxuan and Liu, Xuefeng and Shen, Jiaxing},\n  booktitle = {The Web Conference (WWW)},\n  year = {2026},\n  pages = {8797--8807},\n  url = {https://scholars.ln.edu.hk/en/publications/the-chatbot-knows-its-you-dialogue-attribution-in-unauthenticated/},\n}"
         },
         {
           "id": "pub-shen2026datasparsity",
@@ -262,7 +262,7 @@
           "pdf": "",
           "priority": 1,
           "source_order": 1,
-          "bibtex": "@article{shen2026datasparsity,\n  title = {Data sparsity in pervasive computing and human–machine interaction: a survey of sources, structures, and remedies},\n  author = {Shen, Yifei and Liu, Yuanjun and Dong, Chengzu and Pal, Shantanu and Yang, Yu and Shen*, Jiaxing},\n  journal = {CCF Transactions on Pervasive Computing and Interaction},\n  year = {2026},\n  publisher = {Springer},\n  doi = {10.1007/s42486-026-00277-5},\n  url = {https://doi.org/10.1007/s42486-026-00277-5},\n}"
+          "bibtex": "@article{shen2026datasparsity,\n  title = {Data sparsity in pervasive computing and human–machine interaction: a survey of sources, structures, and remedies},\n  author = {Shen, Yifei and Liu, Yuanjun and Dong, Chengzu and Pal, Shantanu and Yang, Yu and Shen, Jiaxing},\n  journal = {CCF Transactions on Pervasive Computing and Interaction},\n  year = {2026},\n  publisher = {Springer},\n  doi = {10.1007/s42486-026-00277-5},\n  url = {https://doi.org/10.1007/s42486-026-00277-5},\n}"
         },
         {
           "id": "pub-wang2026boyuesql",
@@ -304,7 +304,7 @@
           "pdf": "",
           "priority": 1,
           "source_order": 7,
-          "bibtex": "@inproceedings{li2026cpnetwork,\n  title = {CP-Network: Content-Preserving Style Transfer for Diverse Medical Images with Dynamic Weights},\n  author = {Li, Wei and Tao, Pingping and Jin, Kai and Yang, Hui and Wang, Yinghui and Qiang, Jipeng and Shen*, Jiaxing},\n  booktitle = {IEEE International Conference on Data Mining (ICDM)},\n  year = {2026},\n}"
+          "bibtex": "@inproceedings{li2026cpnetwork,\n  title = {CP-Network: Content-Preserving Style Transfer for Diverse Medical Images with Dynamic Weights},\n  author = {Li, Wei and Tao, Pingping and Jin, Kai and Yang, Hui and Wang, Yinghui and Qiang, Jipeng and Shen, Jiaxing},\n  booktitle = {IEEE International Conference on Data Mining (ICDM)},\n  year = {2026},\n}"
         },
         {
           "id": "pub-chen2026backdoor",
@@ -325,7 +325,7 @@
           "pdf": "/pdf/2026/chenbackdoor.pdf",
           "priority": 1,
           "source_order": 8,
-          "bibtex": "@article{chen2026backdoor,\n  title = {Backdoor Watermarking for Continuous Prompt Learning Models in Industrial Systems},\n  author = {Chen, Kongyang and Pang, Chuwen and Wang, Xiaolin and Liang*, Tiancai and Shen*, Jiaxing},\n  journal = {ACM Transactions on Autonomous and Adaptive Systems},\n  year = {2026},\n}"
+          "bibtex": "@article{chen2026backdoor,\n  title = {Backdoor Watermarking for Continuous Prompt Learning Models in Industrial Systems},\n  author = {Chen, Kongyang and Pang, Chuwen and Wang, Xiaolin and Liang, Tiancai and Shen, Jiaxing},\n  journal = {ACM Transactions on Autonomous and Adaptive Systems},\n  year = {2026},\n}"
         },
         {
           "id": "pub-Zuo2026autorepairbench",
@@ -346,7 +346,7 @@
           "pdf": "/pdf/2026/zuo2026autorepairbench.pdf",
           "priority": 1,
           "source_order": 8,
-          "bibtex": "@inproceedings{Zuo2026autorepairbench,\n  title = {AutoRepairBench: Benchmarking Long-Tailed, Safety-Critical Automotive Repair Reasoning},\n  author = {Zuo, Chenyu and Zhou, Xuecheng and Chen, Yongqi and Xue, Lei and Jiang, Shan and Shen*, Jiaxing and Dong, Chengzu},\n  booktitle = {ACM International Conference on Information and Knowledge Management (CIKM)},\n  year = {2026},\n}"
+          "bibtex": "@inproceedings{Zuo2026autorepairbench,\n  title = {AutoRepairBench: Benchmarking Long-Tailed, Safety-Critical Automotive Repair Reasoning},\n  author = {Zuo, Chenyu and Zhou, Xuecheng and Chen, Yongqi and Xue, Lei and Jiang, Shan and Shen, Jiaxing and Dong, Chengzu},\n  booktitle = {ACM International Conference on Information and Knowledge Management (CIKM)},\n  year = {2026},\n}"
         },
         {
           "id": "pub-liuchatgosen26",
@@ -451,7 +451,7 @@
           "pdf": "/pdf/2026/lipreconfig.pdf",
           "priority": 2,
           "source_order": 13,
-          "bibtex": "@article{lipreconfig,\n  title = {PreConfig: A Unified Language Model Framework for Network Configuration Automation},\n  author = {Li, Fuliang and Liang, Bocheng and Lang, Haozhi and Zhang, Jiajie and Shen*, Jiaxing and Gao*, Chengxi and Wang*, Xingwei},\n  journal = {IEEE Transactions on Cognitive Communications and Networking},\n  year = {2026},\n  volume = {12},\n  pages = {6320--6330},\n  publisher = {IEEE},\n  doi = {10.1109/TCCN.2026.3662678},\n  url = {https://doi.org/10.1109/TCCN.2026.3662678},\n}"
+          "bibtex": "@article{lipreconfig,\n  title = {PreConfig: A Unified Language Model Framework for Network Configuration Automation},\n  author = {Li, Fuliang and Liang, Bocheng and Lang, Haozhi and Zhang, Jiajie and Shen, Jiaxing and Gao, Chengxi and Wang, Xingwei},\n  journal = {IEEE Transactions on Cognitive Communications and Networking},\n  year = {2026},\n  volume = {12},\n  pages = {6320--6330},\n  publisher = {IEEE},\n  doi = {10.1109/TCCN.2026.3662678},\n  url = {https://doi.org/10.1109/TCCN.2026.3662678},\n}"
         },
         {
           "id": "pub-gu2026pdbdialogue",
@@ -472,7 +472,7 @@
           "pdf": "",
           "priority": 3,
           "source_order": 1,
-          "bibtex": "@inproceedings{gu2026pdbdialogue,\n  title = {PDB-Dialogue: A Scalable Benchmark for Personality Recognition in Multi-turn Dialogue},\n  author = {Gu*, Jialin and Zhou*, Bojian and Shen*, Jiaxing and Dong, Chengzu and Li, Zongxi and Yu, Lisha},\n  booktitle = {International Conference on Behavioural and Social Computing (BESC)},\n  year = {2026},\n  pages = {333--349},\n  publisher = {Springer},\n  doi = {10.1007/978-981-92-6913-6_21},\n  url = {https://doi.org/10.1007/978-981-92-6913-6_21},\n}"
+          "bibtex": "@inproceedings{gu2026pdbdialogue,\n  title = {PDB-Dialogue: A Scalable Benchmark for Personality Recognition in Multi-turn Dialogue},\n  author = {Gu, Jialin and Zhou, Bojian and Shen, Jiaxing and Dong, Chengzu and Li, Zongxi and Yu, Lisha},\n  booktitle = {International Conference on Behavioural and Social Computing (BESC)},\n  year = {2026},\n  pages = {333--349},\n  publisher = {Springer},\n  doi = {10.1007/978-981-92-6913-6_21},\n  url = {https://doi.org/10.1007/978-981-92-6913-6_21},\n}"
         },
         {
           "id": "pub-zhou2026imagedepth",
@@ -514,7 +514,7 @@
           "pdf": "",
           "priority": 3,
           "source_order": 2,
-          "bibtex": "@inproceedings{li2026qaq,\n  title = {QAQ: Query-Adaptive Quantization for Large Language Model Inference},\n  author = {Li, Shuxing and Li, Shaowei and Li, Tuchao and Chen, Zhaoyang and Yang, Yu and Shen*, Jiaxing},\n  booktitle = {Asia-Pacific Web and Web-Age Information Management Joint International Conference on Web and Big Data (APWeb–WAIM)},\n  year = {2026},\n  pages = {463--477},\n  publisher = {Springer},\n  doi = {10.1007/978-981-92-5693-8_29},\n  url = {https://doi.org/10.1007/978-981-92-5693-8_29},\n}"
+          "bibtex": "@inproceedings{li2026qaq,\n  title = {QAQ: Query-Adaptive Quantization for Large Language Model Inference},\n  author = {Li, Shuxing and Li, Shaowei and Li, Tuchao and Chen, Zhaoyang and Yang, Yu and Shen, Jiaxing},\n  booktitle = {Asia-Pacific Web and Web-Age Information Management Joint International Conference on Web and Big Data (APWeb–WAIM)},\n  year = {2026},\n  pages = {463--477},\n  publisher = {Springer},\n  doi = {10.1007/978-981-92-5693-8_29},\n  url = {https://doi.org/10.1007/978-981-92-5693-8_29},\n}"
         },
         {
           "id": "pub-jiang2026federatedllm",
@@ -535,15 +535,15 @@
           "pdf": "",
           "priority": 3,
           "source_order": 5,
-          "bibtex": "@article{jiang2026federatedllm,\n  title = {When Federated Learning Meets Large Language Models: Taxonomy, Challenges, and Opportunities},\n  author = {Jiang, Shan and You, Wenxin and Zhang, Haoran and Xuan*, Shichang and Shen, Jiaxing},\n  journal = {Computers, Materials \\& Continua},\n  year = {2026},\n  volume = {88},\n  number = {2},\n  pages = {1--10},\n  publisher = {Tech Science Press},\n  doi = {10.32604/cmc.2026.079321},\n  url = {https://doi.org/10.32604/cmc.2026.079321},\n}"
+          "bibtex": "@article{jiang2026federatedllm,\n  title = {When Federated Learning Meets Large Language Models: Taxonomy, Challenges, and Opportunities},\n  author = {Jiang, Shan and You, Wenxin and Zhang, Haoran and Xuan, Shichang and Shen, Jiaxing},\n  journal = {Computers, Materials \\& Continua},\n  year = {2026},\n  volume = {88},\n  number = {2},\n  pages = {1--10},\n  publisher = {Tech Science Press},\n  doi = {10.32604/cmc.2026.079321},\n  url = {https://doi.org/10.32604/cmc.2026.079321},\n}"
         },
         {
           "id": "pub-kou2026pela",
           "key": "kou2026pela",
           "category": "conference",
           "title": "PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs",
-          "authors": "Haoxuan Kou, Zirui Liu, Wenxuan Wang, Jiaxing Shen*",
-          "authors_html": "Haoxuan Kou, Zirui Liu, Wenxuan Wang, <strong>Jiaxing Shen*</strong>",
+          "authors": "Haoxuan Kou, Wenxuan Wang, Zirui Liu, Jiaxing Shen*",
+          "authors_html": "Haoxuan Kou, Wenxuan Wang, Zirui Liu, <strong>Jiaxing Shen*</strong>",
           "venue": "Findings of Conference on Empirical Methods in Natural Language Processing (EMNLP)",
           "venue_short": "Findings of EMNLP",
           "year": 2026,
@@ -552,11 +552,11 @@
           "jcr": "",
           "award": "",
           "doi": "",
-          "url": "",
+          "url": "https://aclanthology.org/2026.findings-emnlp.795/",
           "pdf": "",
           "priority": 3,
           "source_order": 5,
-          "bibtex": "@inproceedings{kou2026pela,\n  title = {PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs},\n  author = {Kou, Haoxuan and Liu, Zirui and Wang, Wenxuan and Shen*, Jiaxing},\n  booktitle = {Findings of Conference on Empirical Methods in Natural Language Processing (EMNLP)},\n  year = {2026},\n}"
+          "bibtex": "@inproceedings{kou2026pela,\n  title = {PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs},\n  author = {Kou, Haoxuan and Wang, Wenxuan and Liu, Zirui and Shen, Jiaxing},\n  booktitle = {Findings of Conference on Empirical Methods in Natural Language Processing (EMNLP)},\n  year = {2026},\n  url = {https://aclanthology.org/2026.findings-emnlp.795/},\n}"
         },
         {
           "id": "pub-jiang2026decentralized",
@@ -793,7 +793,7 @@
           "pdf": "/pdf/2025/li2025mrm.pdf",
           "priority": 2,
           "source_order": 14,
-          "bibtex": "@article{li2025mrm,\n  title = {MRM: Improving Multihop Reasoning Capability for LLMs With Multistage QA Retrieval},\n  author = {Li, Wei and Zhang, Yanqing and Sun, Guifang and Ma, Chao and Qiang*, Jipeng and Shen*, Jiaxing},\n  journal = {IEEE Transactions on Emerging Topics in Computational Intelligence},\n  year = {2025},\n  volume = {10},\n  number = {2},\n  pages = {1700--1712},\n  publisher = {IEEE},\n  doi = {10.1109/TETCI.2025.3642285},\n  url = {https://doi.org/10.1109/TETCI.2025.3642285},\n}"
+          "bibtex": "@article{li2025mrm,\n  title = {MRM: Improving Multihop Reasoning Capability for LLMs With Multistage QA Retrieval},\n  author = {Li, Wei and Zhang, Yanqing and Sun, Guifang and Ma, Chao and Qiang, Jipeng and Shen, Jiaxing},\n  journal = {IEEE Transactions on Emerging Topics in Computational Intelligence},\n  year = {2025},\n  volume = {10},\n  number = {2},\n  pages = {1700--1712},\n  publisher = {IEEE},\n  doi = {10.1109/TETCI.2025.3642285},\n  url = {https://doi.org/10.1109/TETCI.2025.3642285},\n}"
         },
         {
           "id": "pub-chen2025optimizing",
@@ -856,7 +856,7 @@
           "pdf": "/pdf/2025/shen2025multiresolution.pdf",
           "priority": 2,
           "source_order": 19,
-          "bibtex": "@article{shen2025multiresolution,\n  title = {Multiresolution Taxi Demand Prediction: A Big Data Statistical and Zero-Inflated Spatiotemporal GNN Approach},\n  author = {Shen, Yifei and Shi, Wenlong and Shen*, Jiaxing and Wang, Hengzhi and Wu, Hanqing and Cao, Jiannong},\n  journal = {Big Data Mining and Analytics},\n  year = {2025},\n  volume = {9},\n  number = {1},\n  pages = {39--56},\n  doi = {10.26599/BDMA.2025.9020069},\n  url = {https://doi.org/10.26599/BDMA.2025.9020069},\n}"
+          "bibtex": "@article{shen2025multiresolution,\n  title = {Multiresolution Taxi Demand Prediction: A Big Data Statistical and Zero-Inflated Spatiotemporal GNN Approach},\n  author = {Shen, Yifei and Shi, Wenlong and Shen, Jiaxing and Wang, Hengzhi and Wu, Hanqing and Cao, Jiannong},\n  journal = {Big Data Mining and Analytics},\n  year = {2025},\n  volume = {9},\n  number = {1},\n  pages = {39--56},\n  doi = {10.26599/BDMA.2025.9020069},\n  url = {https://doi.org/10.26599/BDMA.2025.9020069},\n}"
         },
         {
           "id": "pub-zhong2025smsmo",
@@ -1051,7 +1051,28 @@
           "pdf": "/pdf/2024/wenpersonality2024.pdf",
           "priority": 0,
           "source_order": 27,
-          "bibtex": "@article{wenpersonality2024,\n  title = {Personality-affected Emotion Generation in Dialog Systems},\n  author = {Zhiyuan Wen and Jiannong Cao and Jiaxing Shen* and Ruosong Yang and Shuaiqi Liu and Maosong Sun},\n  journal = {ACM Transactions on Information Systems},\n  year = {2024},\n  volume = {42},\n  number = {5},\n  pages = {1--27},\n  doi = {10.1145/3655616},\n  url = {https://doi.org/10.1145/3655616},\n}"
+          "bibtex": "@article{wenpersonality2024,\n  title = {Personality-affected Emotion Generation in Dialog Systems},\n  author = {Zhiyuan Wen and Jiannong Cao and Jiaxing Shen and Ruosong Yang and Shuaiqi Liu and Maosong Sun},\n  journal = {ACM Transactions on Information Systems},\n  year = {2024},\n  volume = {42},\n  number = {5},\n  pages = {1--27},\n  doi = {10.1145/3655616},\n  url = {https://doi.org/10.1145/3655616},\n}"
+        },
+        {
+          "id": "pub-Effective2024",
+          "key": "Effective2024",
+          "category": "conference",
+          "title": "Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment",
+          "authors": "Fuliang Li, Kejun Guo, Jiaxing Shen, Xingwei Wang",
+          "authors_html": "Fuliang Li, Kejun Guo, <strong>Jiaxing Shen</strong>, Xingwei Wang",
+          "venue": "IEEE Conference on Computer Communications (INFOCOM)",
+          "venue_short": "IEEE INFOCOM",
+          "year": 2024,
+          "year_group": "2024",
+          "ccf": "CCF-A",
+          "jcr": "",
+          "award": "",
+          "doi": "10.1109/INFOCOM52122.2024.10621384",
+          "url": "https://doi.org/10.1109/INFOCOM52122.2024.10621384",
+          "pdf": "/pdf/effectiveli2023.pdf",
+          "priority": 0,
+          "source_order": 32,
+          "bibtex": "@inproceedings{Effective2024,\n  title = {Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment},\n  author = {Li, Fuliang and Guo, Kejun and Shen, Jiaxing and Wang, Xingwei},\n  booktitle = {IEEE Conference on Computer Communications (INFOCOM)},\n  year = {2024},\n  pages = {181--190},\n  doi = {10.1109/INFOCOM52122.2024.10621384},\n  url = {https://doi.org/10.1109/INFOCOM52122.2024.10621384},\n}"
         },
         {
           "id": "pub-zhu2024take",
@@ -1291,27 +1312,6 @@
           "bibtex": "@article{chen2023distributed,\n  title = {Distributed Semi-supervised Learning with Consensus Consistency on Edge Devices},\n  author = {Chen, Hao-Rui and Yang, Lei and Zhang, Xinglin and Shen, Jiaxing and Cao, Jiannong},\n  journal = {IEEE Transactions on Parallel and Distributed Systems},\n  year = {2023},\n  url = {https://doi.org/10.1109/TPDS.2023.3340707},\n}"
         },
         {
-          "id": "pub-Effective2023",
-          "key": "Effective2023",
-          "category": "conference",
-          "title": "Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment",
-          "authors": "Fuliang Li, Kejun Guo, Jiaxing Shen, Xingwei Wang",
-          "authors_html": "Fuliang Li, Kejun Guo, <strong>Jiaxing Shen</strong>, Xingwei Wang",
-          "venue": "IEEE Conference on Computer Communications (INFOCOM)",
-          "venue_short": "IEEE INFOCOM",
-          "year": 2023,
-          "year_group": "2023",
-          "ccf": "CCF-A",
-          "jcr": "",
-          "award": "",
-          "doi": "10.1109/INFOCOM53939.2023.10229078",
-          "url": "https://doi.org/10.1109/INFOCOM53939.2023.10229078",
-          "pdf": "/pdf/effectiveli2023.pdf",
-          "priority": 0,
-          "source_order": 32,
-          "bibtex": "@inproceedings{Effective2023,\n  title = {Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment},\n  author = {Li, Fuliang and Guo, Kejun and Shen, Jiaxing and Wang, Xingwei},\n  booktitle = {IEEE Conference on Computer Communications (INFOCOM)},\n  year = {2023},\n  doi = {10.1109/INFOCOM53939.2023.10229078},\n  url = {https://doi.org/10.1109/INFOCOM53939.2023.10229078},\n}"
-        },
-        {
           "id": "pub-Drones_2023",
           "key": "Drones_2023",
           "category": "journal",
@@ -1435,7 +1435,7 @@
           "pdf": "/pdf/2023_IOT_NetCR.pdf",
           "priority": 2,
           "source_order": 30,
-          "bibtex": "@article{10330570,\n  title = {NetCR: Knowledge Graph Based Recommendation Framework for Manual Network Configuration},\n  author = {Guo, Zhenbei and Li*, Fuliang and Shen*, Jiaxing and Wang*, Xingwei},\n  journal = {IEEE Internet of Things Journal},\n  year = {2023},\n  pages = {1-1},\n  doi = {10.1109/JIOT.2023.3337017},\n  url = {https://doi.org/10.1109/JIOT.2023.3337017},\n}"
+          "bibtex": "@article{10330570,\n  title = {NetCR: Knowledge Graph Based Recommendation Framework for Manual Network Configuration},\n  author = {Guo, Zhenbei and Li, Fuliang and Shen, Jiaxing and Wang, Xingwei},\n  journal = {IEEE Internet of Things Journal},\n  year = {2023},\n  pages = {1-1},\n  doi = {10.1109/JIOT.2023.3337017},\n  url = {https://doi.org/10.1109/JIOT.2023.3337017},\n}"
         },
         {
           "id": "pub-10327705",
@@ -1525,7 +1525,7 @@
           "pdf": "/pdf/wang2022hear.pdf",
           "priority": 0,
           "source_order": 36,
-          "bibtex": "@article{wang_2022,\n  title = {HearFire: Indoor Fire Detection via Inaudible Acoustic Sensing},\n  author = {Wang, Zheng and Wang, Yanwen and Tian, Mi and Shen*, Jiaxing},\n  journal = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},\n  year = {2022},\n  doi = {10.1145/3569500},\n  url = {https://doi.org/10.1145/3569500},\n}"
+          "bibtex": "@article{wang_2022,\n  title = {HearFire: Indoor Fire Detection via Inaudible Acoustic Sensing},\n  author = {Wang, Zheng and Wang, Yanwen and Tian, Mi and Shen, Jiaxing},\n  journal = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies},\n  year = {2022},\n  doi = {10.1145/3569500},\n  url = {https://doi.org/10.1145/3569500},\n}"
         },
         {
           "id": "pub-miao2022",
@@ -1546,7 +1546,7 @@
           "pdf": "/pdf/miao2022.pdf",
           "priority": 0,
           "source_order": 40,
-          "bibtex": "@article{miao2022,\n  title = {MBA-STNet: Bayes-enhanced Discriminative Multi-task Learning for Flow Prediction},\n  author = {Miao*, Hao and Shen*, Jiaxing and Cao, Jiannong and Xia, Jiangnan and Wang, Senzhang},\n  journal = {IEEE Transactions on Knowledge and Data Engineering},\n  year = {2022},\n  url = {https://doi.org/10.1109/TKDE.2022.3179781},\n}"
+          "bibtex": "@article{miao2022,\n  title = {MBA-STNet: Bayes-enhanced Discriminative Multi-task Learning for Flow Prediction},\n  author = {Miao, Hao and Shen, Jiaxing and Cao, Jiannong and Xia, Jiangnan and Wang, Senzhang},\n  journal = {IEEE Transactions on Knowledge and Data Engineering},\n  year = {2022},\n  url = {https://doi.org/10.1109/TKDE.2022.3179781},\n}"
         },
         {
           "id": "pub-ruosong_2021",
@@ -1567,7 +1567,7 @@
           "pdf": "/pdf/ruosong_2021.pdf",
           "priority": 1,
           "source_order": 42,
-          "bibtex": "@article{ruosong_2021,\n  title = {Automated Post Scoring: Evaluating Posts with Topics and Quoted Posts in Online Forum},\n  author = {Yang, Ruosong and Cao, Jiannong and Wen, Zhiyuan and Shen*, Jiaxing},\n  journal = {World Wide Web},\n  year = {2022},\n  doi = {10.1007/s11280-022-01005-6},\n  url = {https://doi.org/10.1007/s11280-022-01005-6},\n}"
+          "bibtex": "@article{ruosong_2021,\n  title = {Automated Post Scoring: Evaluating Posts with Topics and Quoted Posts in Online Forum},\n  author = {Yang, Ruosong and Cao, Jiannong and Wen, Zhiyuan and Shen, Jiaxing},\n  journal = {World Wide Web},\n  year = {2022},\n  doi = {10.1007/s11280-022-01005-6},\n  url = {https://doi.org/10.1007/s11280-022-01005-6},\n}"
         },
         {
           "id": "pub-chen2022modeling",
@@ -1609,7 +1609,7 @@
           "pdf": "/pdf/LI2022107191.pdf",
           "priority": 2,
           "source_order": 39,
-          "bibtex": "@article{LI2022107191,\n  title = {A Novel Approach for the 3D Localization of Branch Picking Points based on Deep Learning Applied to Longan Harvesting UAVs},\n  author = {Denghui, Li and Xiaoxuan, Sun and Shengping, Lv and Hamza, Elkhouchlaa and Yuhang, Jia and Zhongwei, Yao and Peiyi, Lin and Haobo, Zhou and Zhengqi, Zhou and Shen*, Jiaxing and Jun*, Li},\n  journal = {Computers and Electronics in Agriculture},\n  year = {2022},\n  volume = {199},\n  pages = {107191},\n  doi = {10.1016/j.compag.2022.107191},\n  url = {https://www.sciencedirect.com/science/article/pii/S0168169922005087},\n}"
+          "bibtex": "@article{LI2022107191,\n  title = {A Novel Approach for the 3D Localization of Branch Picking Points based on Deep Learning Applied to Longan Harvesting UAVs},\n  author = {Denghui, Li and Xiaoxuan, Sun and Shengping, Lv and Hamza, Elkhouchlaa and Yuhang, Jia and Zhongwei, Yao and Peiyi, Lin and Haobo, Zhou and Zhengqi, Zhou and Shen, Jiaxing and Jun, Li},\n  journal = {Computers and Electronics in Agriculture},\n  year = {2022},\n  volume = {199},\n  pages = {107191},\n  doi = {10.1016/j.compag.2022.107191},\n  url = {https://www.sciencedirect.com/science/article/pii/S0168169922005087},\n}"
         },
         {
           "id": "pub-dan2022",
@@ -1630,7 +1630,7 @@
           "pdf": "/pdf/dan2022.pdf",
           "priority": 2,
           "source_order": 41,
-          "bibtex": "@article{dan2022,\n  title = {An Agnostic and Efficient Approach to Identifying Features from Execution Traces},\n  author = {Li, Chun-Tung and Cao, Jiannong and Ma*, Chao and Shen*, Jiaxing and Wong, Ka Ho},\n  journal = {Knowledge-Based Systems},\n  year = {2022},\n  doi = {10.1016/j.knosys.2022.108988},\n  url = {https://doi.org/10.1016/j.knosys.2022.108988},\n}"
+          "bibtex": "@article{dan2022,\n  title = {An Agnostic and Efficient Approach to Identifying Features from Execution Traces},\n  author = {Li, Chun-Tung and Cao, Jiannong and Ma, Chao and Shen, Jiaxing and Wong, Ka Ho},\n  journal = {Knowledge-Based Systems},\n  year = {2022},\n  doi = {10.1016/j.knosys.2022.108988},\n  url = {https://doi.org/10.1016/j.knosys.2022.108988},\n}"
         },
         {
           "id": "pub-DSPBooster",
@@ -1747,9 +1747,9 @@
           "id": "pub-jiaxing2021user_",
           "key": "jiaxing2021user_",
           "category": "conference",
-          "title": "User profiling based on nonlinguistic audio data",
-          "authors": "Jiaxing Shen, Jiannong Cao, Oren Lederman, Shaojie Tang, Alex “Sandy” Pentland",
-          "authors_html": "<strong>Jiaxing Shen</strong>, Jiannong Cao, Oren Lederman, Shaojie Tang, Alex “Sandy” Pentland",
+          "title": "User Profiling Based on Nonlinguistic Audio Data",
+          "authors": "Jiaxing Shen, Oren Lederman, Jiannong Cao, Shaojie Tang, Alex “Sandy” Pentland",
+          "authors_html": "<strong>Jiaxing Shen</strong>, Oren Lederman, Jiannong Cao, Shaojie Tang, Alex “Sandy” Pentland",
           "venue": "IEEE International Conference on Data Engineering (ICDE Poster)",
           "venue_short": "IEEE ICDE",
           "year": 2021,
@@ -1759,10 +1759,10 @@
           "award": "",
           "doi": "10.1109/ICDE51399.2021.00241",
           "url": "https://doi.org/10.1109/ICDE51399.2021.00241",
-          "pdf": "/pdf/shen_user_2022.pdf",
+          "pdf": "",
           "priority": 3,
           "source_order": 45,
-          "bibtex": "@inproceedings{jiaxing2021user_,\n  title = {User profiling based on nonlinguistic audio data},\n  author = {Shen, Jiaxing and Cao, Jiannong and Lederman, Oren and Tang, Shaojie and Pentland, Alex “Sandy”},\n  booktitle = {IEEE International Conference on Data Engineering (ICDE Poster)},\n  year = {2021},\n  pages = {2303--2308},\n  doi = {10.1109/ICDE51399.2021.00241},\n  url = {https://doi.org/10.1109/ICDE51399.2021.00241},\n}"
+          "bibtex": "@inproceedings{jiaxing2021user_,\n  title = {User Profiling Based on Nonlinguistic Audio Data},\n  author = {Shen, Jiaxing and Lederman, Oren and Cao, Jiannong and Tang, Shaojie and Pentland, Alex “Sandy”},\n  booktitle = {IEEE International Conference on Data Engineering (ICDE Poster)},\n  year = {2021},\n  pages = {2303--2308},\n  doi = {10.1109/ICDE51399.2021.00241},\n  url = {https://doi.org/10.1109/ICDE51399.2021.00241},\n}"
         }
       ]
     },
@@ -1900,7 +1900,7 @@
           "pdf": "/pdf/shen_dual_2020.pdf",
           "priority": 2,
           "source_order": 47,
-          "bibtex": "@article{shen_dual_2020,\n  title = {Dual Memory Network Model for Sentiment Analysis of Review Text},\n  author = {Shen*, Jiaxing and Ma*, Mingyu Derek and Xiang, Rong and Lu, Qin and Vallejos, Elvira Perez and Xu, Ge and Huang, Chu-Ren and Long, Yunfei},\n  journal = {Knowledge-Based Systems},\n  year = {2019},\n  volume = {188},\n  pages = {105004},\n  doi = {10.1016/j.knosys.2019.105004},\n  url = {https://linkinghub.elsevier.com/retrieve/pii/S0950705119304198},\n}"
+          "bibtex": "@article{shen_dual_2020,\n  title = {Dual Memory Network Model for Sentiment Analysis of Review Text},\n  author = {Shen, Jiaxing and Ma, Mingyu Derek and Xiang, Rong and Lu, Qin and Vallejos, Elvira Perez and Xu, Ge and Huang, Chu-Ren and Long, Yunfei},\n  journal = {Knowledge-Based Systems},\n  year = {2019},\n  volume = {188},\n  pages = {105004},\n  doi = {10.1016/j.knosys.2019.105004},\n  url = {https://linkinghub.elsevier.com/retrieve/pii/S0950705119304198},\n}"
         },
         {
           "id": "pub-shen2019data_b",

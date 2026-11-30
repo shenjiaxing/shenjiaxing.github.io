@@ -53,13 +53,13 @@ author_profile: true
         <span class="pill pill--award">日內瓦及香港金獎</span>
       </div>
       <h3 class="featured-paper__title">
-        <a href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions</a>
+        <a href="{{ '/pdf/2026/wangchatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions</a>
       </h3>
       <p class="featured-paper__authors">Wenxuan Wang, Zirui Liu, Haoxuan Kou, Xuefeng Liu, <strong>Jiaxing Shen*</strong></p>
     </div>
     <div class="featured-paper__actions">
       <a class="action-link" href="{{ '/pdf/2026/wangchatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
-      <a class="action-link" href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">DOI</a>
+      <a class="action-link" href="https://scholars.ln.edu.hk/en/publications/the-chatbot-knows-its-you-dialogue-attribution-in-unauthenticated/" target="_blank" rel="noopener noreferrer">機構記錄</a>
     </div>
   </article>
 
@@ -120,11 +120,12 @@ author_profile: true
         <span class="pill pill--venue">Findings of EMNLP '26</span>
       </div>
       <h3 class="featured-paper__title">
-        <a href="{{ '/zh/publications#pub-kou2026pela' | relative_url }}">PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs</a>
+        <a href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs</a>
       </h3>
-      <p class="featured-paper__authors">Haoxuan Kou, Zirui Liu, Wenxuan Wang, <strong>Jiaxing Shen*</strong></p>
+      <p class="featured-paper__authors">Haoxuan Kou, Wenxuan Wang, Zirui Liu, <strong>Jiaxing Shen*</strong></p>
     </div>
     <div class="featured-paper__actions">
+      <a class="action-link" href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">論文</a>
       <a class="action-link" href="{{ '/zh/publications#pub-kou2026pela' | relative_url }}">詳情</a>
     </div>
   </article>

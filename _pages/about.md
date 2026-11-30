@@ -52,13 +52,13 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
         <span class="pill pill--award">Geneva &amp; HK Gold</span>
       </div>
       <h3 class="featured-paper__title">
-        <a href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions</a>
+        <a href="{{ '/pdf/2026/wangchatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions</a>
       </h3>
       <p class="featured-paper__authors">Wenxuan Wang, Zirui Liu, Haoxuan Kou, Xuefeng Liu, <strong>Jiaxing Shen*</strong></p>
     </div>
     <div class="featured-paper__actions">
       <a class="action-link" href="{{ '/pdf/2026/wangchatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
-      <a class="action-link" href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">DOI</a>
+      <a class="action-link" href="https://scholars.ln.edu.hk/en/publications/the-chatbot-knows-its-you-dialogue-attribution-in-unauthenticated/" target="_blank" rel="noopener noreferrer">Record</a>
     </div>
   </article>
 
@@ -119,11 +119,12 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
         <span class="pill pill--venue">Findings of EMNLP '26</span>
       </div>
       <h3 class="featured-paper__title">
-        <a href="{{ '/publications#pub-kou2026pela' | relative_url }}">PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs</a>
+        <a href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs</a>
       </h3>
-      <p class="featured-paper__authors">Haoxuan Kou, Zirui Liu, Wenxuan Wang, <strong>Jiaxing Shen*</strong></p>
+      <p class="featured-paper__authors">Haoxuan Kou, Wenxuan Wang, Zirui Liu, <strong>Jiaxing Shen*</strong></p>
     </div>
     <div class="featured-paper__actions">
+      <a class="action-link" href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">Paper</a>
       <a class="action-link" href="{{ '/publications#pub-kou2026pela' | relative_url }}">Details</a>
     </div>
   </article>

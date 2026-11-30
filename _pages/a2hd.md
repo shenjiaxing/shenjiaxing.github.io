@@ -87,7 +87,7 @@ author_profile: true
 
   <div class="a2hd-system-card">
     <div class="a2hd-system-card__head">
-      <a class="a2hd-system-card__name" href="{{ '/publications#pub-kou2026pela' | relative_url }}">PeLA</a>
+      <a class="a2hd-system-card__name" href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">PeLA</a>
       <span class="pill pill--venue">EMNLP '26</span>
     </div>
     <p class="a2hd-system-card__desc">Prompt-enhanced logit adaptation for lightweight, transferable personality-trait steering in large language models.</p>

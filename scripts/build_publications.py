@@ -146,6 +146,10 @@ def build_clean_bibtex(etype: str, key: str, fields: dict) -> str:
             continue
         if k == "doi":
             val = normalize_doi(val)
+        elif k == "author":
+            val = re.sub(r"\*", "", val)
+            val = re.sub(r"\s+,", ",", val)
+            val = re.sub(r"\s{2,}", " ", val).strip()
         if bib_type == "inproceedings" and k == "journal":
             lines.append(f"  booktitle = {{{val}}},")
         else:

@@ -88,7 +88,7 @@ author_profile: true
 
   <div class="a2hd-system-card">
     <div class="a2hd-system-card__head">
-      <a class="a2hd-system-card__name" href="{{ '/zh/publications#pub-kou2026pela' | relative_url }}">PeLA</a>
+      <a class="a2hd-system-card__name" href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">PeLA</a>
       <span class="pill pill--venue">EMNLP '26</span>
     </div>
     <p class="a2hd-system-card__desc">基於提示增強 Logit 適配的大語言模型輕量級可遷移人格引導方法。</p>
