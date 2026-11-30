@@ -1,5 +1,6 @@
 ---
 permalink: /service
+alt_url: /zh/service
 title: "Academic Service"
 excerpt: "Academic leadership, editorial roles, conference organization, technical program committees, and journal reviewing by Dr. Jiaxing Shen."
 author_profile: true

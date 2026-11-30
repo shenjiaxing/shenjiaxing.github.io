@@ -1,25 +1,41 @@
+{% assign is_zh = false %}
+{% if page.lang == 'zh-Hant' %}
+  {% assign is_zh = true %}
+{% endif %}
 {% assign current_url = page.url | replace: '/index.html', '/' | replace: '.html', '' %}
+{% if is_zh %}
+  {% assign nav_items = site.data.navigation.zh %}
+  {% assign home_url = '/zh/' %}
+  {% assign brand_label = '沈家星' %}
+  {% assign switch_url = page.alt_url | default: '/' %}
+  {% assign switch_label = 'EN' %}
+  {% assign switch_aria = 'Switch to English' %}
+  {% assign theme_aria = '切換夜間模式' %}
+  {% assign nav_toggle_aria = '展開導覽選單' %}
+{% else %}
+  {% assign nav_items = site.data.navigation.main %}
+  {% assign home_url = '/' %}
+  {% assign brand_label = site.title %}
+  {% assign switch_url = page.alt_url | default: '/zh/' %}
+  {% assign switch_label = '中文' %}
+  {% assign switch_aria = '切換至中文版' %}
+  {% assign theme_aria = 'Toggle night mode' %}
+  {% assign nav_toggle_aria = 'Toggle navigation' %}
+{% endif %}
+
 <header class="site-header" role="banner">
   <div class="site-header__inner">
-    <a class="site-brand" href="{{ '/' | relative_url }}">
+    <a class="site-brand" href="{{ home_url | relative_url }}">
       <img class="site-brand__icon" src="{{ '/images/a2hd-icon.png' | relative_url }}" alt="" width="28" height="28">
-      <span class="site-brand__name">{{ site.title }}</span>
+      <span class="site-brand__name">{{ brand_label }}</span>
     </a>
 
-    <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-primary-nav" aria-label="Toggle navigation">
-      <span class="site-nav-toggle__bar"></span>
-      <span class="site-nav-toggle__bar"></span>
-      <span class="site-nav-toggle__bar"></span>
-    </button>
-
-    <nav id="site-primary-nav" class="site-nav" aria-label="Primary navigation">
+    <nav id="site-primary-nav" class="site-nav" aria-label="{% if is_zh %}主導覽{% else %}Primary navigation{% endif %}">
       <ul class="site-nav__list">
-        {% for link in site.data.navigation.main %}
+        {% for link in nav_items %}
           {% assign link_norm = link.url | replace: '.html', '' %}
           {% assign is_active = false %}
-          {% if link_norm == '/' and current_url == '/' %}
-            {% assign is_active = true %}
-          {% elsif link_norm != '/' and current_url == link_norm %}
+          {% if link_norm == current_url %}
             {% assign is_active = true %}
           {% endif %}
           <li class="site-nav__item{% if link.cta %} site-nav__item--cta{% endif %}">
@@ -32,5 +48,22 @@
         {% endfor %}
       </ul>
     </nav>
+
+    <div class="site-header__controls">
+      <a class="header-util-btn" href="{{ switch_url | relative_url }}" aria-label="{{ switch_aria }}" lang="{% if is_zh %}en{% else %}zh-Hant{% endif %}">
+        {{ switch_label }}
+      </a>
+
+      <button type="button" class="header-util-btn theme-toggle" aria-label="{{ theme_aria }}" aria-pressed="false" title="{{ theme_aria }}">
+        <i class="fas fa-moon theme-toggle__icon-moon" aria-hidden="true"></i>
+        <i class="fas fa-sun theme-toggle__icon-sun" aria-hidden="true"></i>
+      </button>
+
+      <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-primary-nav" aria-label="{{ nav_toggle_aria }}">
+        <span class="site-nav-toggle__bar"></span>
+        <span class="site-nav-toggle__bar"></span>
+        <span class="site-nav-toggle__bar"></span>
+      </button>
+    </div>
   </div>
 </header>

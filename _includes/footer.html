@@ -1,16 +1,34 @@
+{% assign is_zh = false %}
+{% if page.lang == 'zh-Hant' %}
+  {% assign is_zh = true %}
+{% endif %}
 <footer class="site-footer" role="contentinfo">
   <div class="site-footer__inner">
     <div class="site-footer__brand">
-      <strong>{{ site.author.name }}</strong> · Adaptive AI &amp; Human Dynamics (A2HD) Lab
-      <span class="site-footer__sep" aria-hidden="true">·</span>
-      Division of Artificial Intelligence, School of Data Science, Lingnan University
+      {% if is_zh %}
+        <strong>沈家星</strong> · 智動實驗室（A2HD Lab）
+        <span class="site-footer__sep" aria-hidden="true">·</span>
+        香港嶺南大學數據科學學院人工智能學部
+      {% else %}
+        <strong>{{ site.author.name }}</strong> · Adaptive AI &amp; Human Dynamics (A2HD) Lab
+        <span class="site-footer__sep" aria-hidden="true">·</span>
+        Division of Artificial Intelligence, School of Data Science, Lingnan University
+      {% endif %}
     </div>
-    <nav class="site-footer__links" aria-label="Footer links">
-      <a href="{{ '/a2hd' | relative_url }}">A2HD Lab</a>
-      <a href="{{ '/publications' | relative_url }}">Publications</a>
-      <a href="{{ '/projects' | relative_url }}">Projects</a>
-      <a href="{{ '/rpgadmission' | relative_url }}">Join Us</a>
-      <a href="mailto:{{ site.author.email }}">Email</a>
+    <nav class="site-footer__links" aria-label="{% if is_zh %}頁尾連結{% else %}Footer links{% endif %}">
+      {% if is_zh %}
+        <a href="{{ '/zh/a2hd' | relative_url }}">智動實驗室</a>
+        <a href="{{ '/zh/publications' | relative_url }}">論文發表</a>
+        <a href="{{ '/zh/projects' | relative_url }}">科研項目</a>
+        <a href="{{ '/zh/rpgadmission' | relative_url }}">加入我們</a>
+        <a href="mailto:{{ site.author.email }}">電郵</a>
+      {% else %}
+        <a href="{{ '/a2hd' | relative_url }}">A2HD Lab</a>
+        <a href="{{ '/publications' | relative_url }}">Publications</a>
+        <a href="{{ '/projects' | relative_url }}">Projects</a>
+        <a href="{{ '/rpgadmission' | relative_url }}">Join Us</a>
+        <a href="mailto:{{ site.author.email }}">Email</a>
+      {% endif %}
     </nav>
   </div>
 </footer>

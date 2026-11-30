@@ -1,5 +1,6 @@
 ---
 permalink: /rpgadmission
+alt_url: /zh/rpgadmission
 title: "Join the A2HD Lab"
 excerpt: "PhD and postdoctoral opportunities in human-centred AI, adaptive intelligence, and trustworthy LLMs at Lingnan University."
 author_profile: true

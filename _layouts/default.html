@@ -3,7 +3,7 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{{ page.lang | default: 'en' }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -15,7 +15,7 @@ layout: compress
 
     <div id="main" class="site-shell" role="main">
       {% if page.author_profile != false %}
-        <aside class="site-sidebar" aria-label="Researcher profile">
+        <aside class="site-sidebar" aria-label="{% if page.lang == 'zh-Hant' %}學者簡介{% else %}Researcher profile{% endif %}">
           {% include sidebar.html %}
         </aside>
       {% endif %}

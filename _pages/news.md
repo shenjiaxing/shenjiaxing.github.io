@@ -1,5 +1,6 @@
 ---
 permalink: /news
+alt_url: /zh/news
 title: "News"
 excerpt: "Latest news, paper acceptances, grants, and awards from Dr. Jiaxing Shen and the A2HD Lab."
 author_profile: true

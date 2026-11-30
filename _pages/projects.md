@@ -1,5 +1,6 @@
 ---
 permalink: /projects
+alt_url: /zh/projects
 title: "Projects & Funding"
 excerpt: "Funded research projects and grants led by Dr. Jiaxing Shen across RGC, UGC, industry collaborations, and Lingnan University."
 author_profile: true

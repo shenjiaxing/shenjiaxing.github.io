@@ -1,5 +1,6 @@
 ---
 permalink: /teaching
+alt_url: /zh/teaching
 title: "Teaching"
 excerpt: "Courses taught, curriculum leadership, and teaching excellence awards of Dr. Jiaxing Shen at Lingnan University and PolyU."
 author_profile: true

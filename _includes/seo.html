@@ -1,14 +1,26 @@
 <!-- begin SEO -->
+{% assign is_zh = false %}
+{% if page.lang == 'zh-Hant' %}
+  {% assign is_zh = true %}
+{% endif %}
 {% assign seo_url = site.url | default: site.github.url | default: '' %}
 {% assign canonical_path = page.url | replace: 'index.html', '' %}
 {% if seo_url != '' %}
   {% assign canonical_url = canonical_path | prepend: seo_url %}
 {% endif %}
 
-{% if page.title and page.title != '' %}
-  {% assign seo_title = page.title | strip_html | strip_newlines | append: ' · ' | append: site.title %}
+{% if is_zh %}
+  {% if page.title and page.title != '' %}
+    {% assign seo_title = page.title | strip_html | strip_newlines | append: ' · 沈家星' %}
+  {% else %}
+    {% assign seo_title = '沈家星 · 香港嶺南大學助理教授' %}
+  {% endif %}
 {% else %}
-  {% assign seo_title = site.title | append: ' · Assistant Professor, Lingnan University' %}
+  {% if page.title and page.title != '' %}
+    {% assign seo_title = page.title | strip_html | strip_newlines | append: ' · ' | append: site.title %}
+  {% else %}
+    {% assign seo_title = site.title | append: ' · Assistant Professor, Lingnan University' %}
+  {% endif %}
 {% endif %}
 
 {% assign raw_description = page.description | default: page.excerpt %}
@@ -26,17 +38,21 @@
 
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
-<meta name="author" content="{{ site.author.name }}">
+<meta name="author" content="{% if is_zh %}沈家星{% else %}{{ site.author.name }}{% endif %}">
 
 <meta property="og:type" content="website">
-<meta property="og:locale" content="en_US">
-<meta property="og:site_name" content="{{ site.title }} · A2HD Lab">
+<meta property="og:locale" content="{% if is_zh %}zh_HK{% else %}en_US{% endif %}">
+<meta property="og:site_name" content="{% if is_zh %}沈家星 · 智動實驗室{% else %}{{ site.title }} · A2HD Lab{% endif %}">
 <meta property="og:title" content="{{ seo_title }}">
 <meta property="og:description" content="{{ seo_description }}">
 <meta property="og:image" content="{{ seo_image_url }}">
 {% if canonical_url %}
   <link rel="canonical" href="{{ canonical_url }}">
   <meta property="og:url" content="{{ canonical_url }}">
+{% endif %}
+{% if page.alt_url and seo_url != '' %}
+  <link rel="alternate" hreflang="{% if is_zh %}zh-Hant{% else %}en{% endif %}" href="{{ canonical_url }}">
+  <link rel="alternate" hreflang="{% if is_zh %}en{% else %}zh-Hant{% endif %}" href="{{ page.alt_url | prepend: seo_url }}">
 {% endif %}
 
 <meta name="twitter:card" content="summary">
@@ -62,6 +78,7 @@
       "@type": "Person",
       "@id": "{{ seo_url }}/#person",
       "name": "Jiaxing Shen",
+      "alternateName": "沈家星",
       "honorificPrefix": "Dr.",
       "jobTitle": "Assistant Professor",
       "description": "{{ site.description | escape }}",

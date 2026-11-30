@@ -1,5 +1,6 @@
 ---
 permalink: /
+alt_url: /zh/
 title: ""
 excerpt: "Dr. Jiaxing Shen is an Assistant Professor in the Division of Artificial Intelligence at Lingnan University and Director of the Adaptive AI & Human Dynamics (A2HD) Lab."
 author_profile: true

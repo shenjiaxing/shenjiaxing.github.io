@@ -1,4 +1,4 @@
-# Main navigation links
+# Main navigation links (English)
 main:
   - title: "About"
     url: "/"
@@ -23,4 +23,31 @@ main:
 
   - title: "Join Us"
     url: "/rpgadmission"
+    cta: true
+
+# Main navigation links (Chinese)
+zh:
+  - title: "主頁"
+    url: "/zh/"
+
+  - title: "智動實驗室"
+    url: "/zh/a2hd"
+
+  - title: "論文發表"
+    url: "/zh/publications"
+
+  - title: "科研項目"
+    url: "/zh/projects"
+
+  - title: "學術服務"
+    url: "/zh/service"
+
+  - title: "教學"
+    url: "/zh/teaching"
+
+  - title: "動態"
+    url: "/zh/news"
+
+  - title: "加入我們"
+    url: "/zh/rpgadmission"
     cta: true

@@ -1,25 +1,32 @@
+{% assign is_zh = false %}
+{% if page.lang == 'zh-Hant' %}
+  {% assign is_zh = true %}
+{% endif %}
 {% if page.author and site.data.authors[page.author] %}
   {% assign author = site.data.authors[page.author] %}
 {% else %}
   {% assign author = site.author %}
 {% endif %}
+{% if is_zh %}
+  {% assign home_href = '/zh/' | relative_url %}
+  {% assign recruit_href = '/zh/rpgadmission' | relative_url %}
+{% else %}
+  {% assign home_href = '/' | relative_url %}
+  {% assign recruit_href = '/rpgadmission' | relative_url %}
+{% endif %}
 
 <div itemscope itemtype="https://schema.org/Person" class="profile-card">
   <div class="profile-card__header">
-    <a href="{{ '/' | relative_url }}" class="profile-card__avatar-link" aria-label="{{ author.name }}">
-      <img src="{{ author.avatar | relative_url }}" class="profile-card__avatar" alt="{{ author.name }}" width="220" height="197" itemprop="image">
+    <a href="{{ home_href }}" class="profile-card__avatar-link" aria-label="{% if is_zh %}沈家星{% else %}{{ author.name }}{% endif %}">
+      <img src="{{ author.avatar | relative_url }}" class="profile-card__avatar" alt="{% if is_zh %}沈家星{% else %}{{ author.name }}{% endif %}" width="220" height="197" itemprop="image">
     </a>
 
     <div class="profile-card__identity">
       <h2 class="profile-card__name" itemprop="name">
-        <a href="{{ '/' | relative_url }}">{{ author.name }}</a>
+        <a href="{{ home_href }}">{% if is_zh %}沈家星{% else %}{{ author.name }}{% endif %}</a>
       </h2>
-      {% if author.bio %}
-        <p class="profile-card__title" itemprop="jobTitle">{{ author.bio }}</p>
-      {% endif %}
-      {% if author.institution %}
-        <p class="profile-card__institution" itemprop="affiliation">{{ author.institution }}</p>
-      {% endif %}
+      <p class="profile-card__title" itemprop="jobTitle">{% if is_zh %}助理教授，人工智能學部{% else %}{{ author.bio }}{% endif %}</p>
+      <p class="profile-card__institution" itemprop="affiliation">{% if is_zh %}香港嶺南大學{% else %}{{ author.institution }}{% endif %}</p>
     </div>
   </div>
 
@@ -29,29 +36,23 @@
     aria-expanded="false"
     aria-controls="profile-card-details"
   >
-    <span>Contact &amp; profiles</span>
+    <span>{% if is_zh %}聯絡與學術主頁{% else %}Contact &amp; profiles{% endif %}</span>
     <span class="profile-card__toggle-chevron" aria-hidden="true">▾</span>
   </button>
 
   <div id="profile-card-details" class="profile-card__collapsible">
-    {% if author.roles or author.societies %}
-      <div class="profile-card__credentials">
-        {% if author.roles %}
-          <p class="profile-card__roles">{{ author.roles }}</p>
-        {% endif %}
-        {% if author.societies %}
-          <p class="profile-card__societies">{{ author.societies }}</p>
-        {% endif %}
-      </div>
-    {% endif %}
+    <div class="profile-card__credentials">
+      <p class="profile-card__roles">{% if is_zh %}智動實驗室（A2HD）主任 · 數據科學理學碩士創始課程主任{% else %}{{ author.roles }}{% endif %}</p>
+      {% if author.societies %}
+        <p class="profile-card__societies">{{ author.societies }}</p>
+      {% endif %}
+    </div>
 
     <ul class="profile-card__meta" role="list">
-      {% if author.location %}
-        <li>
-          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i>
-          <span>{{ author.location }}</span>
-        </li>
-      {% endif %}
+      <li>
+        <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i>
+        <span>{% if is_zh %}香港嶺南大學嶺南坊 C/1F{% else %}{{ author.location }}{% endif %}</span>
+      </li>
       {% if author.phone %}
         <li>
           <i class="fas fa-fw fa-phone" aria-hidden="true"></i>
@@ -66,11 +67,11 @@
       {% endif %}
     </ul>
 
-    <div class="profile-card__links" aria-label="Academic profiles">
+    <div class="profile-card__links" aria-label="{% if is_zh %}學術主頁連結{% else %}Academic profiles{% endif %}">
       {% if author.googlescholar %}
         <a class="profile-chip" href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
           <i class="ai ai-google-scholar" aria-hidden="true"></i>
-          <span>Scholar</span>
+          <span>{% if is_zh %}谷歌學術{% else %}Scholar{% endif %}</span>
         </a>
       {% endif %}
       {% if author.dblp %}
@@ -88,7 +89,7 @@
       {% if author.faculty_url %}
         <a class="profile-chip" href="{{ author.faculty_url }}" target="_blank" rel="noopener noreferrer">
           <i class="fas fa-university" aria-hidden="true"></i>
-          <span>Lingnan</span>
+          <span>{% if is_zh %}嶺南主頁{% else %}Lingnan{% endif %}</span>
         </a>
       {% endif %}
       {% if author.github %}
@@ -105,13 +106,13 @@
       {% endif %}
     </div>
 
-    <a class="profile-recruit-box" href="{{ '/rpgadmission' | relative_url }}">
+    <a class="profile-recruit-box" href="{{ recruit_href }}">
       <span class="profile-recruit-box__eyebrow">
         <img src="{{ '/images/a2hd-icon.png' | relative_url }}" alt="" width="16" height="16">
-        A2HD Lab Openings
+        {% if is_zh %}智動實驗室招生{% else %}A2HD Lab Openings{% endif %}
       </span>
-      <strong class="profile-recruit-box__headline">PhD &amp; Postdoc Positions</strong>
-      <span class="profile-recruit-box__meta">{{ site.data.a2hd_recruitment.phd_opening }} →</span>
+      <strong class="profile-recruit-box__headline">{% if is_zh %}招收博士生與博士後{% else %}PhD &amp; Postdoc Positions{% endif %}</strong>
+      <span class="profile-recruit-box__meta">{% if is_zh %}{{ site.data.a2hd_recruitment.phd_opening_zh }} →{% else %}{{ site.data.a2hd_recruitment.phd_opening }} →{% endif %}</span>
     </a>
   </div>
 </div>

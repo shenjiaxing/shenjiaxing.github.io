@@ -1,5 +1,6 @@
 ---
 permalink: /a2hd
+alt_url: /zh/a2hd
 title: "A2HD Lab"
 excerpt: "Adaptive AI & Human Dynamics (A2HD) Lab at Lingnan University — human-centred AI, adaptive intelligence, domain-specific evaluation, and privacy & trust."
 author_profile: true

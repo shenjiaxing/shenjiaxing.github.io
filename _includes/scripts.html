@@ -1,6 +1,38 @@
 <script>
   (function () {
-    // 1. Mobile navigation toggle
+    var root = document.documentElement;
+    var isZh = (root.lang || '').toLowerCase().indexOf('zh') === 0;
+
+    // 1. Night mode toggle
+    var themeBtn = document.querySelector('.theme-toggle');
+    function syncThemeButton() {
+      if (!themeBtn) return;
+      var isDark = root.getAttribute('data-theme') === 'dark';
+      themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      var label = isZh
+        ? (isDark ? '切換至日間模式' : '切換至夜間模式')
+        : (isDark ? 'Switch to light mode' : 'Switch to night mode');
+      themeBtn.setAttribute('aria-label', label);
+      themeBtn.setAttribute('title', label);
+    }
+
+    if (themeBtn) {
+      syncThemeButton();
+      themeBtn.addEventListener('click', function () {
+        var nextDark = root.getAttribute('data-theme') !== 'dark';
+        if (nextDark) {
+          root.setAttribute('data-theme', 'dark');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        try {
+          localStorage.setItem('site-theme', nextDark ? 'dark' : 'light');
+        } catch (e) {}
+        syncThemeButton();
+      });
+    }
+
+    // 2. Mobile navigation toggle
     var toggle = document.querySelector('.site-nav-toggle');
     var nav = document.getElementById('site-primary-nav');
     if (toggle && nav) {
@@ -10,7 +42,7 @@
       });
     }
 
-    // 1b. Mobile profile "Contact & profiles" disclosure toggle
+    // 3. Mobile profile "Contact & profiles" disclosure toggle
     var profileToggle = document.querySelector('.profile-card__toggle');
     var profileDetails = document.getElementById('profile-card-details');
     if (profileToggle && profileDetails) {
@@ -20,19 +52,22 @@
       });
     }
 
-    // 2. Transform legacy markdown date lists (.date-ul.tbc / .date-ul.tbc2) into clean academic timeline pills
+    // 4. Transform markdown date lists (.date-ul.tbc / .date-ul.tbc2) into clean academic timeline pills
     var monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
     function formatDateToken(raw) {
       var text = (raw || '').trim();
       if (!text) return '';
-      if (/^now$/i.test(text) || /^present$/i.test(text)) return 'Present';
+      if (/^(now|present|至今)$/i.test(text)) return isZh ? '至今' : 'Present';
       var parts = text.split('.');
       var year = parts[0] || '';
       var month = parts[1] || '';
       if (!month) return year;
       var num = parseInt(month, 10);
       if (!isNaN(num) && num >= 1 && num <= 12) {
+        if (isZh) {
+          return year + '.' + (num < 10 ? '0' + num : String(num));
+        }
         return monthNames[num - 1] + ' ' + year;
       }
       return year + ' ' + month;

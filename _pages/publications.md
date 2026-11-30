@@ -1,5 +1,6 @@
 ---
 permalink: /publications
+alt_url: /zh/publications
 title: "Publications"
 excerpt: "Peer-reviewed journal articles, conference papers, and award-winning research by Dr. Jiaxing Shen and the A2HD Lab."
 author_profile: true
