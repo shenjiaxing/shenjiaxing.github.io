@@ -439,7 +439,7 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   height: auto;
   border-radius: 14px;
   border: 1px solid var(--border-subtle);
-  background: #ffffff;
+  background: var(--bg-subtle);
   object-fit: cover;
   box-shadow: 0 4px 14px rgba(24, 37, 52, 0.08);
 }

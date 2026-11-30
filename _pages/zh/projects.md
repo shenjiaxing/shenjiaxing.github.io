@@ -263,8 +263,8 @@ author_profile: true
 
   <div class="support-logos" aria-label="資助與合作機構">
     <img src="{{ '/images/ugc.png' | relative_url }}" alt="UGC" loading="lazy">
-    <img src="{{ '/images/rgc.jpg' | relative_url }}" alt="RGC" loading="lazy">
-    <img src="{{ '/images/jhmua.jpg' | relative_url }}" alt="JHMUA" loading="lazy">
+    <img src="{{ '/images/rgc.png' | relative_url }}" alt="RGC" loading="lazy">
+    <img src="{{ '/images/jhmua.png' | relative_url }}" alt="JHMUA" loading="lazy">
     <img src="{{ '/images/ln.png' | relative_url }}" alt="香港嶺南大學" loading="lazy">
     <img src="{{ '/images/polyu.png' | relative_url }}" alt="香港理工大學" loading="lazy">
     <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="雲伽" loading="lazy">

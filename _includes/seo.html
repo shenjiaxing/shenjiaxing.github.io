@@ -29,7 +29,7 @@
 {% endif %}
 {% assign seo_description = raw_description | markdownify | strip_html | strip_newlines | escape_once %}
 
-{% assign seo_image = page.og_image | default: site.og_image | default: '/images/avatar.jpg' %}
+{% assign seo_image = page.og_image | default: site.og_image | default: '/images/avatar.png' %}
 {% if seo_url != '' %}
   {% assign seo_image_url = seo_image | prepend: seo_url %}
 {% else %}
@@ -83,7 +83,7 @@
       "jobTitle": "Assistant Professor",
       "description": "{{ site.description | escape }}",
       "url": "{{ seo_url }}/",
-      "image": "{{ seo_url }}/images/avatar.jpg",
+      "image": "{{ seo_url }}/images/avatar.png",
       "email": "mailto:{{ site.author.email }}",
       "telephone": "{{ site.author.phone }}",
       "affiliation": {

@@ -20,12 +20,12 @@ google_analytics_id      : "G-6JWW49BVWG"
 google_site_verification :
 bing_site_verification   : "2E7D3C535D227A53094AB578D5EA2D36"
 baidu_site_verification  : "code-erBY35sVwM"
-og_image                 : "/images/avatar.jpg"
+og_image                 : "/images/avatar.png"
 
 # Site Author
 author:
   name             : "Jiaxing Shen"
-  avatar           : "/images/avatar.jpg"
+  avatar           : "/images/avatar.png"
   bio              : "Assistant Professor, Division of AI"
   institution      : "Lingnan University, Hong Kong"
   roles            : "Director, A2HD Lab · Founding Director, MScDS"

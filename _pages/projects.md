@@ -262,8 +262,8 @@ author_profile: true
 
   <div class="support-logos" aria-label="Supporting organizations">
     <img src="{{ '/images/ugc.png' | relative_url }}" alt="UGC" loading="lazy">
-    <img src="{{ '/images/rgc.jpg' | relative_url }}" alt="RGC" loading="lazy">
-    <img src="{{ '/images/jhmua.jpg' | relative_url }}" alt="JHMUA" loading="lazy">
+    <img src="{{ '/images/rgc.png' | relative_url }}" alt="RGC" loading="lazy">
+    <img src="{{ '/images/jhmua.png' | relative_url }}" alt="JHMUA" loading="lazy">
     <img src="{{ '/images/ln.png' | relative_url }}" alt="Lingnan University" loading="lazy">
     <img src="{{ '/images/polyu.png' | relative_url }}" alt="PolyU" loading="lazy">
     <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="Yunjia (雲伽)" loading="lazy">
