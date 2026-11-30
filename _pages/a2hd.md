@@ -6,7 +6,7 @@ excerpt: "Adaptive AI & Human Dynamics (A2HD) Lab at Lingnan University — huma
 author_profile: true
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="a2hd-overview">
   <header class="a2hd-intro">

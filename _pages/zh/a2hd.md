@@ -7,7 +7,7 @@ excerpt: "香港嶺南大學智動實驗室（A2HD Lab）專注於以人為本�
 author_profile: true
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="a2hd-overview">
   <header class="a2hd-intro">
