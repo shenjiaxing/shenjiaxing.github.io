@@ -6,7 +6,7 @@
 {% if is_zh %}
   {% assign nav_items = site.data.navigation.zh %}
   {% assign home_url = '/zh/' %}
-  {% assign brand_label = '沈家星' %}
+  {% assign brand_label = '智動實驗室' %}
   {% assign switch_url = page.alt_url | default: '/' %}
   {% assign switch_label = 'EN' %}
   {% assign switch_aria = 'Switch to English' %}
@@ -15,7 +15,7 @@
 {% else %}
   {% assign nav_items = site.data.navigation.main %}
   {% assign home_url = '/' %}
-  {% assign brand_label = site.title %}
+  {% assign brand_label = 'A2HD Lab' %}
   {% assign switch_url = page.alt_url | default: '/zh/' %}
   {% assign switch_label = '中文' %}
   {% assign switch_aria = '切換至中文版' %}
