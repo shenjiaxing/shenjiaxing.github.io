@@ -51,6 +51,16 @@ author_profile: true
         <td><span class="pill pill--ccfa">RGC GRF</span></td>
       </tr>
       <tr>
+        <td class="grants-table__period">2026.10 – 2029.06</td>
+        <td>
+          <span class="grants-table__title">Cross-University Common Core AI Literacy Network: Human-Centred, Responsible and Personalised Generative AI Learning</span>
+          <span class="grants-table__sub">Lingnan-led IICA with PolyU, HKUST, and EdUHK · Total budget: HK$1,310,000 (LU Lead portion: HK$600,000) · Under official UGC approval</span>
+        </td>
+        <td class="grants-table__amount">600,000</td>
+        <td>PI (Lead)</td>
+        <td><span class="pill pill--ccfa">UGC FITE</span></td>
+      </tr>
+      <tr>
         <td class="grants-table__period">2026.10 – 2027.12</td>
         <td><span class="grants-table__title">Research Matching Grant</span></td>
         <td class="grants-table__amount">195,652</td>

@@ -52,6 +52,16 @@ author_profile: true
         <td><span class="pill pill--ccfa">RGC GRF</span></td>
       </tr>
       <tr>
+        <td class="grants-table__period">2026.10 – 2029.06</td>
+        <td>
+          <span class="grants-table__title">Cross-University Common Core AI Literacy Network: Human-Centred, Responsible and Personalised Generative AI Learning</span>
+          <span class="grants-table__sub">嶺南大學牽頭跨院校協作項目（合作院校：香港理工大學、香港科技大學、香港教育大學）· 總預算：HK$1,310,000（嶺南大學牽頭配額：HK$600,000）· 教資會正式審批中</span>
+        </td>
+        <td class="grants-table__amount">600,000</td>
+        <td>PI（牽頭）</td>
+        <td><span class="pill pill--ccfa">UGC FITE</span></td>
+      </tr>
+      <tr>
         <td class="grants-table__period">2026.10 – 2027.12</td>
         <td><span class="grants-table__title">研究配對補助金計劃（Research Matching Grant）</span></td>
         <td class="grants-table__amount">195,652</td>
