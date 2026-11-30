@@ -51,7 +51,6 @@ exclude:
   - docs
   - google_scholar_crawler
   - private
-  - maintenance
   - others
   - scripts
   - logo.graffle
