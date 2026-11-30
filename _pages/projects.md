@@ -89,7 +89,7 @@ author_profile: true
         </td>
         <td class="grants-table__amount">200,000</td>
         <td>Co-PI</td>
-        <td><span class="pill pill--ccfa">UGC</span></td>
+        <td><span class="pill pill--ccfa">UGC FITE</span></td>
       </tr>
       <tr>
         <td class="grants-table__period">2025.11 – 2026.08</td>
