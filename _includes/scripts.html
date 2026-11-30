@@ -3,7 +3,17 @@
     var root = document.documentElement;
     var isZh = (root.lang || '').toLowerCase().indexOf('zh') === 0;
 
-    /* 1. Night mode toggle */
+    /* 1. Night mode toggle + bfcache/cross-tab sync */
+    function applyStoredTheme() {
+      try {
+        var saved = localStorage.getItem('site-theme');
+        if (saved === 'dark' || saved === 'light') {
+          root.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+      syncThemeButtons();
+    }
+
     function syncThemeButtons() {
       var isDark = root.getAttribute('data-theme') === 'dark';
       var label = isZh
@@ -17,6 +27,12 @@
     }
 
     syncThemeButtons();
+    window.addEventListener('pageshow', applyStoredTheme);
+    window.addEventListener('storage', function (event) {
+      if (event.key === 'site-theme') {
+        applyStoredTheme();
+      }
+    });
     document.addEventListener('click', function (event) {
       var btn = event.target.closest('.theme-toggle');
       if (!btn) return;
