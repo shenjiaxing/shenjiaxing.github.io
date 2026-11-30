@@ -10,7 +10,7 @@ author_profile: true
 
 <h2>University Leadership &amp; Internal Service</h2>
 
-- *2024.01* - *Now* **Founding Programme Director**, [Master of Science in Data Science (MScDS)](https://www.ln.edu.hk/cds/mscds/){: target="_blank" rel="noopener noreferrer"}, School of Data Science, Lingnan University
+- *2024.01* - *Now* **Founding Programme Director**, [Master of Science in Data Science (MScDS)](https://www.ln.edu.hk/sds/dai/mscds/home){: target="_blank" rel="noopener noreferrer"}, School of Data Science, Lingnan University
 - *2024.01* - *Now* **Common Core Course Coordinator**, Generative Artificial Intelligence (CCC8015), Lingnan University
 {: class="date-ul tbc2"}
 

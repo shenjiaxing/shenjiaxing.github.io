@@ -10,7 +10,7 @@
 
   --ink-primary: #182534;
   --ink-secondary: #435366;
-  --ink-muted: #667788;
+  --ink-muted: #607080;
 
   --navy: #1b365d;
   --navy-hover: #122644;
@@ -166,11 +166,26 @@ h1, h2, h3, h4, h5, h6 {
   gap: 0.85rem;
 }
 
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink-primary);
+  text-decoration: none !important;
+  flex-shrink: 0;
+  order: 1;
+}
+
+.site-nav {
+  order: 2;
+}
+
 .site-header__controls {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
   flex-shrink: 0;
+  order: 3;
 }
 
 .header-util-btn {
@@ -219,15 +234,6 @@ html[data-theme="dark"] .theme-toggle__icon-moon {
 html[data-theme="dark"] .theme-toggle__icon-sun {
   display: block !important;
   color: var(--gold);
-}
-
-.site-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--ink-primary);
-  text-decoration: none !important;
-  flex-shrink: 0;
 }
 
 .site-brand__icon {
@@ -326,6 +332,10 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
 
   .site-nav-toggle {
     display: inline-flex;
+  }
+
+  .site-header__controls {
+    order: 2;
   }
 
   .site-nav {

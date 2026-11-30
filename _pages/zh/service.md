@@ -11,7 +11,7 @@ author_profile: true
 
 <h2>校內學術管理與服務</h2>
 
-- *2024.01* - *至今* **創始課程主任**，[數據科學理學碩士（MScDS）](https://www.ln.edu.hk/cds/mscds/){: target="_blank" rel="noopener noreferrer"}，香港嶺南大學數據科學學院
+- *2024.01* - *至今* **創始課程主任**，[數據科學理學碩士（MScDS）](https://www.ln.edu.hk/cht/sds/dai/mscds){: target="_blank" rel="noopener noreferrer"}，香港嶺南大學數據科學學院
 - *2024.01* - *至今* **核心課程統籌主任**，生成式人工智能（CCC8015），香港嶺南大學
 {: class="date-ul tbc2"}
 
