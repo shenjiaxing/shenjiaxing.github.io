@@ -43,18 +43,17 @@ author_profile: true
 
 <h2>Technical Program Committee</h2>
 
-<ul class="tpc-pills" role="list">
-  <li>AAAI 2027</li>
-  <li>IEEE INFOCOM 2027</li>
-  <li>DASFAA 2027</li>
-  <li>AAAI 2026</li>
-  <li>ACM WWW 2026</li>
-  <li>ACM MM 2026</li>
-  <li>ACM CIKM 2026</li>
-  <li>IEEE ICDM 2026</li>
-  <li>BESC 2025</li>
-  <li>ICDSC 2025</li>
-  <li>IEEE MASS 2022</li>
+<ul class="tpc-list" role="list">
+  <li><strong>AAAI</strong> (2026, 2027)</li>
+  <li><strong>IEEE INFOCOM</strong> (2027)</li>
+  <li><strong>ACM WWW</strong> (2026)</li>
+  <li><strong>ACM MM</strong> (2026)</li>
+  <li><strong>ACM CIKM</strong> (2026)</li>
+  <li><strong>IEEE ICDM</strong> (2026)</li>
+  <li><strong>DASFAA</strong> (2027)</li>
+  <li><strong>BESC</strong> (2025)</li>
+  <li><strong>ICDSC</strong> (2025)</li>
+  <li><strong>IEEE MASS</strong> (2022)</li>
 </ul>
 
 <h2>Journal Reviewer</h2>

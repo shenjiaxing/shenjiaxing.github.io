@@ -76,7 +76,7 @@ author_profile: true
                 <span class="pill pill--jcrq1">JCR-Q1</span>
               {% endif %}
               {% if p.award != '' %}
-                <span class="pill pill--award">🏆 {{ p.award }}</span>
+                <span class="pill pill--award">{{ p.award }}</span>
               {% endif %}
             </div>
 

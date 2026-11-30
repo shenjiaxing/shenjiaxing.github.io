@@ -7,7 +7,6 @@ excerpt: "沈家星博士現任香港嶺南大學數據科學學院人工智能�
 author_profile: true
 ---
 
-<div class="home-hero__eyebrow">智動實驗室（A2HD Lab）</div>
 <h1 class="home-hero__title">香港嶺南大學 · 以人為本的人工智能研究</h1>
 
 <div class="home-bio--full" markdown="1">

@@ -6,7 +6,6 @@ excerpt: "Dr. Jiaxing Shen is an Assistant Professor in the Division of Artifici
 author_profile: true
 ---
 
-<div class="home-hero__eyebrow">Adaptive AI &amp; Human Dynamics (A2HD) Lab</div>
 <h1 class="home-hero__title">Human-centred AI at Lingnan University</h1>
 
 <div class="home-bio--full" markdown="1">

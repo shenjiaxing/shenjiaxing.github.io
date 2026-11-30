@@ -121,7 +121,6 @@ author_profile: true
 <ul class="member-grid" role="list">
   {% for person in roster.director %}
     <li class="member-card member-card--lead">
-      <span class="member-avatar" aria-hidden="true">{{ person.initials }}</span>
       <div class="member-info">
         <div class="member-name"><a href="{{ person.url | relative_url }}">{{ person.name }}</a></div>
         <div class="member-meta">{{ person.role }}</div>
@@ -130,7 +129,6 @@ author_profile: true
   {% endfor %}
   {% for person in roster.faculty %}
     <li class="member-card member-card--lead">
-      <span class="member-avatar" aria-hidden="true">{{ person.initials }}</span>
       <div class="member-info">
         <div class="member-name">
           {% if person.url %}<a href="{{ person.url }}" target="_blank" rel="noopener noreferrer">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}
@@ -145,7 +143,6 @@ author_profile: true
 <ul class="member-grid" role="list">
   {% for person in roster.phd %}
     <li class="member-card">
-      <span class="member-avatar" aria-hidden="true">{{ person.initials }}</span>
       <div class="member-info">
         <div class="member-name">
           {% if person.url %}<a href="{{ person.url }}" target="_blank" rel="noopener noreferrer">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}
@@ -160,7 +157,6 @@ author_profile: true
 <ul class="member-grid" role="list">
   {% for person in roster.ug %}
     <li class="member-card">
-      <span class="member-avatar" aria-hidden="true">{{ person.initials }}</span>
       <div class="member-info">
         <div class="member-name">{{ person.name }}</div>
         <div class="member-meta">{{ person.role }}</div>
@@ -173,7 +169,6 @@ author_profile: true
 <ul class="member-grid" role="list">
   {% for person in roster.alumni %}
     <li class="member-card">
-      <span class="member-avatar" aria-hidden="true">{{ person.initials }}</span>
       <div class="member-info">
         <div class="member-name">
           {% if person.url %}<a href="{{ person.url }}" target="_blank" rel="noopener noreferrer">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}

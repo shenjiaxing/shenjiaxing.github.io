@@ -67,52 +67,62 @@
       {% endif %}
     </ul>
 
-    <div class="profile-card__links" aria-label="{% if is_zh %}學術主頁連結{% else %}Academic profiles{% endif %}">
+    <ul class="profile-card__links" role="list" aria-label="{% if is_zh %}學術主頁連結{% else %}Academic profiles{% endif %}">
       {% if author.googlescholar %}
-        <a class="profile-chip" href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
-          <i class="ai ai-google-scholar" aria-hidden="true"></i>
-          <span>{% if is_zh %}谷歌學術{% else %}Scholar{% endif %}</span>
-        </a>
+        <li>
+          <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+            <i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i>
+            <span>{% if is_zh %}谷歌學術（Google Scholar）{% else %}Google Scholar{% endif %}</span>
+          </a>
+        </li>
       {% endif %}
       {% if author.dblp %}
-        <a class="profile-chip" href="{{ author.dblp }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
-          <i class="ai ai-dblp" aria-hidden="true"></i>
-          <span>DBLP</span>
-        </a>
+        <li>
+          <a href="{{ author.dblp }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+            <i class="ai ai-dblp ai-fw" aria-hidden="true"></i>
+            <span>DBLP</span>
+          </a>
+        </li>
       {% endif %}
       {% if author.orcid %}
-        <a class="profile-chip" href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
-          <i class="ai ai-orcid" aria-hidden="true"></i>
-          <span>ORCID</span>
-        </a>
+        <li>
+          <a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+            <i class="ai ai-orcid ai-fw" aria-hidden="true"></i>
+            <span>ORCID</span>
+          </a>
+        </li>
       {% endif %}
       {% if author.faculty_url %}
-        <a class="profile-chip" href="{{ author.faculty_url }}" target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-university" aria-hidden="true"></i>
-          <span>{% if is_zh %}嶺南主頁{% else %}Lingnan{% endif %}</span>
-        </a>
+        <li>
+          <a href="{{ author.faculty_url }}" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-university fa-fw" aria-hidden="true"></i>
+            <span>{% if is_zh %}嶺南大學教師主頁{% else %}Lingnan Faculty Page{% endif %}</span>
+          </a>
+        </li>
       {% endif %}
       {% if author.github %}
-        <a class="profile-chip" href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
-          <i class="fab fa-github" aria-hidden="true"></i>
-          <span>GitHub</span>
-        </a>
+        <li>
+          <a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+            <i class="fab fa-github fa-fw" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+        </li>
       {% endif %}
       {% if author.linkedin %}
-        <a class="profile-chip" href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
-          <i class="fab fa-linkedin" aria-hidden="true"></i>
-          <span>LinkedIn</span>
-        </a>
+        <li>
+          <a href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+            <i class="fab fa-linkedin fa-fw" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+        </li>
       {% endif %}
-    </div>
+    </ul>
 
     <a class="profile-recruit-box" href="{{ recruit_href }}">
       <span class="profile-recruit-box__eyebrow">
-        <img src="{{ '/images/a2hd-icon.png' | relative_url }}" alt="" width="16" height="16">
         {% if is_zh %}智動實驗室招生{% else %}A2HD Lab Openings{% endif %}
       </span>
-      <strong class="profile-recruit-box__headline">{% if is_zh %}招收博士生與博士後{% else %}PhD &amp; Postdoc Positions{% endif %}</strong>
-      <span class="profile-recruit-box__meta">{% if is_zh %}{{ site.data.a2hd_recruitment.phd_opening_zh }} →{% else %}{{ site.data.a2hd_recruitment.phd_opening }} →{% endif %}</span>
+      <span class="profile-recruit-box__meta">{% if is_zh %}{{ site.data.a2hd_recruitment.phd_opening_zh }} · 招收博士後 →{% else %}{{ site.data.a2hd_recruitment.phd_opening }} · Postdocs →{% endif %}</span>
     </a>
   </div>
 </div>
