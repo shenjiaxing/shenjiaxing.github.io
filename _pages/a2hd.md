@@ -11,7 +11,7 @@ author_profile: true
 <div class="a2hd-overview">
   <header class="a2hd-intro">
     <div class="a2hd-intro-heading">
-      <h1>Adaptive AI &amp; Human Dynamics Lab <span lang="zh-Hant">智動實驗室</span></h1>
+      <h1>Adaptive AI &amp; Human Dynamics Lab</h1>
       <img src="{{ '/images/a2hd%20logo.png' | relative_url }}" alt="A2HD Lab logo" width="720" height="263">
     </div>
     <p>We study human-centred AI at Lingnan University, combining machine learning with research on how people behave, interact, and make decisions. <a href="{{ '/rpgadmission' | relative_url }}">Join the lab</a>.</p>
@@ -193,7 +193,7 @@ author_profile: true
 
 <section class="support-section">
   <h2>Acknowledgements</h2>
-  <p>We gratefully acknowledge support from the Research Grants Council (RGC), University Grants Committee (UGC), Jiangsu-Hong Kong-Macao University Alliance (JHMUA), Lingnan University, The Hong Kong Polytechnic University, and Yunjia (<span lang="zh-Hant">雲伽</span>).</p>
+  <p>We gratefully acknowledge support from the Research Grants Council (RGC), University Grants Committee (UGC), Jiangsu-Hong Kong-Macao University Alliance (JHMUA), Lingnan University, The Hong Kong Polytechnic University, and Yunjia.</p>
 
   <div class="support-logos" aria-label="Supporting organizations">
     <img src="{{ '/images/ugc.png' | relative_url }}" alt="UGC" loading="lazy">
@@ -201,6 +201,6 @@ author_profile: true
     <img src="{{ '/images/jhmua.png' | relative_url }}" alt="JHMUA" loading="lazy">
     <img src="{{ '/images/ln.png' | relative_url }}" alt="Lingnan University" loading="lazy">
     <img src="{{ '/images/polyu.png' | relative_url }}" alt="PolyU" loading="lazy">
-    <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="Yunjia (雲伽)" loading="lazy">
+    <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="Yunjia" loading="lazy">
   </div>
 </section>

@@ -83,10 +83,7 @@ author_profile: true
       </tr>
       <tr>
         <td class="grants-table__period">2025.11 – 2026.08</td>
-        <td>
-          <span class="grants-table__title">Knowledge-Graph and LLM Complementary Intelligent Automotive Diagnostic System</span>
-          <span class="grants-table__sub" lang="zh-Hans">基于图模互补的智能汽修系统</span>
-        </td>
+        <td><span class="grants-table__title">Knowledge-Graph and LLM Complementary Intelligent Automotive Diagnostic System</span></td>
         <td class="grants-table__amount">900,000</td>
         <td>PI</td>
         <td><span class="pill pill--jcrq1">Industry</span></td>
@@ -174,10 +171,7 @@ author_profile: true
       </tr>
       <tr>
         <td class="grants-table__period">2025.09 – 2026.01</td>
-        <td>
-          <span class="grants-table__title">AI Innovations and Entrepreneurship: Bridging Global Research and Local Industry</span>
-          <span class="grants-table__sub" lang="zh-Hant">人工智能創新與創業：連接全球研究與本地產業</span>
-        </td>
+        <td><span class="grants-table__title">AI Innovations and Entrepreneurship: Bridging Global Research and Local Industry</span></td>
         <td class="grants-table__amount">189,000</td>
         <td>PI</td>
         <td>LU</td>
@@ -258,7 +252,7 @@ author_profile: true
 
 <section class="support-section">
   <h2>Acknowledgements</h2>
-  <p>We gratefully acknowledge support from the Research Grants Council (RGC), University Grants Committee (UGC), Jiangsu-Hong Kong-Macao University Alliance (JHMUA), Lingnan University, The Hong Kong Polytechnic University, and Yunjia (<span lang="zh-Hant">雲伽</span>).</p>
+  <p>We gratefully acknowledge support from the Research Grants Council (RGC), University Grants Committee (UGC), Jiangsu-Hong Kong-Macao University Alliance (JHMUA), Lingnan University, The Hong Kong Polytechnic University, and Yunjia.</p>
 
   <div class="support-logos" aria-label="Supporting organizations">
     <img src="{{ '/images/ugc.png' | relative_url }}" alt="UGC" loading="lazy">
@@ -266,6 +260,6 @@ author_profile: true
     <img src="{{ '/images/jhmua.png' | relative_url }}" alt="JHMUA" loading="lazy">
     <img src="{{ '/images/ln.png' | relative_url }}" alt="Lingnan University" loading="lazy">
     <img src="{{ '/images/polyu.png' | relative_url }}" alt="PolyU" loading="lazy">
-    <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="Yunjia (雲伽)" loading="lazy">
+    <img class="support-logo-tall" src="{{ '/images/yjzn.png' | relative_url }}" alt="Yunjia" loading="lazy">
   </div>
 </section>
