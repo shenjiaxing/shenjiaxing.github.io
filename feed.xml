@@ -1,0 +1,52 @@
+---
+layout: null
+permalink: /feed.xml
+---
+{%- assign base_url = site.url | default: 'https://shenjiaxing.win' -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Jiaxing Shen · A2HD Lab — News &amp; Publications</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ base_url }}/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="{{ base_url }}/" rel="alternate" type="text/html"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ base_url }}/feed.xml</id>
+  <author>
+    <name>Dr. Jiaxing Shen</name>
+    <email>{{ site.author.email }}</email>
+    <uri>{{ base_url }}/</uri>
+  </author>
+{% for item in site.data.news_highlights %}
+  <entry>
+    <title>{{ item.title | xml_escape }}</title>
+    <link href="{{ base_url }}{{ item.url }}" rel="alternate" type="text/html"/>
+    <id>{{ base_url }}/news#{{ item.id }}</id>
+    <updated>{{ item.date }}</updated>
+    <category term="news" label="News"/>
+    <summary type="text">{{ item.summary | xml_escape }}</summary>
+  </entry>
+{% endfor %}
+{%- assign pub_count = 0 -%}
+{%- for group in site.data.publications.groups -%}
+  {%- for p in group.items -%}
+    {%- if pub_count < 25 -%}
+      {%- assign pub_count = pub_count | plus: 1 -%}
+      {%- if p.url != '' -%}
+        {%- assign entry_link = p.url -%}
+      {%- elsif p.pdf != '' -%}
+        {%- assign entry_link = base_url | append: p.pdf -%}
+      {%- else -%}
+        {%- assign entry_link = base_url | append: '/publications#' | append: p.id -%}
+      {%- endif -%}
+  <entry>
+    <title>{{ p.title | xml_escape }} ({{ p.venue_short | xml_escape }} {{ p.year }})</title>
+    <link href="{{ entry_link | xml_escape }}" rel="alternate" type="text/html"/>
+    <id>{{ base_url }}/publications#{{ p.id }}</id>
+    <updated>{{ p.year }}-01-01T00:00:00+08:00</updated>
+    <category term="publication" label="Publication"/>
+    <summary type="text">{{ p.authors | xml_escape }}. {{ p.venue | xml_escape }}, {{ p.year }}.{% if p.ccf != '' %} [{{ p.ccf | xml_escape }}]{% endif %}{% if p.award != '' %} [{{ p.award | xml_escape }}]{% endif %}</summary>
+  </entry>
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor %}
+</feed>

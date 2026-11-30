@@ -94,3 +94,25 @@
 .recruitment-application {
   margin-block-start: 1.35rem;
 }
+
+.recruitment-faq {
+  margin: 0;
+  border-top: 1px solid var(--border-subtle, #e7ecf1);
+}
+
+.recruitment-faq__item {
+  padding-block: 0.9rem;
+  border-bottom: 1px solid var(--border-subtle, #e7ecf1);
+}
+
+.recruitment-faq__item dt {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+  color: var(--ink-primary, #1a2430);
+}
+
+.recruitment-faq__item dd {
+  margin: 0;
+  color: var(--ink-secondary, #3f4e5e);
+  max-width: 72ch;
+}

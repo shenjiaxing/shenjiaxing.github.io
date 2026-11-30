@@ -1,0 +1,42 @@
+User-agent: *
+Allow: /
+Disallow: /maintenance/
+
+# Explicitly welcome AI search and research retrieval crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /maintenance/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /maintenance/
+
+User-agent: Applebot
+Allow: /
+Disallow: /maintenance/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /maintenance/
+
+Sitemap: https://shenjiaxing.win/sitemap.xml

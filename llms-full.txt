@@ -1,0 +1,143 @@
+---
+layout: null
+permalink: /llms-full.txt
+---
+# Dr. Jiaxing Shen (沈家星) — Complete Academic & Lab Dossier
+
+> Canonical URL: {{ site.url }}/
+> Last generated: {{ site.time | date: "%Y-%m-%d" }}
+> Machine-readable index: {{ site.url }}/llms.txt
+> Structured publications JSON: {{ site.url }}/publications.json
+
+## 1. Identity & Biography
+
+- **Full Name**: Dr. Jiaxing Shen (Chinese: 沈家星)
+- **Current Position**: Assistant Professor, Division of Artificial Intelligence, School of Data Science, Lingnan University, Hong Kong
+- **Academic Leadership**:
+  - Director, Adaptive AI & Human Dynamics (A2HD) Lab (智動實驗室)
+  - Founding Programme Director, MSc in Data Science (MScDS), School of Data Science, Lingnan University (2024.01 – Present)
+  - Common Core Course Coordinator, Generative Artificial Intelligence (CCC8015), Lingnan University (2024.01 – Present)
+- **Professional Memberships**: Senior Member of CCF (SMCCF), Member of IEEE (MIEEE), Member of ACM (MACM)
+- **Office**: {{ site.author.location }}
+- **Email**: {{ site.author.email }}
+- **Telephone**: {{ site.author.phone }}
+- **External Identifiers**:
+  - Google Scholar: {{ site.author.googlescholar }}
+  - DBLP: {{ site.author.dblp }}
+  - ORCID: {{ site.author.orcid }}
+  - Department: {{ site.author.faculty_url }}
+  - MScDS Programme: https://www.ln.edu.hk/sds/dai/mscds/home
+
+Dr. Jiaxing Shen focuses on human-centred AI, particularly adaptive intelligent systems grounded in an understanding of human behaviour and context. His work brings together generative AI, dialogue systems, and mobile and ubiquitous computing to make intelligent systems more personalised, privacy-preserving, and trustworthy in real-world settings, with applications in education, healthcare, mobility, and intelligent services.
+
+### Academic Positions
+- **2022.09 – Present**: Assistant Professor, Division of Artificial Intelligence, School of Data Science, Lingnan University, Hong Kong
+- **2020.02 – 2022.08**: Research Assistant Professor, Department of Computing, The Hong Kong Polytechnic University, Hong Kong
+- **2019.07 – 2020.01**: Joint Postdoctoral Fellow, Massachusetts Institute of Technology (MIT) & The Hong Kong Polytechnic University
+
+### Education
+- **2017.09 – 2018.09**: Visiting PhD Scholar, MIT Media Lab, Massachusetts Institute of Technology, Cambridge, MA, USA
+- **2014.09 – 2019.07**: PhD in Computer Science, The Hong Kong Polytechnic University, Hong Kong
+- **2010.09 – 2014.06**: BE in Software Engineering, Jilin University, Changchun, China
+
+---
+
+## 2. Adaptive AI & Human Dynamics (A2HD) Lab
+
+URL: {{ site.url }}/a2hd (Traditional Chinese: {{ site.url }}/zh/a2hd)
+
+### Four Research Pillars
+1. **Human Dynamics**: Studying speech, movement, and interaction signals to model how individuals and groups behave across situations (personality recognition, user profiling, group behaviour detection, personality and emotion in dialogue).
+2. **Adaptive Intelligence**: Designing AI that adapts to users, tasks, and resource constraints—including personality-trait steering in LLMs, retrieval/knowledge-augmented reasoning, and adaptive computation allocation.
+3. **Domain-Specific Evaluation**: Partnering with domain experts to turn real operating constraints into rigorous evaluation protocols and benchmarks across education, mobility, and industrial/automotive diagnostics.
+4. **Privacy & Trust**: Investigating dialogue attribution and user re-identification risks in LLM sessions, trajectory unlearning, model watermarking/provenance, and task-dependent bias/fairness auditing.
+
+### Flagship Systems & Benchmarks
+- **IDShield** (*WWW 2026*; Geneva Gold Medal & Hong Kong Gold Award with Congratulations of the Jury): AI behavioural fingerprinting and privacy auditing for unauthenticated human–LLM dialogue sessions (*The Chatbot Knows It's You*, PDF: {{ site.url }}/pdf/2026/wangchatbot.pdf).
+- **AutoRepairBench** (*CIKM 2026*): Benchmarking long-tailed, safety-critical automotive repair reasoning with real industrial diagnostic cases (PDF: {{ site.url }}/pdf/2026/zuo2026autorepairbench.pdf).
+- **LLM4Rail** (*ADMA 2026 Best Paper Award*): LLM-augmented personalised railway services platform bridging domain constraints and passenger assistance (DOI: https://doi.org/10.1007/978-981-92-7735-3_27).
+- **PeLA** (*Findings of EMNLP 2026*): Prompt-enhanced logit adaptation for lightweight, transferable personality-trait steering in large language models (https://aclanthology.org/2026.findings-emnlp.795/).
+- **PDB-Dialogue** (*BESC 2026*): Scalable multi-turn benchmark for evaluating personality recognition in conversational AI (DOI: https://doi.org/10.1007/978-981-92-6913-6_21).
+- **PreConfig** (*IEEE TCCN 2026*): Unified language model framework for automated, reliable network configuration generation (PDF: {{ site.url }}/pdf/2026/lipreconfig.pdf).
+
+### Lab Members
+- **Director**:{% for person in site.data.a2hd_members.director %} {{ person.name }} ({{ person.role }}){% endfor %}
+- **Faculty**:{% for person in site.data.a2hd_members.faculty %} {{ person.name }} ({{ person.role }}){% unless forloop.last %};{% endunless %}{% endfor %}
+- **PhD Students**:{% for person in site.data.a2hd_members.phd %} {{ person.name }} ({{ person.role }}){% unless forloop.last %};{% endunless %}{% endfor %}
+- **Undergraduate Researchers**:{% for person in site.data.a2hd_members.ug %} {{ person.name }} ({{ person.role }}){% unless forloop.last %};{% endunless %}{% endfor %}
+- **Alumni & Visiting Collaborators**:{% for person in site.data.a2hd_members.alumni %} {{ person.name }} ({{ person.role }}){% unless forloop.last %};{% endunless %}{% endfor %}
+
+---
+
+## 3. PhD & Postdoctoral Recruitment
+
+URL: {{ site.url }}/rpgadmission (Traditional Chinese: {{ site.url }}/zh/rpgadmission)
+
+- **PhD Openings**: {{ site.data.a2hd_recruitment.phd_opening }}
+- **Postdoctoral Positions**: Enquiries welcome year-round; focus on independent and collaborative research with limited administrative duties and competitive remuneration.
+- **Computing & Data Resources**: Access to high-performance computing including at least **8× NVIDIA H100 NVL (94 GB) GPUs**, plus real-world datasets from funded academic and industry projects (urban mobility/taxi datasets, automotive repair diagnostic records, and interdisciplinary corpora).
+- **What We Look For**: Strong undergraduate or master's background in CS, Data Science, AI, Statistics, or related fields; solid programming/implementation skills; demonstrated research potential (thesis, publications, internships, competitions, or major projects); strong written and spoken English.
+- **How to Apply**: Email {{ site.author.email }} with subject line `RPG Application – Your Name – Research Area` (or `Postdoctoral Enquiry`) attaching: (1) CV, (2) degree transcripts with class ranking if available, (3) one-page research statement explaining fit with A2HD Lab, and (4) representative papers or writing samples if available.
+- **Formal Lingnan University Admission Links**:
+  - Eligibility & English requirements: https://www.ln.edu.hk/rpg/admission/requirement/admission-criteria-and-requirements
+  - Application routes & deadlines: https://www.ln.edu.hk/rpg/admission/application-for-admission
+
+---
+
+## 4. Selected Honors & Awards
+
+- **2026.11**: Gold Award with Congratulations of the Jury, 6th Asia Exhibition of Innovations and Inventions Hong Kong (*IDShield*)
+- **2026.11**: Best Paper Award, International Conference on Advanced Data Mining and Applications (ADMA 2026, *LLM4Rail*)
+- **2026.03**: Winner, Teaching Excellence Awards Scheme (TEAS) 2025/2026 (Incorporating Technologies in Teaching and Learning), Lingnan University
+- **2026.03**: Gold Medal, International Exhibition of Inventions Geneva (*IDShield*)
+- **2025.11**: IEEE Best Workshop Paper Award, IEEE Blockchain/SmartData/CPSCom/iThings/GreenCom/ICA3PP 2025
+- **2025.09**: Best Paper Award, IEEE International Conference on Network Protocols (ICNP 2025, *RA-Sketch*)
+- **2025.08**: Best Student Paper Runner-up, IEEE/ACM International Symposium on Quality of Service (IWQoS 2025, *LA-Sketch*)
+- **2024.04**: Merit Award, Teaching Excellence Awards Scheme (TEAS) 2023/2024, Lingnan University
+- **2020.12**: Best Paper Award, IEEE International Conference on Computer Communications (INFOCOM 2020)
+- **2013.10**: National Scholarship of China
+
+---
+
+## 5. Funded Research Projects (Highlights)
+
+Total secured funding as PI/Co-PI: **HK$5.58 million+** across **26 funded projects** (RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU). Full table: {{ site.url }}/projects
+
+- **2027.01 – 2029.12** | *A Comprehensive Framework for Personality-Aware Conversational AI: Data, Recognition, Induction, and Validation* | HK$662,234 | PI | RGC GRF
+- **2026.10 – 2029.06** | *Cross-University Common Core AI Literacy Network: Human-Centred, Responsible and Personalised Generative AI Learning* (IICA with PolyU, HKUST, EdUHK; total HK$1,310,000; under official UGC approval) | HK$600,000 (LU Lead portion) | PI (Lead) | UGC FITE
+- **2026.10 – 2027.12** | *Research Matching Grant* | HK$195,652 | PI | RGC
+- **2026.10 – 2027.12** | *Donation for AI-Empowered Intelligent Automotive Diagnostic Services* | HK$300,000 | PI | Industry
+- **2026.01 – 2027.12** | *Developing Multi-Agent-Based Language Teaching System: Personalized Tutoring and Contextual Simulation* (total HK$1,300,000) | HK$200,000 (Co-PI allocation) | Co-PI | UGC FITE
+- **2025.11 – 2026.08** | *Knowledge-Graph and LLM Complementary Intelligent Automotive Diagnostic System* | HK$900,000 | PI | Industry
+- **2025.10 – 2027.09** | *From Chat to Identity: Mitigating User Re-identification Risks in the Large Language Model Era* | HK$500,000 | PI | Lingnan University
+- **2024.07 – 2025.12** | *Big Data Analysis and Knowledge Discovery for the Taxi Industry in Hong Kong* | HK$392,700 | PI | Industry
+- **2023.03 – 2026.03** | *Balancing User Privacy and Data Utility in Mobile Crowdsensing* | HK$460,000 | PI | Lingnan University
+- **2019.03 – 2022.09** | *Multi-Stage Learning: An Effective Learning Paradigm for Multistage Systems* | HK$500,000 | PI | PolyU
+
+---
+
+## 6. Academic Service & Teaching
+
+Full details: {{ site.url }}/service and {{ site.url }}/teaching
+
+- **Editorial Boards**:
+  - Youth Editorial Board Member, *Big Data Mining and Analytics (BDMA)*, Tsinghua University Press
+  - Youth Editorial Board Member, *Journal of Wuhan University (Natural Science Edition)* (《武漢大學學報（理學版）》)
+- **Guest Editorships (2025)**: *CAAI Artificial Intelligence Research*, *IET Software*, *CCF Transactions on Pervasive Computing and Interaction*, *Cognitive Robotics*, *EURASIP Journal on Wireless Communications and Networking*.
+- **Conference & Workshop Organization**: ICAIT 2026 Workshop (Digital Twin-Augmented LLM Agents), IEEE ICDM 2026 Workshop (HDAI 2026), IEEE MASS 2026 Workshop (NMIC 2026), BESC 2026 & 2024, GPC 2025.
+- **Technical Program Committees**: AAAI (2026, 2027), IEEE INFOCOM (2027), ACM WWW (2026), ACM MM (2026), ACM CIKM (2026), IEEE ICDM (2026), DASFAA (2027), BESC (2025), ICDSC (2025), IEEE MASS (2022).
+- **Selected Courses Taught**:
+  - Lingnan University: CDS536 Data Science Projects (PG), CDS529 Project for AI & Business Analytics (PG), CCC8015 Generative Artificial Intelligence (UG Common Core, Coordinator), BUS1102 Statistics for Business (UG), CDS4004 Web Technologies and Social Networks (UG).
+  - PolyU: COMP4442 Service and Cloud Computing, COMP4911 Capstone Project, COMP1011 Programming Fundamentals.
+
+---
+
+## 7. Complete Publications ({{ site.data.publications.counts.total }} Total)
+
+Summary: {{ site.data.publications.counts.journal }} journal articles, {{ site.data.publications.counts.conference }} conference papers, {{ site.data.publications.counts.other }} other works; {{ site.data.publications.counts.ccfa }} CCF-A publications; {{ site.data.publications.counts.awards }} award-winning papers.
+Interactive bibliography: {{ site.url }}/publications | JSON: {{ site.url }}/publications.json
+{% for group in site.data.publications.groups %}
+### {{ group.label }}
+{% for p in group.items %}
+- **{{ p.title }}** — {{ p.authors }}. *{{ p.venue }}*, {{ p.year }}.{% if p.ccf != '' %} [{{ p.ccf }}]{% endif %}{% if p.jcr != '' %} [{{ p.jcr }}]{% endif %}{% if p.award != '' %} [Award: {{ p.award }}]{% endif %}{% if p.doi != '' %} DOI: https://doi.org/{{ p.doi }}{% elsif p.url != '' %} URL: {{ p.url }}{% endif %}{% if p.pdf != '' %} PDF: {{ site.url }}{{ p.pdf }}{% endif %}
+{% endfor %}{% endfor %}

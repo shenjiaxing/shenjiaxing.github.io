@@ -54,6 +54,11 @@
   <link rel="alternate" hreflang="{% if is_zh %}zh-Hant{% else %}en{% endif %}" href="{{ canonical_url }}">
   <link rel="alternate" hreflang="{% if is_zh %}en{% else %}zh-Hant{% endif %}" href="{{ page.alt_url | prepend: seo_url }}">
 {% endif %}
+{% if seo_url != '' %}
+  <link rel="alternate" type="application/atom+xml" title="Jiaxing Shen · News &amp; Publications Feed" href="{{ '/feed.xml' | prepend: seo_url }}">
+  <link rel="alternate" type="application/json" title="Publications Dataset (JSON)" href="{{ '/publications.json' | prepend: seo_url }}">
+  <link rel="alternate" type="text/plain" title="LLM Context Index (llms.txt)" href="{{ '/llms.txt' | prepend: seo_url }}">
+{% endif %}
 
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{{ seo_title }}">
@@ -75,6 +80,19 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "{{ seo_url }}/#website",
+      "name": "Jiaxing Shen · A2HD Lab",
+      "alternateName": "沈家星 · 智動實驗室",
+      "url": "{{ seo_url }}/",
+      "inLanguage": ["en", "zh-Hant"],
+      "publisher": { "@id": "{{ seo_url }}/#person" },
+      "about": [
+        { "@id": "{{ seo_url }}/#person" },
+        { "@id": "{{ seo_url }}/a2hd#lab" }
+      ]
+    },
+    {
       "@type": "Person",
       "@id": "{{ seo_url }}/#person",
       "name": "Jiaxing Shen",
@@ -86,6 +104,12 @@
       "image": "{{ seo_url }}/images/avatar.png",
       "email": "mailto:{{ site.author.email }}",
       "telephone": "{{ site.author.phone }}",
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": "Lingnan University",
+        "department": "Division of Artificial Intelligence, School of Data Science",
+        "url": "https://www.ln.edu.hk/sds/dai"
+      },
       "affiliation": {
         "@type": "CollegeOrUniversity",
         "name": "Lingnan University",
@@ -96,10 +120,40 @@
         { "@type": "CollegeOrUniversity", "name": "The Hong Kong Polytechnic University" },
         { "@type": "CollegeOrUniversity", "name": "Jilin University" }
       ],
+      "memberOf": [
+        { "@type": "Organization", "name": "China Computer Federation (CCF) — Senior Member" },
+        { "@type": "Organization", "name": "Institute of Electrical and Electronics Engineers (IEEE)" },
+        { "@type": "Organization", "name": "Association for Computing Machinery (ACM)" }
+      ],
+      "knowsAbout": [
+        "Human-Centred Artificial Intelligence",
+        "Adaptive Intelligent Systems",
+        "Human Dynamics",
+        "Large Language Models",
+        "Personality-Aware Dialogue Systems",
+        "AI Privacy and Trustworthiness",
+        "Dialogue Attribution and Behavioural Fingerprinting",
+        "Domain-Specific AI Evaluation",
+        "Mobile and Ubiquitous Computing",
+        "Spatio-Temporal Data Mining",
+        "Network Traffic Measurement"
+      ],
+      "award": [
+        "Gold Award with Congratulations of the Jury, 6th Asia Exhibition of Innovations and Inventions Hong Kong (2026, IDShield)",
+        "Best Paper Award, ADMA 2026 (LLM4Rail)",
+        "Winner, Lingnan University Teaching Excellence Awards Scheme 2025/2026",
+        "Gold Medal, International Exhibition of Inventions Geneva (2026, IDShield)",
+        "IEEE Best Workshop Paper Award (2025)",
+        "Best Paper Award, IEEE ICNP 2025 (RA-Sketch)",
+        "Best Student Paper Runner-up, IEEE/ACM IWQoS 2025 (LA-Sketch)",
+        "Merit Award, Lingnan University Teaching Excellence Awards Scheme 2023/2024",
+        "Best Paper Award, IEEE INFOCOM 2020"
+      ],
       "sameAs": [
         "{{ site.author.googlescholar }}",
         "{{ site.author.dblp }}",
-        "{{ site.author.orcid }}"
+        "{{ site.author.orcid }}",
+        "{{ site.author.faculty_url }}"
       ]
     },
     {
@@ -107,11 +161,21 @@
       "@id": "{{ seo_url }}/a2hd#lab",
       "name": "Adaptive AI & Human Dynamics (A2HD) Lab",
       "alternateName": "智動實驗室",
+      "description": "Research lab at Lingnan University studying human dynamics, adaptive intelligence, domain-specific AI evaluation, and privacy & trust in human-centred AI.",
       "url": "{{ seo_url }}/a2hd",
       "logo": "{{ seo_url }}/images/a2hd-icon.png",
+      "email": "mailto:{{ site.author.email }}",
+      "knowsAbout": [
+        "Human Dynamics",
+        "Adaptive Intelligence",
+        "Domain-Specific AI Evaluation",
+        "AI Privacy and Trustworthiness",
+        "Human-Centred Generative AI"
+      ],
       "parentOrganization": {
         "@type": "CollegeOrUniversity",
-        "name": "Lingnan University"
+        "name": "Lingnan University",
+        "url": "https://www.ln.edu.hk"
       },
       "founder": { "@id": "{{ seo_url }}/#person" }
     }

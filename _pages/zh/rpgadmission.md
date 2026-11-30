@@ -12,8 +12,8 @@ author_profile: true
 {% assign phd_subject = 'RPG Application – Your Name – Research Area' %}
 {% assign phd_subject_encoded = phd_subject | url_encode | replace: '+', '%20' %}
 
-<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/rpgadmission.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="{{ '/assets/css/rpgadmission.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="a2hd-overview recruitment">
   <header class="a2hd-intro">
@@ -117,4 +117,68 @@ author_profile: true
     </ul>
     <p>歡迎<a href="mailto:{{ site.author.email }}?subject=Postdoctoral%20Enquiry">電郵聯絡沈家星博士</a>洽談當前名額與合作方向。</p>
   </section>
+
+  <section class="recruitment-section" aria-labelledby="recruitment-faq">
+    <h2 id="recruitment-faq">常見問題</h2>
+    <dl class="recruitment-faq">
+      <div class="recruitment-faq__item">
+        <dt>沈家星博士目前是否招收博士生與博士後？</dt>
+        <dd>是的。香港嶺南大學智動實驗室（A2HD Lab）目前{{ recruitment.phd_opening_zh }}，並全年歡迎博士後研究員來信諮詢合作。</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>智動實驗室主要研究哪些方向？</dt>
+        <dd>實驗室圍繞以人為本的人工智能展開四大方向：理解人類動態（行為、語音與人格建模）、模型適配（個性化與自適應推理大語言模型）、垂域任務驗證（教育、智慧出行與工業診斷評測）及隱私與可信（對話溯源、機器遺忘、模型水印與公平性）。</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>實驗室提供哪些算力與數據資源？</dt>
+        <dd>團隊成員可使用高效能計算集群，包括至少八張 94 GB 顯存的 NVIDIA H100 NVL GPU，以及來自 RGC、UGC 與產業合作項目的真實交通出行、汽車維修診斷及跨學科數據集。</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>申請博士或博士後需要提交哪些材料？</dt>
+        <dd>請電郵至 {{ site.author.email }}（博士申請建議標題「{{ phd_subject }}」，博士後請註明「Postdoctoral Enquiry」），附上個人簡歷（CV）、完整學位成績單、一頁研究陳述（說明與實驗室方向的契合點）及代表性論文或寫作樣本（如有）。</dd>
+      </div>
+    </dl>
+  </section>
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-Hant",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "沈家星博士目前是否招收博士生與博士後？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ "是的。香港嶺南大學智動實驗室（A2HD Lab）目前" | append: recruitment.phd_opening_zh | append: "，並全年歡迎博士後研究員來信諮詢合作。" | jsonify }}
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "智動實驗室主要研究哪些方向？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "實驗室圍繞以人為本的人工智能展開四大方向：理解人類動態（行為、語音與人格建模）、模型適配（個性化與自適應推理大語言模型）、垂域任務驗證（教育、智慧出行與工業診斷評測）及隱私與可信（對話溯源、機器遺忘、模型水印與公平性）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "實驗室提供哪些算力與數據資源？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "團隊成員可使用高效能計算集群，包括至少八張 94 GB 顯存的 NVIDIA H100 NVL GPU，以及來自 RGC、UGC 與產業合作項目的真實交通出行、汽車維修診斷及跨學科數據集。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "申請博士或博士後需要提交哪些材料？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ "請電郵至 " | append: site.author.email | append: "（博士申請建議標題「" | append: phd_subject | append: "」，博士後請註明「Postdoctoral Enquiry」），附上個人簡歷（CV）、完整學位成績單、一頁研究陳述（說明與實驗室方向的契合點）及代表性論文或寫作樣本（如有）。" | jsonify }}
+      }
+    }
+  ]
+}
+</script>

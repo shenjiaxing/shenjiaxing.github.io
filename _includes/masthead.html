@@ -25,9 +25,8 @@
 
 <header class="site-header" role="banner">
   <div class="site-header__inner">
-    <a class="site-brand" href="{{ home_url | relative_url }}">
+    <a class="site-brand" href="{{ home_url | relative_url }}" aria-label="{{ brand_label }}" title="{{ brand_label }}">
       <img class="site-brand__icon" src="{{ '/images/a2hd-icon.png' | relative_url }}" alt="" width="28" height="28">
-      <span class="site-brand__name">{{ brand_label }}</span>
     </a>
 
     <div class="site-header__controls">

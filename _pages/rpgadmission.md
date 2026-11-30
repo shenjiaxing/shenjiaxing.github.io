@@ -11,8 +11,8 @@ author_profile: true
 {% assign phd_subject = 'RPG Application – Your Name – Research Area' %}
 {% assign phd_subject_encoded = phd_subject | url_encode | replace: '+', '%20' %}
 
-<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/rpgadmission.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/a2hd.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="{{ '/assets/css/rpgadmission.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="a2hd-overview recruitment">
   <header class="a2hd-intro">
@@ -116,4 +116,69 @@ author_profile: true
     </ul>
     <p>To ask about current openings and research fit, <a href="mailto:{{ site.author.email }}?subject=Postdoctoral%20Enquiry">email Dr. Jiaxing Shen</a>.</p>
   </section>
+
+  <section class="recruitment-section" aria-labelledby="recruitment-faq">
+    <h2 id="recruitment-faq">Frequently asked questions</h2>
+    <dl class="recruitment-faq">
+      <div class="recruitment-faq__item">
+        <dt>Is Dr. Jiaxing Shen currently recruiting PhD students and postdocs?</dt>
+        <dd>Yes. The A2HD Lab at Lingnan University currently has {{ recruitment.phd_opening }} for PhD students and welcomes enquiries for Postdoctoral Fellow positions year-round.</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>What research areas does the A2HD Lab focus on?</dt>
+        <dd>The lab works on human-centred AI across four directions: human dynamics (behaviour, speech, and personality modelling), adaptive intelligence (personalised and compute-adaptive LLMs), domain-specific evaluation (education, mobility, and industrial diagnostics), and privacy &amp; trust (dialogue attribution, unlearning, watermarking, and fairness).</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>What computing and data resources are available in the lab?</dt>
+        <dd>Members have access to high-performance computing including at least eight NVIDIA H100 NVL (94 GB) GPUs, alongside real-world mobility, automotive repair, and interdisciplinary datasets from RGC, UGC, and industry-funded projects.</dd>
+      </div>
+      <div class="recruitment-faq__item">
+        <dt>How should prospective PhD or postdoctoral applicants apply?</dt>
+        <dd>Email Dr. Jiaxing Shen at {{ site.author.email }} (subject: "{{ phd_subject }}" for PhD or "Postdoctoral Enquiry" for postdocs) with a CV, academic transcripts, a one-page research statement explaining fit with A2HD Lab, and representative papers or writing samples if available.</dd>
+      </div>
+    </dl>
+  </section>
 </div>
+
+{% capture faq_recruiting_ans %}Yes. The A2HD Lab at Lingnan University currently has {{ recruitment.phd_opening }} for PhD students and welcomes enquiries for Postdoctoral Fellow positions year-round.{% endcapture %}
+{% capture faq_apply_ans %}Email Dr. Jiaxing Shen at {{ site.author.email }} (subject: "{{ phd_subject }}" for PhD or "Postdoctoral Enquiry" for postdocs) with a CV, academic transcripts, a one-page research statement explaining fit with A2HD Lab, and representative papers or writing samples if available.{% endcapture %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Dr. Jiaxing Shen currently recruiting PhD students and postdocs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ faq_recruiting_ans | strip | jsonify }}
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What research areas does the A2HD Lab focus on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The lab works on human-centred AI across four directions: human dynamics (behaviour, speech, and personality modelling), adaptive intelligence (personalised and compute-adaptive LLMs), domain-specific evaluation (education, mobility, and industrial diagnostics), and privacy & trust (dialogue attribution, unlearning, watermarking, and fairness)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What computing and data resources are available in the lab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Members have access to high-performance computing including at least eight NVIDIA H100 NVL (94 GB) GPUs, alongside real-world mobility, automotive repair, and interdisciplinary datasets from RGC, UGC, and industry-funded projects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should prospective PhD or postdoctoral applicants apply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ faq_apply_ans | strip | jsonify }}
+      }
+    }
+  ]
+}
+</script>

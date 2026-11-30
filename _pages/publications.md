@@ -118,6 +118,8 @@ author_profile: true
   No publications match the current filter and search query.
 </div>
 
+{% include publications-jsonld.html %}
+
 <script>
   (function () {
     var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.pub-filter-btn'));

@@ -1,0 +1,53 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Dr. Jiaxing Shen (沈家星) — Adaptive AI & Human Dynamics (A2HD) Lab
+
+> Dr. Jiaxing Shen is an Assistant Professor in the Division of Artificial Intelligence, School of Data Science, Lingnan University (Hong Kong). He directs the Adaptive AI & Human Dynamics (A2HD) Lab (智動實驗室) and is the Founding Programme Director of the MSc in Data Science. His research focuses on human-centred AI, adaptive intelligent systems, human dynamics, trustworthy and privacy-preserving LLMs, and domain-specific AI evaluation.
+
+## Quick Facts
+
+- **Name**: Dr. Jiaxing Shen (沈家星)
+- **Position**: Assistant Professor, Division of Artificial Intelligence, School of Data Science, Lingnan University, Hong Kong
+- **Leadership**: Director, Adaptive AI & Human Dynamics (A2HD) Lab; Founding Programme Director, MSc in Data Science (MScDS); Common Core Course Coordinator, Generative Artificial Intelligence (CCC8015)
+- **Contact**: {{ site.author.email }} | {{ site.author.phone }} | {{ site.author.location }}
+- **Research Output**: {{ site.data.publications.counts.total }} peer-reviewed publications ({{ site.data.publications.counts.ccfa }} CCF-A, {{ site.data.publications.counts.awards }} award-winning papers), HK$5.58M+ in secured PI/Co-PI funding across 26 projects, and Gold Medals at Geneva and Hong Kong international invention exhibitions (*IDShield*).
+- **Recruitment**: PhD openings ({{ site.data.a2hd_recruitment.phd_opening }}) and Postdoctoral Fellow enquiries welcome; lab computing includes at least 8× NVIDIA H100 NVL (94 GB) GPUs.
+
+## Core Pages (English)
+
+- [Home & Biography]({{ site.url }}/): Academic profile, selected publications, recent news, positions, education, and honors.
+- [A2HD Lab]({{ site.url }}/a2hd): Research map across 4 directions (Human Dynamics, Adaptive Intelligence, Domain-Specific Evaluation, Privacy & Trust), flagship systems & benchmarks, and lab members/alumni.
+- [Publications]({{ site.url }}/publications): Complete list of {{ site.data.publications.counts.total }} peer-reviewed publications with venues, tiers, awards, PDFs, DOIs, and BibTeX.
+- [Projects & Funding]({{ site.url }}/projects): 26 funded research projects totaling HK$5.58M+ from RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU.
+- [Join the A2HD Lab (PhD & Postdoc)]({{ site.url }}/rpgadmission): Current openings, compute/data resources, qualifications, and application instructions.
+- [Academic Service]({{ site.url }}/service): University leadership, Youth Editorial Board appointments (BDMA; Journal of Wuhan University Natural Science Edition), guest editorships, workshop organization, TPCs, and journal reviewing.
+- [Teaching]({{ site.url }}/teaching): Courses taught at Lingnan University and PolyU, plus Lingnan University Teaching Excellence Awards (2025/26 Winner, 2023/24 Merit).
+- [News Archive]({{ site.url }}/news): Chronological research milestones, acceptances, grants, and awards.
+
+## Traditional Chinese Pages (繁體中文)
+
+- [首頁與個人簡介]({{ site.url }}/zh/)
+- [智動實驗室（A2HD Lab）]({{ site.url }}/zh/a2hd)
+- [論文發表]({{ site.url }}/zh/publications)
+- [科研項目與資助]({{ site.url }}/zh/projects)
+- [招生與招聘]({{ site.url }}/zh/rpgadmission)
+- [學術服務]({{ site.url }}/zh/service)
+- [教學工作]({{ site.url }}/zh/teaching)
+- [最新動態]({{ site.url }}/zh/news)
+
+## Machine-Readable Resources
+
+- [Full Plain-Markdown Dossier (llms-full.txt)]({{ site.url }}/llms-full.txt): Single-file structured summary including biography, lab roster, grants, service, recruitment, and all {{ site.data.publications.counts.total }} publications.
+- [Publications JSON Feed]({{ site.url }}/publications.json): Structured JSON dataset of all publications with authors, venues, years, tiers, awards, DOIs, PDFs, and BibTeX.
+- [Atom News & Publications Feed]({{ site.url }}/feed.xml): Syndication feed of recent lab news and publications.
+- [XML Sitemap]({{ site.url }}/sitemap.xml): Canonical URL index.
+
+## Verified External Profiles
+
+- [Google Scholar]({{ site.author.googlescholar }})
+- [DBLP]({{ site.author.dblp }})
+- [ORCID]({{ site.author.orcid }})
+- [Lingnan University — Division of Artificial Intelligence]({{ site.author.faculty_url }})
+- [MSc in Data Science (Lingnan University)](https://www.ln.edu.hk/sds/dai/mscds/home)
