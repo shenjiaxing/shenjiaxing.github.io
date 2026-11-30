@@ -16,6 +16,13 @@ author_profile: true
 
 <h2>Editorial Service</h2>
 
+<h3>Editorial Board</h3>
+<ul>
+  <li><strong>Youth Editorial Board Member</strong>, <em>Big Data Mining and Analytics (BDMA)</em>, Tsinghua University Press.</li>
+  <li><strong>Youth Editorial Board Member</strong>, <em>Journal of Wuhan University (Natural Science Edition)</em>.</li>
+</ul>
+
+<h3>Guest Editorship</h3>
 <ul>
   <li><strong>Guest Editor</strong>, <em>CAAI Artificial Intelligence Research</em> (CAAI B), Special Issue on <a href="https://www.sciopen.com/journal/message_news/get_by_id?id=1910226686328782850&amp;issn=2097-194X" target="_blank" rel="noopener noreferrer">Emerging Techniques for Processing and Analyzing Graph Data (ET-PAGD)</a> (2025).</li>
   <li><strong>Lead Guest Editor</strong>, <em>IET Software</em> (CCF B), Special Issue on <a href="https://ietresearch.onlinelibrary.wiley.com/doi/toc/10.1049/IETSFW.SI-2025-000375" target="_blank" rel="noopener noreferrer">Real-Time Human Action Recognition in Video Sources for Surveillance Technologies</a> (2025).</li>

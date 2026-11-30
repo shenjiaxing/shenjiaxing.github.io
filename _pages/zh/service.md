@@ -17,6 +17,13 @@ author_profile: true
 
 <h2>期刊編委與客座編輯</h2>
 
+<h3>期刊編委</h3>
+<ul>
+  <li><strong>青年編委</strong>，<em>Big Data Mining and Analytics（BDMA）</em>，清華大學出版社。</li>
+  <li><strong>青年編委</strong>，《武漢大學學報（理學版）》。</li>
+</ul>
+
+<h3>特刊客座編輯</h3>
 <ul>
   <li><strong>客座編輯</strong>，<em>CAAI Artificial Intelligence Research</em>（CAAI B），專刊：<a href="https://www.sciopen.com/journal/message_news/get_by_id?id=1910226686328782850&amp;issn=2097-194X" target="_blank" rel="noopener noreferrer">Emerging Techniques for Processing and Analyzing Graph Data (ET-PAGD)</a>（2025）。</li>
   <li><strong>首席客座編輯</strong>，<em>IET Software</em>（CCF B），專刊：<a href="https://ietresearch.onlinelibrary.wiley.com/doi/toc/10.1049/IETSFW.SI-2025-000375" target="_blank" rel="noopener noreferrer">Real-Time Human Action Recognition in Video Sources for Surveillance Technologies</a>（2025）。</li>
