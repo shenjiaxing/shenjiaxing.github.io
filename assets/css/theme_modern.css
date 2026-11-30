@@ -437,11 +437,11 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 14px;
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-subtle);
+  border: none;
+  border-radius: 0;
+  background: transparent;
   object-fit: cover;
-  box-shadow: 0 4px 14px rgba(24, 37, 52, 0.08);
+  box-shadow: none;
 }
 
 .profile-card__name {
@@ -630,7 +630,7 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   }
 
   .profile-card__avatar {
-    border-radius: 10px;
+    border-radius: 0;
   }
 
   .profile-card__name {
@@ -1783,8 +1783,9 @@ html[data-theme="dark"] body {
 }
 
 [data-theme="dark"] .site-brand__icon {
-  background: #ffffff;
-  padding: 2px;
+  background: transparent;
+  padding: 0;
+  filter: invert(0.92) hue-rotate(180deg) brightness(1.08);
 }
 
 [data-theme="dark"] .site-nav__cta,
@@ -1812,9 +1813,9 @@ html[data-theme="dark"] body {
 }
 
 [data-theme="dark"] .profile-recruit-box__eyebrow img {
-  background: #ffffff;
-  border-radius: 3px;
-  padding: 1px;
+  background: transparent;
+  padding: 0;
+  filter: invert(0.92) hue-rotate(180deg) brightness(1.08);
 }
 
 [data-theme="dark"] .member-card--lead {
@@ -1897,9 +1898,10 @@ html[data-theme="dark"] body {
 }
 
 [data-theme="dark"] .a2hd-intro-heading img {
-  background: #f5f7fa;
-  padding: 0.35rem 0.55rem;
-  border-radius: 8px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  filter: invert(0.92) hue-rotate(180deg) brightness(1.08);
 }
 
 [data-theme="dark"] .support-logos {
