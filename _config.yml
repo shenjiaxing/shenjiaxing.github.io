@@ -10,7 +10,7 @@ title                    : "Jiaxing Shen"
 description              : "Assistant Professor in the Division of Artificial Intelligence at Lingnan University and Director of the Adaptive AI & Human Dynamics (A2HD) Lab."
 url                      : "https://shenjiaxing.win"
 baseurl                  : ""
-repository               : "shenjiaxing.github.io"
+repository               : "shenjiaxing/shenjiaxing.github.io"
 google_scholar_stats_use_cdn : false
 
 # Google Analytics
