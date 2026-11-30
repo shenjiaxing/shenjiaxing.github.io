@@ -44,14 +44,14 @@ author_profile: true
     </thead>
     <tbody>
       <tr>
-        <td class="grants-table__period">2027.01 – 2029.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2027.01 –</span> <span class="grants-table__period-end">2029.12</span></td>
         <td><span class="grants-table__title">A Comprehensive Framework for Personality-Aware Conversational AI: Data, Recognition, Induction, and Validation</span></td>
         <td class="grants-table__amount">662,234</td>
         <td>PI</td>
         <td><span class="pill pill--ccfa">RGC GRF</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.10 – 2029.06</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.10 –</span> <span class="grants-table__period-end">2029.06</span></td>
         <td>
           <span class="grants-table__title">Cross-University Common Core AI Literacy Network: Human-Centred, Responsible and Personalised Generative AI Learning</span>
           <span class="grants-table__sub">Lingnan-led IICA with PolyU, HKUST, and EdUHK · Total budget: HK$1,310,000 (LU Lead portion: HK$600,000) · Under official UGC approval</span>
@@ -61,28 +61,28 @@ author_profile: true
         <td><span class="pill pill--ccfa">UGC FITE</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.10 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.10 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">Research Matching Grant</span></td>
         <td class="grants-table__amount">195,652</td>
         <td>PI</td>
         <td><span class="pill pill--ccfa">RGC</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.10 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.10 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">Donation for AI-Empowered Intelligent Automotive Diagnostic Services</span></td>
         <td class="grants-table__amount">300,000</td>
         <td>PI</td>
         <td><span class="pill pill--jcrq1">Industry</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.08 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.08 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">Generative AI and Human Dynamics: Shaping the Future of Human–AI Collaboration 2026</span></td>
         <td class="grants-table__amount">65,000</td>
         <td>PI</td>
         <td><span class="pill pill--ccfb">JHMUA</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.01 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.01 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td>
           <span class="grants-table__title">Developing Multi-Agent-Based Language Teaching System: Personalized Tutoring and Contextual Simulation</span>
           <span class="grants-table__sub">Total project grant: HK$1,300,000 (PI/Co-PI allocation: HK$200,000)</span>
@@ -92,21 +92,21 @@ author_profile: true
         <td><span class="pill pill--ccfa">UGC FITE</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.11 – 2026.08</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.11 –</span> <span class="grants-table__period-end">2026.08</span></td>
         <td><span class="grants-table__title">Knowledge-Graph and LLM Complementary Intelligent Automotive Diagnostic System</span></td>
         <td class="grants-table__amount">900,000</td>
         <td>PI</td>
         <td><span class="pill pill--jcrq1">Industry</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.06 – 2026.06</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.06 –</span> <span class="grants-table__period-end">2026.06</span></td>
         <td><span class="grants-table__title">Generative AI and Human Dynamics: Shaping the Future of Human–AI Collaboration 2025</span></td>
         <td class="grants-table__amount">90,000</td>
         <td>PI</td>
         <td><span class="pill pill--ccfb">JHMUA</span></td>
       </tr>
       <tr>
-        <td class="grants-table__period">2024.07 – 2025.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2024.07 –</span> <span class="grants-table__period-end">2025.12</span></td>
         <td><span class="grants-table__title">Big Data Analysis and Knowledge Discovery for the Taxi Industry in Hong Kong</span></td>
         <td class="grants-table__amount">392,700</td>
         <td>PI</td>
@@ -131,126 +131,126 @@ author_profile: true
     </thead>
     <tbody>
       <tr>
-        <td class="grants-table__period">2026.09 – 2027.08</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.09 –</span> <span class="grants-table__period-end">2027.08</span></td>
         <td><span class="grants-table__title">Prompt-Enhanced Logit Adaptation for Transferable Personality-Trait Steering in Large Language Models</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.07 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.07 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">LLM-Enabled Misconception Diagnosis and Elimination for Large-Enrolment Computing Courses</span></td>
         <td class="grants-table__amount">180,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.01 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.01 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">Personalised Learning at Lingnan University: Integrating Adaptive AI into CCC8015 GAI Course</span></td>
         <td class="grants-table__amount">200,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.01 – 2027.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.01 –</span> <span class="grants-table__period-end">2027.12</span></td>
         <td><span class="grants-table__title">Adaptive Personality Profiling for Real-Time Dialogue Systems</span></td>
         <td class="grants-table__amount">100,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2026.01 – 2027.03</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2026.01 –</span> <span class="grants-table__period-end">2027.03</span></td>
         <td><span class="grants-table__title">Task-Dependent Bias Detection and Mitigation in Educational Generative AI Systems</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.12 – 2027.05</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.12 –</span> <span class="grants-table__period-end">2027.05</span></td>
         <td><span class="grants-table__title">Investigating and Mitigating Bias in Task-Dependent Generative AI</span></td>
         <td class="grants-table__amount">80,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.10 – 2027.09</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.10 –</span> <span class="grants-table__period-end">2027.09</span></td>
         <td><span class="grants-table__title">From Chat to Identity: Mitigating User Re-identification Risks in the Large Language Model Era</span></td>
         <td class="grants-table__amount">500,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.09 – 2026.01</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.09 –</span> <span class="grants-table__period-end">2026.01</span></td>
         <td><span class="grants-table__title">AI Innovations and Entrepreneurship: Bridging Global Research and Local Industry</span></td>
         <td class="grants-table__amount">189,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.08 – 2026.08</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.08 –</span> <span class="grants-table__period-end">2026.08</span></td>
         <td><span class="grants-table__title">Knowledge Graph-Driven Large Language Models for Automotive Diagnostic Services</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.07 – 2026.06</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.07 –</span> <span class="grants-table__period-end">2026.06</span></td>
         <td><span class="grants-table__title">Multiresolution Taxi Demand Prediction using Spatiotemporal Graph Neural Networks</span></td>
         <td class="grants-table__amount">36,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.02 – 2026.01</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.02 –</span> <span class="grants-table__period-end">2026.01</span></td>
         <td><span class="grants-table__title">Advancing Personality-Aware Conversational AI: Dataset Development and Dialogue Transformation Using LLMs</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2025.01 – 2026.07</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2025.01 –</span> <span class="grants-table__period-end">2026.07</span></td>
         <td><span class="grants-table__title">Unveiling a New Era of Mobile Crowdsensing: Balancing Privacy and Utility via Context-Aware Techniques</span></td>
         <td class="grants-table__amount">100,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2024.07 – 2025.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2024.07 –</span> <span class="grants-table__period-end">2025.12</span></td>
         <td><span class="grants-table__title">Robust Volatile Traffic Demand Prediction: When Deep Learning Meets Mobile Crowdsensing</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2023.06 – 2025.02</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2023.06 –</span> <span class="grants-table__period-end">2025.02</span></td>
         <td><span class="grants-table__title">Acoustic-Based Contact-Free Gesture Recognition for Human–Computer Interaction</span></td>
         <td class="grants-table__amount">79,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2023.05 – 2025.10</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2023.05 –</span> <span class="grants-table__period-end">2025.10</span></td>
         <td><span class="grants-table__title">Knowledge Graph-Based Recommendation Framework for Manual Network Configuration</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2023.03 – 2026.03</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2023.03 –</span> <span class="grants-table__period-end">2026.03</span></td>
         <td><span class="grants-table__title">Balancing User Privacy and Data Utility in Mobile Crowdsensing</span></td>
         <td class="grants-table__amount">460,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2023.01 – 2024.12</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2023.01 –</span> <span class="grants-table__period-end">2024.12</span></td>
         <td><span class="grants-table__title">Preserving Implicative Privacy via Context-Aware Generative Approaches in Mobile Crowdsensing</span></td>
         <td class="grants-table__amount">50,000</td>
         <td>PI</td>
         <td>LU</td>
       </tr>
       <tr>
-        <td class="grants-table__period">2019.03 – 2022.09</td>
+        <td class="grants-table__period"><span class="grants-table__period-start">2019.03 –</span> <span class="grants-table__period-end">2022.09</span></td>
         <td><span class="grants-table__title">Multi-Stage Learning: An Effective Learning Paradigm for Multistage Systems</span></td>
         <td class="grants-table__amount">500,000</td>
         <td>PI</td>

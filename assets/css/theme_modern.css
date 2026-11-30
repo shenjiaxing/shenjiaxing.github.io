@@ -1448,6 +1448,8 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  container-type: inline-size;
+  container-name: grants-table;
   margin: 0.75rem 0 1.6rem;
   border: 0;
   border-radius: var(--radius-md);
@@ -1494,6 +1496,37 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   font-weight: 600;
   font-size: 0.8rem;
   color: var(--ink-muted);
+}
+
+.grants-table__period-start,
+.grants-table__period-end {
+  white-space: nowrap;
+}
+
+@container grants-table (max-width: 760px) {
+  .grants-table__period {
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .grants-table__period-start,
+  .grants-table__period-end {
+    display: block;
+  }
+}
+
+@supports not (container-type: inline-size) {
+  @media (max-width: 1100px) and (min-width: 961px), (max-width: 780px) {
+    .grants-table__period {
+      white-space: normal;
+      line-height: 1.35;
+    }
+
+    .grants-table__period-start,
+    .grants-table__period-end {
+      display: block;
+    }
+  }
 }
 
 .grants-table__amount {
