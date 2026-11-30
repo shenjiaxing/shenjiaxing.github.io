@@ -216,7 +216,7 @@ table.date-ul.tbc2 .date-range-separator {
     background : linear-gradient(to bottom right, var(--jcrq2) 0%, var(--jcrq1) 100%);
     box-shadow: 1px 1px 1px -1px black;
 /*    background: var(--jcrq1);*/
-    line-height: 1.1 em;
+    line-height: 1.1;
     font-size: 12px;
   }
 

@@ -7,31 +7,32 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
-    
   </head>
 
   <body>
-
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    <div id="main" role="main">
-      <div class="sidebar-container">
-      {% include sidebar.html %}
-      </div>
-      <div class="content-container">
-        <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-          {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-          <div class="page__inner-wrap">
-            <section class="page-content" itemprop="text">
-              {{ content }}
-            </section>
-          </div>
+    <div id="main" class="site-shell" role="main">
+      {% if page.author_profile != false %}
+        <aside class="site-sidebar" aria-label="Researcher profile">
+          {% include sidebar.html %}
+        </aside>
+      {% endif %}
+
+      <div class="site-content">
+        <article class="page-article" itemscope itemtype="https://schema.org/WebPage">
+          {% if page.title and page.title != '' %}
+            <meta itemprop="name" content="{{ page.title | strip_html | strip_newlines | escape_once }}">
+          {% endif %}
+          <section class="page-content" itemprop="mainContentOfPage">
+            {{ content }}
+          </section>
         </article>
       </div>
     </div>
-  
-  {% include scripts.html %}
 
+    {% include footer.html %}
+    {% include scripts.html %}
   </body>
 </html>

@@ -1,68 +1,192 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Dr. Jiaxing Shen is an Assistant Professor in the Division of Artificial Intelligence at Lingnan University and Director of the Adaptive AI & Human Dynamics (A2HD) Lab."
 author_profile: true
 ---
 
-Dr. Jiaxing Shen is an Assistant Professor in the Division of Artificial Intelligence at Lingnan University, where he directs the [Adaptive AI & Human Dynamics (A2HD) Lab](/a2hd) and serves as the founding Programme Director of the MSc in Data Science. His research focuses on human-centred AI, particularly adaptive intelligent systems grounded in an understanding of human behaviour and context.
+<div class="home-hero__eyebrow">Adaptive AI &amp; Human Dynamics (A2HD) Lab</div>
+<h1 class="home-hero__title">Human-centred AI at Lingnan University</h1>
+
+<div class="home-bio--full" markdown="1">
+Dr. Jiaxing Shen is an Assistant Professor in the [Division of Artificial Intelligence](https://www.ln.edu.hk/sds/dai){: target="_blank" rel="noopener noreferrer"} at Lingnan University, where he directs the [Adaptive AI &amp; Human Dynamics (A2HD) Lab]({{ '/a2hd' | relative_url }}) and serves as the founding Programme Director of the MSc in Data Science. His research focuses on human-centred AI, particularly adaptive intelligent systems grounded in an understanding of human behaviour and context.
 
 His work brings together generative AI, dialogue systems, and mobile and ubiquitous computing to make intelligent systems more personalised, privacy-preserving, and trustworthy in real-world settings. Applications include education, healthcare, mobility, and intelligent services. His research has appeared in leading venues including ACM TOIS, IEEE TMC, IEEE TKDE, ICML, KDD, and The Web Conference, and has been recognised with Best Paper Awards at IEEE INFOCOM and IEEE ICNP, as well as a Gold Medal at the International Exhibition of Inventions Geneva.
+</div>
 
-Before joining Lingnan University, he was a joint postdoctoral fellow at MIT and The Hong Kong Polytechnic University and a visiting scholar at the MIT Media Lab.
+<div class="home-bio--compact" markdown="1">
+Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' | relative_url }}) at Lingnan University and is the founding Programme Director of the MSc in Data Science. His group studies how AI systems can adapt to people’s behaviour and needs while protecting their privacy.
+</div>
 
-<!-- Dr. Jiaxing Shen is an Assistant Professor in the Division of Artificial Intelligence at Lingnan University, a founding member of Lingnan University’s School of Data Science, and founding director of the Master of Science in Data Science programme. 
-His research is in human-centered AI, focusing on human dynamics and adaptive intelligent systems for real-world applications. 
-His work spans generative AI, dialogue systems, mobile and ubiquitous computing, and intelligent services, with applications in personalized systems, healthcare, and smart cities. 
-His research has appeared in venues including ACM TOIS, IEEE TMC, IEEE TKDE, WWW, and IEEE INFOCOM, and has received Best Paper Awards at INFOCOM and ICNP, as well as a Gold Medal at the Geneva International Exhibition of Inventions. 
-Before joining Lingnan, he was a joint postdoctoral fellow at MIT and The Hong Kong Polytechnic University and a visiting scholar at the MIT Media Lab. -->
+<div class="home-stats" aria-label="Research highlights">
+  <a class="home-stat" href="{{ '/publications' | relative_url }}">
+    <span class="home-stat__value">{{ site.data.publications.counts.total }}</span>
+    <span class="home-stat__label">Publications</span>
+  </a>
+  <a class="home-stat" href="#honors-and-awards">
+    <span class="home-stat__value">4</span>
+    <span class="home-stat__label">Best Paper Awards</span>
+  </a>
+  <a class="home-stat" href="{{ '/projects' | relative_url }}">
+    <span class="home-stat__value">HK$5.58M</span>
+    <span class="home-stat__label">PI / Co-PI Research Funding</span>
+  </a>
+  <a class="home-stat" href="{{ '/a2hd' | relative_url }}">
+    <span class="home-stat__value">2× Gold</span>
+    <span class="home-stat__label">Geneva &amp; HK Invention Medals</span>
+  </a>
+</div>
 
-<!-- Dr. Jiaxing Shen is an Assistant Professor in the [Division of Artificial Intelligence](https://www.ln.edu.hk/sds/dai), School of Data Science, Lingnan University, Hong Kong. He received his BE in Software Engineering from Jilin University and his PhD in Computer Science from The Hong Kong Polytechnic University. He was also a visiting scholar at the MIT Media Lab.
+<div class="section-header-row">
+  <h2>Selected Publications</h2>
+  <a class="section-header-row__link" href="{{ '/publications' | relative_url }}">All {{ site.data.publications.counts.total }} publications →</a>
+</div>
 
-His research interests include human-centric computing, context-aware computing, mobile computing, AIoT, and generative AI. His work focuses on understanding human dynamics and developing adaptive AI systems for real-world applications, including personalized services, smart cities, healthcare, and intelligent systems.
+<div class="featured-papers">
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">WWW '26</span>
+        <span class="pill pill--ccfa">CCF-A</span>
+        <span class="pill pill--award">Geneva &amp; HK Gold</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">The Chatbot Knows It’s You: Dialogue Attribution in Unauthenticated Human–LLM Sessions</a>
+      </h3>
+      <p class="featured-paper__authors">Wenxuan Wang, Zirui Liu, Haoxuan Kou, Xuefeng Liu, <strong>Jiaxing Shen*</strong></p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2026/wangchatbot.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+      <a class="action-link" href="https://doi.org/10.1145/3774904.3793048" target="_blank" rel="noopener noreferrer">DOI</a>
+    </div>
+  </article>
 
-His research has been published in leading journals and conferences, including ACM TOIS, IEEE TMC, IEEE TKDE,ACM WWW, and IEEE INFOCOM. His works have received Best Papers at IEEE INFOCOM 2020 and ICNP 2025. He welcomes collaborations in human-centered, adaptive, and application-driven AI. -->
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">ICML '26</span>
+        <span class="pill pill--ccfa">CCF-A</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="https://icml.cc/virtual/2026/poster/62071" target="_blank" rel="noopener noreferrer">QuantWear: Quantum-Scale Wear Particle Detection for Jet Engine Diagnosis</a>
+      </h3>
+      <p class="featured-paper__authors">Zheng Wang, Yanwen Wang, Tianyu Fang, <strong>Jiaxing Shen</strong>, Yisen Kang, Di Wu, Yuanqing Zheng</p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2026/wangquantwear.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+      <a class="action-link" href="https://icml.cc/virtual/2026/poster/62071" target="_blank" rel="noopener noreferrer">Link</a>
+    </div>
+  </article>
 
-<!-- Dr. Jiaxing Shen is an Assistant Professor in the [Division of Artificial Intelligence](https://www.ln.edu.hk/sds/dai) at the School of Data Science, Lingnan University, Hong Kong. 
-He holds a BE in Software Engineering from Jilin University and a PhD in Computer Science from The Hong Kong Polytechnic University. 
-He also studied at MIT Media Lab as a visiting scholar.
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">KDD '26</span>
+        <span class="pill pill--ccfa">CCF-A</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="{{ '/pdf/2026/liumachine.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Machine Unlearning on Trajectory Data: An Experimental Analysis</a>
+      </h3>
+      <p class="featured-paper__authors">Yuanjun Liu, <strong>Jiaxing Shen</strong>, Weiqi Wang, Jiangwen Li, Jiajie Xu, Lei Zhao, Haoran Xie, An Liu</p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2026/liumachine.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+    </div>
+  </article>
 
-Dr. Shen’s research focuses on advancing Artificial Intelligence (AI) and its transformative applications in real-world scenarios. His primary expertise lies in **AIoT-empowered Human Dynamics**, where he integrates AI and Internet of Things (IoT) technologies to decode human behavior, optimize decision-making processes, and deliver actionable insights for industries. 
-His work spans critical areas such as **Human-centric Computing**, **Context-aware Computing**, **Mobile Computing**, and **Generative AI**, with direct implications for sectors like smart cities, healthcare, personalized services, and intelligent systems.
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">ICNP '25</span>
+        <span class="pill pill--ccfb">CCF-B</span>
+        <span class="pill pill--award">Best Paper</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="https://doi.org/10.1109/ICNP65844.2025.11192332" target="_blank" rel="noopener noreferrer">RA-Sketch: A Unified Framework for Rapid and Accurate Sketch Configurations</a>
+      </h3>
+      <p class="featured-paper__authors">Kejun Guo, Fuliang Li, Yuting Liu, <strong>Jiaxing Shen</strong>, Xingwei Wang</p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2025/guo2025ra.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+      <a class="action-link" href="https://doi.org/10.1109/ICNP65844.2025.11192332" target="_blank" rel="noopener noreferrer">DOI</a>
+    </div>
+  </article>
 
-With over <span id='num_total'>NA</span> publications in top-tier journals (e.g., ACM TOIS, IEEE TMC, IEEE TKDE) and conferences (e.g., WWW, IEEE INFOCOM), Dr. Shen has established himself as a thought leader in applying cutting-edge AI techniques to solve complex challenges. His contributions have been recognized with several Best Paper Awards, including one at IEEE INFOCOM 2020, a premier venue for networking and communication research. -->
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">Findings of EMNLP '26</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="{{ '/publications#pub-kou2026pela' | relative_url }}">PeLA: Prompt-Enhanced Logit Adaptation for Personality-Trait Steering in LLMs</a>
+      </h3>
+      <p class="featured-paper__authors">Haoxuan Kou, Zirui Liu, Wenxuan Wang, <strong>Jiaxing Shen*</strong></p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/publications#pub-kou2026pela' | relative_url }}">Details</a>
+    </div>
+  </article>
 
-<!-- Dr. Shen is passionate about bridging academia and industry by leveraging AI innovations to drive practical solutions. He actively seeks collaborations with industry partners to develop AI-powered systems that address pressing societal and business needs. His current projects include exploring **Personalized Large Language Models (LLMs)** for tailored applications in customer engagement, education, and beyond.
-By combining interdisciplinary expertise with a focus on impactful AI applications, Dr. Shen’s work is aimed at fostering innovation and delivering measurable value across diverse domains. -->
+  <article class="featured-paper">
+    <div>
+      <div class="featured-paper__top">
+        <span class="pill pill--venue">ACM TOIS '24</span>
+        <span class="pill pill--ccfa">CCF-A</span>
+        <span class="pill pill--jcrq1">JCR-Q1</span>
+      </div>
+      <h3 class="featured-paper__title">
+        <a href="https://doi.org/10.1145/3655616" target="_blank" rel="noopener noreferrer">Personality-Affected Emotion Generation in Dialog Systems</a>
+      </h3>
+      <p class="featured-paper__authors">Zhiyuan Wen, Jiannong Cao, <strong>Jiaxing Shen*</strong>, Ruosong Yang, Shuaiqi Liu, Maosong Sun</p>
+    </div>
+    <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2024/wenpersonality2024.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+      <a class="action-link" href="https://doi.org/10.1145/3655616" target="_blank" rel="noopener noreferrer">DOI</a>
+    </div>
+  </article>
+</div>
 
+<div class="section-header-row">
+  <h2>Recent News</h2>
+  <a class="section-header-row__link" href="{{ '/news' | relative_url }}">Full news archive →</a>
+</div>
 
-# Recent News
-📌 **<a href="/rpgadmission.html" target="_parent">Seeking self-motivated PhD students and postdoctoral fellows.</a>**
-{% include_relative _news_by_year/2026.md %}
-<!-- # Work Experience
-- *2022.9* - *Now* Assistant Professor, Division of Artificial Intelligence, Lingnan University, Hong Kong SAR
-- *2020.2* - *2022.8* Research Assistant Professor, Department of Computing, The Hong Kong Polytechnic University, Hong Kong SAR
-{: class="date-ul tbc2"} -->
-
-
-# Qualifications 
-- *2017.9* - *2018.9* Visiting PhD, Media Lab, Massachusetts Institute of Technology, Boston
-- *2014.9* - *2019.7* PhD, Computer Science, The Hong Kong Polytechnic University, Hong Kong
-- *2010.9* - *2014.6* BE, Software Engineering, Jilin University, Changchun
-{: class="date-ul tbc2"}
-
-
-# Selected Honors and Awards
-- *2026.03* Teaching Excellence Award of Lingnan University.
-- *2025.09* **Best Paper Award** of IEEE International Conference on Network Protocols (ICNP).
-- *2025.08* **Best Student Paper Runner-up** of IEEE/ACM International Symposium on Quality of Service (IWQoS).
-<!-- - *2024.04* Merit Award in Teaching Excellence Awards of Lingnan University. -->
-- *2020.12* **Best Paper Award** of IEEE International Conference on Computer Communications (INFOCOM).
-<!-- - *2016.11* **Best Paper Award** of IEEE International Conferences on Ubiquitous Intelligence & Computing, Advanced and Trusted Computing, Scalable Computing and Communications, Cloud and Big Data Computing, Internet of People, and Smart World Congress. -->
-- *2013.10* National Scholarship of China
+- *2026.11* 🏆 Our invention **“IDShield: AI Behavioural Fingerprinting for Anonymous Dialogue Decode”** received the **Gold Award with Congratulations of the Jury** at the 6th Asia Exhibition of Innovations and Inventions Hong Kong.
+- *2026.11* 🏆 Our paper **“LLM4Rail: An LLM-Augmented Personalized Railway Services Platform”** won the **Best Paper Award** at ADMA 2026.
+- *2026.10* Our paper on combinatorial incentive mechanisms for spatial crowdsourcing was accepted by **IEEE Transactions on Networking** (CCF-A).
+- *2026.08* Papers **“PeLA”** (Findings of **EMNLP 2026**), **“AutoRepairBench”** (**CIKM 2026**), and two papers at **ICDM 2026** were accepted.
+- *2026.06* Awarded **RGC General Research Fund (GRF)** for personalised conversational AI.
+- *2026.05* Papers accepted by **ICML 2026** (*QuantWear*), **KDD 2026** (*Trajectory Unlearning*), **ACM TAAS**, and **IEEE Transactions on Networking**.
+- *2026.03* 🏆 Awarded **Winner** in the **Teaching Excellence Awards Scheme (TEAS)** 2025/2026 (Incorporating Technologies in Teaching and Learning) at Lingnan University.
+- *2026.03* 🏆 **IDShield** won a **Gold Medal** at the International Exhibition of Inventions Geneva.
 {: class="date-ul tbc"}
 
+## Academic Positions
 
-<span style="display: none;">
-<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=Lm2ocHX5LbyL6rdlFbrvkxSqjyv6SHWZChWgQZ7spQQ"></script>
-</span>
+Before joining Lingnan University, Dr. Shen was a Research Assistant Professor at The Hong Kong Polytechnic University, a joint postdoctoral fellow at MIT and PolyU, and a visiting PhD scholar at the MIT Media Lab.
+
+- *2022.09* - *Now* **Assistant Professor**, Division of Artificial Intelligence, School of Data Science, Lingnan University, Hong Kong
+- *2020.02* - *2022.08* **Research Assistant Professor**, Department of Computing, The Hong Kong Polytechnic University, Hong Kong
+- *2019.07* - *2020.01* **Joint Postdoctoral Fellow**, MIT &amp; The Hong Kong Polytechnic University
+{: class="date-ul tbc2"}
+
+## Education
+
+- *2017.09* - *2018.09* **Visiting PhD Scholar**, Media Lab, Massachusetts Institute of Technology (MIT), Cambridge, MA, USA
+- *2014.09* - *2019.07* **PhD in Computer Science**, The Hong Kong Polytechnic University, Hong Kong
+- *2010.09* - *2014.06* **BE in Software Engineering**, Jilin University, Changchun, China
+{: class="date-ul tbc2"}
+
+<h2 id="honors-and-awards">Selected Honors and Awards</h2>
+
+- *2026.11* **Gold Award with Congratulations of the Jury**, 6th Asia Exhibition of Innovations and Inventions Hong Kong (*IDShield*).
+- *2026.11* **Best Paper Award**, International Conference on Advanced Data Mining and Applications (ADMA).
+- *2026.03* **Winner, Teaching Excellence Award** (Incorporating Technologies in Teaching and Learning), Lingnan University.
+- *2026.03* **Gold Medal**, International Exhibition of Inventions Geneva (*IDShield*).
+- *2025.11* **IEEE Best Workshop Paper Award**, IEEE Blockchain/SmartData/CPSCom/iThings/GreenCom/ICA3PP.
+- *2025.09* **Best Paper Award**, IEEE International Conference on Network Protocols (ICNP).
+- *2025.08* **Best Student Paper Runner-up**, IEEE/ACM International Symposium on Quality of Service (IWQoS).
+- *2024.04* **Merit Award, Teaching Excellence Awards Scheme**, Lingnan University.
+- *2020.12* **Best Paper Award**, IEEE International Conference on Computer Communications (INFOCOM).
+- *2013.10* **National Scholarship of China**.
+{: class="date-ul tbc"}

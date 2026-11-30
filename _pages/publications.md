@@ -1,213 +1,221 @@
 ---
 permalink: /publications
 title: "Publications"
-excerpt: ""
+excerpt: "Peer-reviewed journal articles, conference papers, and award-winning research by Dr. Jiaxing Shen and the A2HD Lab."
 author_profile: true
 ---
 
-<style>
-  #bibtex_display .publication-year-group + .publication-year-group {
-    margin-top: 1.5rem;
-  }
+{% assign pubs = site.data.publications %}
 
-  #bibtex_display .publication-year {
-    margin: 0 0 0.75rem;
-    font-weight: 700;
-  }
+<h1>Publications</h1>
 
-  #bibtex_display .conference-title-link,
-  #bibtex_display .conference-title-link:visited {
-    color: #2e8b57 !important;
-  }
+<div class="pub-toolbar" role="region" aria-label="Publication filters">
+  <div class="pub-toolbar__row">
+    <div class="pub-filters" role="group" aria-label="Filter by category">
+      <button type="button" class="pub-filter-btn is-active" data-filter="all" aria-pressed="true">All ({{ pubs.counts.total }})</button>
+      <button type="button" class="pub-filter-btn" data-filter="journal" aria-pressed="false">Journals ({{ pubs.counts.journal }})</button>
+      <button type="button" class="pub-filter-btn" data-filter="conference" aria-pressed="false">Conferences ({{ pubs.counts.conference }})</button>
+      <button type="button" class="pub-filter-btn" data-filter="ccfa" aria-pressed="false">CCF-A ({{ pubs.counts.ccfa }})</button>
+      <button type="button" class="pub-filter-btn" data-filter="award" aria-pressed="false">Awards ({{ pubs.counts.awards }})</button>
+    </div>
 
-  #bibtex_display .conference-title-link:hover,
-  #bibtex_display .conference-title-link:focus {
-    color: #246b43 !important;
-  }
-</style>
+    <input
+      type="search"
+      id="pub-search-input"
+      class="pub-search"
+      placeholder="Search title, author, venue, year…"
+      aria-label="Search publications"
+    >
+  </div>
+
+  <nav class="pub-year-nav" id="pub-year-nav" aria-label="Jump to year">
+    <span>Jump to:</span>
+    {% for group in pubs.groups %}
+      <a href="#year-{{ group.slug }}" data-year-link="{{ group.slug }}">{{ group.label }}</a>
+    {% endfor %}
+  </nav>
+</div>
+
+<div class="pub-legend">
+  <span><strong>Jiaxing Shen</strong> in bold · <code>*</code> indicates corresponding author or co-first author.</span>
+  <span id="pub-result-summary" role="status" aria-live="polite" aria-atomic="true">Showing {{ pubs.counts.total }} of {{ pubs.counts.total }} publications</span>
+</div>
+
+<div id="pub-sections">
+  {% for group in pubs.groups %}
+    <section class="pub-year-section" id="year-{{ group.slug }}" data-year-group="{{ group.slug }}">
+      <h2 class="pub-year-heading">
+        <span>{{ group.label }}</span>
+        <span class="pub-year-count" data-year-count>{{ group.items | size }} papers</span>
+      </h2>
+
+      <ol class="pub-list" role="list">
+        {% for p in group.items %}
+          {% assign search_blob = p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: p.venue_short | append: ' ' | append: p.year | downcase %}
+          <li
+            id="{{ p.id }}"
+            class="pub-item{% if p.award != '' %} pub-item--award{% endif %}"
+            data-category="{{ p.category }}"
+            data-ccf="{{ p.ccf }}"
+            data-award="{% if p.award != '' %}1{% else %}0{% endif %}"
+            data-search="{{ search_blob | escape }}"
+          >
+            <div class="pub-item__header">
+              <span class="pill pill--venue">{{ p.venue_short }}</span>
+              {% if p.ccf == 'CCF-A' %}
+                <span class="pill pill--ccfa">CCF-A</span>
+              {% elsif p.ccf == 'CCF-B' %}
+                <span class="pill pill--ccfb">CCF-B</span>
+              {% endif %}
+              {% if p.jcr == 'JCR-Q1' %}
+                <span class="pill pill--jcrq1">JCR-Q1</span>
+              {% endif %}
+              {% if p.award != '' %}
+                <span class="pill pill--award">🏆 {{ p.award }}</span>
+              {% endif %}
+            </div>
+
+            <div class="pub-item__title">
+              {% if p.url != '' %}
+                <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>
+              {% elsif p.pdf != '' %}
+                <a href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>
+              {% else %}
+                <span>{{ p.title }}</span>
+              {% endif %}
+            </div>
+
+            <p class="pub-item__authors">{{ p.authors_html }}</p>
+            <p class="pub-item__venue"><em>{{ p.venue }}</em>, {{ p.year }}.</p>
+
+            <div class="pub-item__actions">
+              {% if p.pdf != '' %}
+                <a class="action-link" href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
+              {% endif %}
+              {% if p.doi != '' %}
+                <a class="action-link" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener noreferrer">DOI</a>
+              {% elsif p.url != '' %}
+                <a class="action-link" href="{{ p.url }}" target="_blank" rel="noopener noreferrer">Link</a>
+              {% endif %}
+              <button type="button" class="action-link pub-bib-toggle" aria-expanded="false">BibTeX</button>
+              <button type="button" class="action-link pub-bib-copy" data-copied-label="Copied">Copy BibTeX</button>
+            </div>
+
+            <pre class="pub-bibtex-box" hidden>{{ p.bibtex | escape }}</pre>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+</div>
+
+<div id="pub-empty-state" class="pub-empty-state" hidden>
+  No publications match the current filter and search query.
+</div>
 
 <script>
-  function getFieldText(entry, selector) {
-    var node = entry.querySelector(selector);
-    return node ? node.textContent.trim() : '';
-  }
+  (function () {
+    var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.pub-filter-btn'));
+    var searchInput = document.getElementById('pub-search-input');
+    var sections = Array.prototype.slice.call(document.querySelectorAll('.pub-year-section'));
+    var yearNav = document.getElementById('pub-year-nav');
+    var yearLinks = Array.prototype.slice.call(document.querySelectorAll('[data-year-link]'));
+    var summary = document.getElementById('pub-result-summary');
+    var emptyState = document.getElementById('pub-empty-state');
+    var totalCount = document.querySelectorAll('.pub-item').length;
+    var activeFilter = 'all';
 
-  function normalizeLabel(value) {
-    return (value || '')
-      .replace(/[-\s]+/g, ' ')
-      .trim()
-      .toUpperCase();
-  }
-
-  function getDisplayPriority(entry) {
-    var ccf = normalizeLabel(getFieldText(entry, '.ccf'));
-    var jcr = normalizeLabel(getFieldText(entry, '.jcr'));
-
-    if (ccf === 'CCF A') return 0;
-    if (ccf === 'CCF B') return 1;
-    if (jcr === 'JCR Q1') return 2;
-    return 3;
-  }
-
-  function getPublicationYearLabel(year) {
-    var numericYear = Number(year);
-
-    if (!isNaN(numericYear) && numericYear <= 2019) {
-      return '2019 and Before';
+    function matchesFilter(item) {
+      if (activeFilter === 'all') return true;
+      if (activeFilter === 'journal') return item.dataset.category === 'journal';
+      if (activeFilter === 'conference') return item.dataset.category === 'conference';
+      if (activeFilter === 'ccfa') return item.dataset.ccf === 'CCF-A';
+      if (activeFilter === 'award') return item.dataset.award === '1';
+      return true;
     }
 
-    return year;
-  }
+    function applyFilters() {
+      var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      var visibleTotal = 0;
+      var visibleYears = {};
 
-  function getPublicationYearSortValue(yearLabel) {
-    if (yearLabel === '2019 and Before') {
-      return 2019;
+      sections.forEach(function (section) {
+        var items = Array.prototype.slice.call(section.querySelectorAll('.pub-item'));
+        var visibleInSection = 0;
+
+        items.forEach(function (item) {
+          var ok = matchesFilter(item) && (!query || (item.dataset.search || '').indexOf(query) !== -1);
+          item.hidden = !ok;
+          if (ok) visibleInSection += 1;
+        });
+
+        section.hidden = visibleInSection === 0;
+        visibleYears[section.dataset.yearGroup] = visibleInSection > 0;
+        var countNode = section.querySelector('[data-year-count]');
+        if (countNode) {
+          countNode.textContent = visibleInSection + (visibleInSection === 1 ? ' paper' : ' papers');
+        }
+        visibleTotal += visibleInSection;
+      });
+
+      yearLinks.forEach(function (link) {
+        link.hidden = !visibleYears[link.dataset.yearLink];
+      });
+      if (yearNav) {
+        yearNav.hidden = visibleTotal === 0;
+      }
+
+      if (summary) {
+        summary.textContent = 'Showing ' + visibleTotal + ' of ' + totalCount + ' publications';
+      }
+      if (emptyState) {
+        emptyState.hidden = visibleTotal > 0;
+      }
     }
 
-    var numericYear = Number(yearLabel);
-    return isNaN(numericYear) ? -Infinity : numericYear;
-  }
-
-  function rebuildPublicationList(root) {
-    var entries = Array.from(root.querySelectorAll('.bibtexentry'));
-    if (!entries.length) return;
-
-    var groupedByYear = new Map();
-
-    entries.forEach(function(entry, index) {
-      var yearNode = entry.querySelector('.year');
-      var typeNode = entry.querySelector('.bibtextypekey');
-      var year = yearNode ? yearNode.textContent.trim() : 'Other';
-      var type = typeNode ? typeNode.textContent.trim().toUpperCase() : '';
-
-      entry.classList.remove('journal-entry', 'conference-entry', 'other-entry');
-
-      if (type === 'ARTICLE') {
-        entry.classList.add('journal-entry');
-      } else if (type === 'PROCEEDINGS' || type === 'INPROCEEDINGS') {
-        entry.classList.add('conference-entry');
-      } else {
-        entry.classList.add('other-entry');
-      }
-
-      if (!year) {
-        year = 'Other';
-      }
-
-      var yearLabel = getPublicationYearLabel(year);
-      var numericYear = Number(year);
-
-      if (!groupedByYear.has(yearLabel)) {
-        groupedByYear.set(yearLabel, []);
-      }
-
-      groupedByYear.get(yearLabel).push({
-        entry: entry,
-        index: index,
-        priority: getDisplayPriority(entry),
-        yearNumber: isNaN(numericYear) ? -Infinity : numericYear
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeFilter = btn.dataset.filter || 'all';
+        filterButtons.forEach(function (b) {
+          var isSelected = b === btn;
+          b.classList.toggle('is-active', isSelected);
+          b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        });
+        applyFilters();
       });
     });
 
-    var yearOrder = Array.from(groupedByYear.keys()).sort(function(a, b) {
-      if (a === 'Other') return 1;
-      if (b === 'Other') return -1;
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
 
-      var diff = getPublicationYearSortValue(b) - getPublicationYearSortValue(a);
-      return diff || String(b).localeCompare(String(a));
+    document.addEventListener('click', function (event) {
+      var toggleBtn = event.target.closest('.pub-bib-toggle');
+      if (toggleBtn) {
+        var item = toggleBtn.closest('.pub-item');
+        var box = item ? item.querySelector('.pub-bibtex-box') : null;
+        if (box) {
+          var willShow = box.hidden;
+          box.hidden = !willShow;
+          toggleBtn.setAttribute('aria-expanded', willShow ? 'true' : 'false');
+        }
+        return;
+      }
+
+      var copyBtn = event.target.closest('.pub-bib-copy');
+      if (copyBtn) {
+        var pubItem = copyBtn.closest('.pub-item');
+        var bibBox = pubItem ? pubItem.querySelector('.pub-bibtex-box') : null;
+        if (!bibBox) return;
+        var text = bibBox.textContent || '';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            var orig = copyBtn.textContent;
+            copyBtn.textContent = 'Copied!';
+            setTimeout(function () { copyBtn.textContent = orig; }, 1400);
+          });
+        }
+      }
     });
-
-    var fragment = document.createDocumentFragment();
-
-    yearOrder.forEach(function(year) {
-      var section = document.createElement('section');
-      section.className = 'publication-year-group';
-
-      var heading = document.createElement('h2');
-      heading.className = 'publication-year';
-      heading.textContent = year;
-      section.appendChild(heading);
-
-      groupedByYear.get(year)
-        .sort(function(left, right) {
-          if (year === '2019 and Before' && right.yearNumber !== left.yearNumber) {
-            return right.yearNumber - left.yearNumber;
-          }
-
-          return left.priority - right.priority || left.index - right.index;
-        })
-        .forEach(function(item) {
-          section.appendChild(item.entry);
-        });
-
-      fragment.appendChild(section);
-    });
-
-    root.innerHTML = '';
-    root.appendChild(fragment);
-  }
+  })();
 </script>
-
-<!-- # Publications  -->
-<div class="bibtex_template" style="padding-left: 1em;padding-right: 5%; display: flex;">
-    <div>
-      <div class="if url" style="display: inline-block">
-        <a class="bibtexVar" href="+URL+" extra="url" >
-          <span class="title"></span>
-        </a>
-      </div>
-      <div class="if !url" style="display: inline-block">
-        <div class="if doi">
-          <a class="bibtexVar" href="http://dx.doi.org/+DOI+" extra="doi" >
-            <span class="title"></span>
-          </a>
-        </div>
-        <div class="if !doi">
-          <a href="">
-            <span class="title"></span>
-          </a>
-        </div>
-      </div> 
-      <span class="if localpdf">[<a class="bibtexVar" href="/pdf/+LOCALPDF+.pdf" id="+LOCALPDF+" extra="localpdf">PDF</a>]</span>
-      <span class="ccf" style="display:none;"></span>
-      <span class="jcr" style="display:none;"></span>
-      <span class="if ccf==CCF A"><span class="ccfa">CCF-A</span></span>
-      <span class="if ccf==CCF B"><span class="ccfb">CCF-B</span></span>
-      <span class="if jcr==JCR Q1"><span class="jcrq1">JCR-Q1</span></span>
-      <span class="if note==Best Paper Award"><span class="best_paper">Best Paper🏆</span></span>
-      <span class="if note==Best Student Paper Runner-up"><span class="best_paper">Best Student Paper Runner-up</span></span>
-      <span class="if note==IEEE Best Workshop Paper"><span class="best_paper">IEEE Best Workshop Paper🏆</span></span>
-    </div>
-    <span class="author"></span>.
-    <span class="journal" style="font-style: italic;"></span>,
-    <span class="year"></span>.
-    <span class="bibtextypekey" style="display:none;"></span>
-    <br/>
-    <br/>
-</div>
-
-<div class="bibtex_structure">
-  <div class="sections BIBTEXTYPEKEY">
-    <div class="section ARTICLE">
-      <div class="sort year" extra="DESC number">
-        <h3 class="title"><span class='year'></span></h3>
-        <div class="templates"></div>
-      </div>
-    </div>
-    <div class="section PROCEEDINGS|INPROCEEDINGS">
-      <div class="sort year" extra="DESC number">
-        <h3 class="title"><span class='year'></span></h3>
-        <div class="templates"></div>
-      </div>
-    </div>
-    <div class="section misc|phdthesis|mastersthesis|bachelorsthesis|techreport|chapter">
-      <div class="sort year" extra="DESC number">
-        <div class="templates"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div id="bibtex_display" callback="rebuildPublicationList(bibtex_display);"></div>
-
-<p style="color: grey; text-align: right;">*:corresponding author(s) or co-first authors</p>

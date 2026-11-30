@@ -6,59 +6,41 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "SHEN Jiaxing"
-description              : "SMCCF, MIEEE, MACM"
+title                    : "Jiaxing Shen"
+description              : "Assistant Professor in the Division of Artificial Intelligence at Lingnan University and Director of the Adaptive AI & Human Dynamics (A2HD) Lab."
+url                      : "https://shenjiaxing.win"
+baseurl                  : ""
 repository               : "shenjiaxing.github.io"
 google_scholar_stats_use_cdn : false
 
-# google analytics
-google_analytics_id      :  "G-6JWW49BVWG"
+# Google Analytics
+google_analytics_id      : "G-6JWW49BVWG"
 
 # SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
-bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
-baidu_site_verification  :  "code-erBY35sVwM"
+google_site_verification :
+bing_site_verification   : "2E7D3C535D227A53094AB578D5EA2D36"
+baidu_site_verification  : "code-erBY35sVwM"
+og_image                 : "/images/avatar.jpg"
 
 # Site Author
 author:
-  name             : "SHEN Jiaxing"
-  avatar           : "images/android-chrome-512x512.png"
-  employer         : "images/employer.jpg"
-  # bio              : "Assistant Professor" 
-  location         : "C/1F, Lingnan Hub"
-  # pubmed -> phone
-  pubmed           : "2616 8377"
-  googlescholar    : "https://scholar.google.com/citations?user=amJMlVoAAAAJ"
+  name             : "Jiaxing Shen"
+  avatar           : "/images/avatar.jpg"
+  bio              : "Assistant Professor, Division of AI"
+  institution      : "Lingnan University, Hong Kong"
+  roles            : "Director, A2HD Lab · Founding Director, MScDS"
+  societies        : "SMCCF · MIEEE · MACM"
+  location         : "C/1F, Lingnan Hub, Lingnan University"
+  phone            : "+852 2616 8377"
   email            : "jiaxingshen@LN.edu.hk"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  # uri              : "SEK212/6"
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
+  faculty_url      : "https://www.ln.edu.hk/sds/dai"
+  googlescholar    : "https://scholar.google.com/citations?user=amJMlVoAAAAJ"
   dblp             : "https://dblp.org/pid/193/6060.html"
-  orcid            : "https://orcid.org/0000-0002-0833-0288" 
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           : 
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
-
+  orcid            : "https://orcid.org/0000-0002-0833-0288"
+  github           :
+  linkedin         :
+  researchgate     :
+  twitter          :
 
 # Reading Files
 include:
@@ -68,16 +50,26 @@ include:
 exclude:
   - docs
   - google_scholar_crawler
+  - private
+  - maintenance
+  - others
+  - scripts
+  - logo.graffle
+  - logo.png
+  - run_server.sh
+  - pdf/cv2023.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
   - .bundle
+  - .codex
   - .jekyll-assets-cache
   - .sass-cache
   - .github
   - CHANGELOG
   - Capfile
   - Gemfile
+  - Gemfile.lock
   - Gruntfile.js
   - LICENSE
   - README
@@ -119,7 +111,6 @@ kramdown:
 
 # Defaults
 defaults:
-  # _pages
   - scope:
       path: ""
       type: pages
@@ -131,12 +122,12 @@ defaults:
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
 
 # Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Shanghai
 
 
 # Plugins
@@ -155,7 +146,6 @@ whitelist:
   - jemoji
 
 # HTML Compression
-# - http://jch.penibelst.de/
 compress_html:
   clippings: all
   ignore:

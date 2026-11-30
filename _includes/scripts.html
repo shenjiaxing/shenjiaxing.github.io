@@ -1,134 +1,106 @@
-<bibtex src="./pub_journal.bib"></bibtex>
-<bibtex src="./pub_conference.bib"></bibtex>
-<bibtex src="./pub_other.bib"></bibtex>
-
-<script src="assets/js/main.min.js"></script>
-<script type="text/javascript" src="assets/js/bibtex_js.js"></script>
-
 <script>
-  (function ($) {
-    if (!$) {
-      return;
+  (function () {
+    // 1. Mobile navigation toggle
+    var toggle = document.querySelector('.site-nav-toggle');
+    var nav = document.getElementById('site-primary-nav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
     }
 
-    var monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    // 1b. Mobile profile "Contact & profiles" disclosure toggle
+    var profileToggle = document.querySelector('.profile-card__toggle');
+    var profileDetails = document.getElementById('profile-card-details');
+    if (profileToggle && profileDetails) {
+      profileToggle.addEventListener('click', function () {
+        var open = profileDetails.classList.toggle('is-open');
+        profileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
 
-    function getMonthAbbr(month) {
-      var monthIndex;
-      if (!month) {
-        return "";
+    // 2. Transform legacy markdown date lists (.date-ul.tbc / .date-ul.tbc2) into clean academic timeline pills
+    var monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+    function formatDateToken(raw) {
+      var text = (raw || '').trim();
+      if (!text) return '';
+      if (/^now$/i.test(text) || /^present$/i.test(text)) return 'Present';
+      var parts = text.split('.');
+      var year = parts[0] || '';
+      var month = parts[1] || '';
+      if (!month) return year;
+      var num = parseInt(month, 10);
+      if (!isNaN(num) && num >= 1 && num <= 12) {
+        return monthNames[num - 1] + ' ' + year;
       }
-      if (isNaN(parseInt(month, 10))) {
-        return month;
-      }
-      monthIndex = parseInt(month, 10) - 1;
-      return monthNames[monthIndex] || month;
+      return year + ' ' + month;
     }
 
-    function buildRibbon(year, month, day, yearClass) {
-      return $("<time>")
-        .addClass("date-as-calendar inline-flex size0_6x")
-        .append($("<span>").addClass("day").text(day || ""))
-        .append($("<span>").addClass("month").text(getMonthAbbr(month)))
-        .append($("<span>").addClass(yearClass || "year").text(year || ""));
+    function enhanceSingleDateLists() {
+      document.querySelectorAll('.date-ul.tbc > li').forEach(function (li) {
+        if (li.dataset.dateEnhanced) return;
+        var em = li.querySelector('em');
+        if (!em) return;
+        var dateLabel = formatDateToken(em.textContent);
+        var clone = li.cloneNode(true);
+        var firstEm = clone.querySelector('em');
+        if (firstEm) firstEm.remove();
+        var bodyHtml = clone.innerHTML.replace(/^\s*[-–—]\s*/, '').trim();
+
+        li.innerHTML = '';
+        li.classList.add('timeline-item');
+        var badge = document.createElement('span');
+        badge.className = 'timeline-date';
+        badge.textContent = dateLabel;
+        var body = document.createElement('div');
+        body.className = 'timeline-body';
+        body.innerHTML = bodyHtml;
+        li.appendChild(badge);
+        li.appendChild(body);
+        li.dataset.dateEnhanced = 'true';
+      });
     }
 
-    window.reload_time = function () {
-      $(".date-ul.tbc li").each(function () {
-        var $item = $(this);
-        var $em = $item.find("em").first();
-        var parts;
-        var dateText;
-        var contentText;
-        var container;
+    function enhanceRangeDateLists() {
+      document.querySelectorAll('.date-ul.tbc2 > li').forEach(function (li) {
+        if (li.dataset.dateEnhanced) return;
+        var ems = li.querySelectorAll('em');
+        if (ems.length < 2) return;
+        var startLabel = formatDateToken(ems[0].textContent);
+        var endLabel = formatDateToken(ems[1].textContent);
+        var clone = li.cloneNode(true);
+        var cEms = clone.querySelectorAll('em');
+        cEms[0].remove();
+        cEms[1].remove();
+        var bodyHtml = clone.innerHTML.replace(/^\s*[-–—]\s*/, '').trim();
 
-        if ($item.data("dateEnhanced") || !$em.length) {
-          return;
-        }
-
-        dateText = $em.text();
-        parts = dateText.split(".");
-        contentText = $item.html().replace($em.prop("outerHTML"), "").replace(/^\s*-\s*/, "").trim();
-
-        container = $("<div>")
-          .addClass("container")
-          .append(buildRibbon(parts[0], parts[1], parts[2], "year"))
-          .append($("<div>").addClass("content-div").html(contentText));
-
-        $item.html(container).data("dateEnhanced", true);
+        li.innerHTML = '';
+        li.classList.add('timeline-item', 'timeline-item--range');
+        var badge = document.createElement('span');
+        badge.className = 'timeline-date timeline-date--range';
+        badge.textContent = startLabel + ' – ' + endLabel;
+        var body = document.createElement('div');
+        body.className = 'timeline-body';
+        body.innerHTML = bodyHtml;
+        li.appendChild(badge);
+        li.appendChild(body);
+        li.dataset.dateEnhanced = 'true';
       });
-    };
+    }
 
-    window.reload_time2 = function () {
-      $(".date-ul.tbc2 li").each(function () {
-        var $item = $(this);
-        var $emElements = $item.find("em");
-        var parts1;
-        var parts2;
-        var contentText;
-        var container;
+    function runEnhancements() {
+      enhanceSingleDateLists();
+      enhanceRangeDateLists();
+    }
 
-        if ($item.data("dateEnhanced") || $emElements.length !== 2) {
-          return;
-        }
-
-        parts1 = $emElements.first().text().split(".");
-        parts2 = $emElements.last().text().split(".");
-        contentText = $item.html()
-          .replace($emElements.first().prop("outerHTML"), "")
-          .replace($emElements.last().prop("outerHTML"), "")
-          .replace(/^\s*-\s*/, "")
-          .trim();
-
-        container = $("<div>")
-          .addClass("container")
-          .append(buildRibbon(parts1[0], parts1[1], parts1[2], "year"))
-          .append("<div style='width: 10px; text-align: center;'> - </div>")
-          .append(buildRibbon(parts2[0], parts2[1], parts2[2], "year2"))
-          .append($("<div>").addClass("content-div").html(contentText));
-
-        $item.html(container).data("dateEnhanced", true);
-      });
-    };
-
-    window.reload_table_dates = function () {
-      $("table.date-ul.tbc2 tbody tr td:first-child").each(function () {
-        var $cell = $(this);
-        var dateText;
-        var parts;
-        var startParts;
-        var endParts;
-        var wrapper;
-
-        if ($cell.data("dateEnhanced")) {
-          return;
-        }
-
-        dateText = $cell.text().trim();
-        parts = dateText.split(/\s*-\s*/);
-        if (parts.length !== 2) {
-          return;
-        }
-
-        startParts = parts[0].split(".");
-        endParts = parts[1].split(".");
-
-        wrapper = $("<div>")
-          .addClass("date-range-ribbon")
-          .append(buildRibbon(startParts[0], startParts[1], startParts[2], "year"))
-          .append($("<span>").addClass("date-range-separator").text("-"))
-          .append(buildRibbon(endParts[0], endParts[1], endParts[2], "year2"));
-
-        $cell.html(wrapper).data("dateEnhanced", true);
-      });
-    };
-
-    $(function () {
-      window.reload_time();
-      window.reload_time2();
-      window.reload_table_dates();
-    });
-  })(window.jQuery);
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', runEnhancements);
+    } else {
+      runEnhancements();
+    }
+  })();
 </script>
 
 <!-- Clarity Analytics -->
@@ -141,4 +113,3 @@
 </script>
 
 {% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}

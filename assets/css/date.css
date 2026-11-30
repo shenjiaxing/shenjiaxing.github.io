@@ -81,7 +81,7 @@
 .inline-flex.date-as-calendar .day,
 .inline-flex.date-as-calendar .month,
 .inline-flex.date-as-calendar .year,
-.inline-flex.date-as-calendar .year2,{
+.inline-flex.date-as-calendar .year2 {
   display: block;
   flex: 1 1 auto;
 }

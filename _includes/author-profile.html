@@ -1,217 +1,117 @@
 {% if page.author and site.data.authors[page.author] %}
-  {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
+  {% assign author = site.data.authors[page.author] %}
+{% else %}
+  {% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="http://schema.org/Person" class="profile_box" >
+<div itemscope itemtype="https://schema.org/Person" class="profile-card">
+  <div class="profile-card__header">
+    <a href="{{ '/' | relative_url }}" class="profile-card__avatar-link" aria-label="{{ author.name }}">
+      <img src="{{ author.avatar | relative_url }}" class="profile-card__avatar" alt="{{ author.name }}" width="220" height="197" itemprop="image">
+    </a>
 
-  <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}" style="margin-left: auto; margin-right: auto;">
-  </div>
-
-  <div class="author__content">
-    <h3 class="author__name" style="margin-left: auto; margin-right: auto;"><a href="/" target="_self" style="color:black">{{ author.name }}</a></h3>
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
-  </div>
-
-  <div class="author__urls-wrapper">
-    <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
-    
-    <ul class="author__urls social-icons" style="margin-left: 10%">
-      <li style="margin-top: 5%;"></li>
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
-        <!-- <li><div style="white-space: normal; margin-bottom: 1em; width: 90%; margin-left: auto;margin-right: auto"><img src="{{ site.description }}" alt="{{ site.description }}"></div></li> -->
+    <div class="profile-card__identity">
+      <h2 class="profile-card__name" itemprop="name">
+        <a href="{{ '/' | relative_url }}">{{ author.name }}</a>
+      </h2>
+      {% if author.bio %}
+        <p class="profile-card__title" itemprop="jobTitle">{{ author.bio }}</p>
       {% endif %}
-      {% if author.location %}
-        <li><i class="fas fa-fw fa-location-arrow" aria-hidden="true" style="margin-right: 0.5rem;"></i>{{ author.location }}</li>
-      {% endif %}
-      {% if author.uri %}
-        <li><span><i class="fas fa-fw fa-building" aria-hidden="true"></i> {{ author.uri }}</span></li>
-      {% endif %}
-      {% if author.pubmed %}
-        <li><i class="fas fa-phone" aria-hidden="true" style="margin-right: 0.5rem;"></i>{{ author.pubmed }}</li>
-      {% endif %}
-      {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true" style="margin-right: 0.5rem;"></i>Email</a></li>
-      {% endif %}
-      {% if author.keybase %}
-        <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
-      {% endif %}
-       {% if author.researchgate %}
-        <li><a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
-      {% endif %}
-      {% if author.twitter %}
-        <li><a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
-      {% endif %}
-      {% if author.facebook %}
-        <li><a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
-      {% endif %}
-      {% if author.google_plus %}
-        <li><a href="https://plus.google.com/+{{ author.google_plus }}"><i class="fab fa-fw fa-google-plus" aria-hidden="true"></i> Google+</a></li>
-      {% endif %}
-      {% if author.linkedin %}
-        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
-      {% endif %}
-      {% if author.dblp %}
-        <li><a href="{{ author.dblp }}"><i class="ai ai-dblp ai-fw" aria-hidden="true" style="margin-right: 0.5rem;"></i>DBLP</a></li>
-      {% endif %}
-      {% if author.xing %}
-        <li><a href="https://www.xing.com/profile/{{ author.xing }}"><i class="fab fa-fw fa-xing-square" aria-hidden="true"></i> XING</a></li>
-      {% endif %}
-      {% if author.instagram %}
-        <li><a href="https://instagram.com/{{ author.instagram }}"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
-      {% endif %}
-      {% if author.tumblr %}
-        <li><a href="https://{{ author.tumblr }}.tumblr.com"><i class="fab fa-fw fa-tumblr-square" aria-hidden="true"></i> Tumblr</a></li>
-      {% endif %}
-      {% if author.bitbucket %}
-        <li><a href="https://bitbucket.org/{{ author.bitbucket }}"><i class="fab fa-fw fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-      {% endif %}
-      {% if author.github %}
-        <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a></li>
-      {% endif %}
-      {% if author.stackoverflow %}
-        <li><a href="https://www.stackoverflow.com/users/{{ author.stackoverflow }}"><i class="fab fa-fw fa-stack-overflow" aria-hidden="true"></i> Stackoverflow</a></li>
-      {% endif %}
-      {% if author.lastfm %}
-        <li><a href="https://lastfm.com/user/{{ author.lastfm }}"><i class="fab fa-fw fa-lastfm-square" aria-hidden="true"></i> Last.fm</a></li>
-      {% endif %}
-      {% if author.dribbble %}
-        <li><a href="https://dribbble.com/{{ author.dribbble }}"><i class="fab fa-fw fa-dribbble-square" aria-hidden="true"></i> Dribbble</a></li>
-      {% endif %}
-      {% if author.pinterest %}
-        <li><a href="https://www.pinterest.com/{{ author.pinterest }}"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i> Pinterest</a></li>
-      {% endif %}
-      {% if author.foursquare %}
-        <li><a href="https://foursquare.com/{{ author.foursquare }}"><i class="fab fa-fw fa-foursquare" aria-hidden="true"></i> Foursquare</a></li>
-      {% endif %}
-      {% if author.steam %}
-        <li><a href="https://steamcommunity.com/id/{{ author.steam }}"><i class="fab fa-fw fa-steam-square" aria-hidden="true"></i> Steam</a></li>
-      {% endif %}
-      {% if author.youtube %}
-        <li><a href="https://www.youtube.com/user/{{ author.youtube }}"><i class="fab fa-fw fa-youtube" aria-hidden="true"></i> YouTube</a></li>
-      {% endif %}
-      {% if author.soundcloud %}
-        <li><a href="https://soundcloud.com/{{ author.soundcloud }}"><i class="fab fa-fw fa-soundcloud" aria-hidden="true"></i> Soundcloud</a></li>
-      {% endif %}
-      {% if author.weibo %}
-        <li><a href="https://www.weibo.com/{{ author.weibo }}"><i class="fab fa-fw fa-weibo" aria-hidden="true"></i> Weibo</a></li>
-      {% endif %}
-      {% if author.flickr %}
-        <li><a href="https://www.flickr.com/{{ author.flickr }}"><i class="fab fa-fw fa-flickr" aria-hidden="true"></i> Flickr</a></li>
-      {% endif %}
-      {% if author.codepen %}
-        <li><a href="https://codepen.io/{{ author.codepen }}"><i class="fab fa-fw fa-codepen" aria-hidden="true"></i> CodePen</a></li>
-      {% endif %}
-      {% if author.vine %}
-        <li><a href="https://vine.co/u/{{ author.vine }}"><i class="fab fa-fw fa-vine" aria-hidden="true"></i> Vine</a></li>
-      {% endif %}
-      {% if author.googlescholar %}
-        <li><a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" style="margin-right: 0.5rem;"></i>Google Scholar</a></li>
-      {% endif %}
-      {% if author.orcid %}
-        <li><a href="{{ author.orcid }}"><i class="ai ai-orcid-square ai-fw" style="margin-right: 0.5rem;"></i>ORCID</a></li>
-      {% endif %}
-      {% if author.impactstory %}
-        <li><a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw"></i> Impactstory</a></li>
-      {% endif %}
-      {% if author.wikipedia %}
-        <li><a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i> Wikipedia</a></li>
-      {% endif %}
-    </ul>
-  
-      <div class="author__urls_sm">
-      {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.keybase %}
-        <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
-      {% endif %}
-       {% if author.researchgate %}
-        <a href="{{ author.researchgate }}"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.twitter %}
-        <a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.facebook %}
-        <a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.google_plus %}
-        <a href="https://plus.google.com/+{{ author.google_plus }}"><i class="fab fa-fw fa-google-plus" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.linkedin %}
-        <a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.dblp %}
-        <a href="{{ author.dblp }}"><i class="ai ai-dblp ai-fw" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.xing %}
-        <a href="https://www.xing.com/profile/{{ author.xing }}"><i class="fab fa-fw fa-xing-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.instagram %}
-        <a href="https://instagram.com/{{ author.instagram }}"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.tumblr %}
-        <a href="https://{{ author.tumblr }}.tumblr.com"><i class="fab fa-fw fa-tumblr-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.bitbucket %}
-        <a href="https://bitbucket.org/{{ author.bitbucket }}"><i class="fab fa-fw fa-bitbucket" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.github %}
-        <a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.stackoverflow %}
-        <a href="https://www.stackoverflow.com/users/{{ author.stackoverflow }}"><i class="fab fa-fw fa-stack-overflow" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.lastfm %}
-        <a href="https://lastfm.com/user/{{ author.lastfm }}"><i class="fab fa-fw fa-lastfm-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.dribbble %}
-        <a href="https://dribbble.com/{{ author.dribbble }}"><i class="fab fa-fw fa-dribbble-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.pinterest %}
-        <a href="https://www.pinterest.com/{{ author.pinterest }}"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.foursquare %}
-        <a href="https://foursquare.com/{{ author.foursquare }}"><i class="fab fa-fw fa-foursquare" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.steam %}
-        <a href="https://steamcommunity.com/id/{{ author.steam }}"><i class="fab fa-fw fa-steam-square" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.youtube %}
-        <a href="https://www.youtube.com/user/{{ author.youtube }}"><i class="fab fa-fw fa-youtube" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.soundcloud %}
-        <a href="https://soundcloud.com/{{ author.soundcloud }}"><i class="fab fa-fw fa-soundcloud" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.weibo %}
-        <a href="https://www.weibo.com/{{ author.weibo }}"><i class="fab fa-fw fa-weibo" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.flickr %}
-        <a href="https://www.flickr.com/{{ author.flickr }}"><i class="fab fa-fw fa-flickr" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.codepen %}
-        <a href="https://codepen.io/{{ author.codepen }}"><i class="fab fa-fw fa-codepen" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.vine %}
-        <a href="https://vine.co/u/{{ author.vine }}"><i class="fab fa-fw fa-vine" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if author.googlescholar %}
-        <a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap"></i></a>
-      {% endif %}
-      {% if author.orcid %}
-        <a href="{{ author.orcid }}"><i class="ai ai-orcid-square ai-fw"></i></a>
-      {% endif %}
-      {% if author.impactstory %}
-        <a href="{{ author.impactstory }}"><i class="ai ai-impactstory ai-fw"></i></a>
-      {% endif %}
-      {% if author.wikipedia %}
-        <a href="https://en.wikipedia.org/wiki/User:{{ author.wikipedia }}"><i class="fab fa-fw fa-wikipedia-w" aria-hidden="true"></i></a>
+      {% if author.institution %}
+        <p class="profile-card__institution" itemprop="affiliation">{{ author.institution }}</p>
       {% endif %}
     </div>
   </div>
 
-  <div class="author__urls" style="margin-top: 10%">
-  <img src="images/wc.png" style="width: 90%; height: auto;"/>
+  <button
+    type="button"
+    class="profile-card__toggle"
+    aria-expanded="false"
+    aria-controls="profile-card-details"
+  >
+    <span>Contact &amp; profiles</span>
+    <span class="profile-card__toggle-chevron" aria-hidden="true">▾</span>
+  </button>
+
+  <div id="profile-card-details" class="profile-card__collapsible">
+    {% if author.roles or author.societies %}
+      <div class="profile-card__credentials">
+        {% if author.roles %}
+          <p class="profile-card__roles">{{ author.roles }}</p>
+        {% endif %}
+        {% if author.societies %}
+          <p class="profile-card__societies">{{ author.societies }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <ul class="profile-card__meta" role="list">
+      {% if author.location %}
+        <li>
+          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i>
+          <span>{{ author.location }}</span>
+        </li>
+      {% endif %}
+      {% if author.phone %}
+        <li>
+          <i class="fas fa-fw fa-phone" aria-hidden="true"></i>
+          <a href="tel:{{ author.phone | replace: ' ', '' }}">{{ author.phone }}</a>
+        </li>
+      {% endif %}
+      {% if author.email %}
+        <li>
+          <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:{{ author.email }}" itemprop="email">{{ author.email }}</a>
+        </li>
+      {% endif %}
+    </ul>
+
+    <div class="profile-card__links" aria-label="Academic profiles">
+      {% if author.googlescholar %}
+        <a class="profile-chip" href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+          <i class="ai ai-google-scholar" aria-hidden="true"></i>
+          <span>Scholar</span>
+        </a>
+      {% endif %}
+      {% if author.dblp %}
+        <a class="profile-chip" href="{{ author.dblp }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+          <i class="ai ai-dblp" aria-hidden="true"></i>
+          <span>DBLP</span>
+        </a>
+      {% endif %}
+      {% if author.orcid %}
+        <a class="profile-chip" href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+          <i class="ai ai-orcid" aria-hidden="true"></i>
+          <span>ORCID</span>
+        </a>
+      {% endif %}
+      {% if author.faculty_url %}
+        <a class="profile-chip" href="{{ author.faculty_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-university" aria-hidden="true"></i>
+          <span>Lingnan</span>
+        </a>
+      {% endif %}
+      {% if author.github %}
+        <a class="profile-chip" href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <span>GitHub</span>
+        </a>
+      {% endif %}
+      {% if author.linkedin %}
+        <a class="profile-chip" href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer" itemprop="sameAs">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+          <span>LinkedIn</span>
+        </a>
+      {% endif %}
+    </div>
+
+    <a class="profile-recruit-box" href="{{ '/rpgadmission' | relative_url }}">
+      <span class="profile-recruit-box__eyebrow">
+        <img src="{{ '/images/a2hd-icon.png' | relative_url }}" alt="" width="16" height="16">
+        A2HD Lab Openings
+      </span>
+      <strong class="profile-recruit-box__headline">PhD &amp; Postdoc Positions</strong>
+      <span class="profile-recruit-box__meta">{{ site.data.a2hd_recruitment.phd_opening }} →</span>
+    </a>
   </div>
 </div>
