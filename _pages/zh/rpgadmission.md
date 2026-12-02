@@ -78,7 +78,7 @@ author_profile: true
   <section class="recruitment-section" aria-labelledby="why-a2hd">
     <h2 id="why-a2hd">為何選擇智動實驗室？</h2>
     <p id="what-you-can-expect">你將在香港嶺南大學數據科學學院獲得緊密的一對一學術指導，並享有充足的高效能算力資源——包括至少八張 94 GB 顯存的 NVIDIA H100 NVL GPU——以及來自政府資助與產業合作項目的真實數據集。你可以自主探索感興趣的研究問題，將想法推向國際頂尖期刊與會議發表。</p>
-    <p id="selected-strengths">團隊成果持續發表於 ICML、KDD、The Web Conference（WWW）、Findings of EMNLP、ACM TOIS、IEEE TMC、IEEE TKDE、IEEE TON 及 IEEE INFOCOM 等頂尖學術平台，並獲 IEEE INFOCOM、IEEE ICNP 與 ADMA 最佳論文獎，以及日內瓦與香港國際發明展金獎。實驗室過往成員已前往電子科技大學（教授）、香港科技大學（博士）及香港大學（博士）等知名高校發展。歡迎瀏覽我們的<a href="{{ '/zh/projects' | relative_url }}">科研項目</a>與<a href="{{ '/zh/publications' | relative_url }}">論文發表</a>。</p>
+    <p id="selected-strengths">團隊成果持續發表於 AAAI、ICML、KDD、The Web Conference（WWW）、Findings of EMNLP、ACM TOIS、IEEE TMC、IEEE TKDE、IEEE TON 及 IEEE INFOCOM 等頂尖學術平台，並獲 IEEE INFOCOM、IEEE ICNP 與 ADMA 最佳論文獎，以及日內瓦與香港國際發明展金獎。實驗室過往成員已前往電子科技大學（教授）、香港科技大學（博士）及香港大學（博士）等知名高校發展。歡迎瀏覽我們的<a href="{{ '/zh/projects' | relative_url }}">科研項目</a>與<a href="{{ '/zh/publications' | relative_url }}">論文發表</a>。</p>
   </section>
 
   <section class="recruitment-section" aria-labelledby="phd-opportunities">

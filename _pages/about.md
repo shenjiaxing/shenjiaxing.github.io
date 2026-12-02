@@ -11,7 +11,7 @@ author_profile: true
 <div class="home-bio--full" markdown="1">
 Dr. Jiaxing Shen is an Assistant Professor in the [Division of Artificial Intelligence](https://www.ln.edu.hk/sds/dai){: target="_blank" rel="noopener noreferrer"} at Lingnan University, where he directs the [Adaptive AI &amp; Human Dynamics (A2HD) Lab]({{ '/a2hd' | relative_url }}) and serves as the founding Programme Director of the MSc in Data Science. His research focuses on human-centred AI, particularly adaptive intelligent systems grounded in an understanding of human behaviour and context.
 
-His work brings together generative AI, dialogue systems, and mobile and ubiquitous computing to make intelligent systems more personalised, privacy-preserving, and trustworthy in real-world settings. Applications include education, healthcare, mobility, and intelligent services. His research has appeared in leading venues including ACM TOIS, IEEE TMC, IEEE TKDE, ICML, KDD, and The Web Conference, and has been recognised with Best Paper Awards at IEEE INFOCOM and IEEE ICNP, as well as a Gold Medal at the International Exhibition of Inventions Geneva.
+His work brings together generative AI, dialogue systems, and mobile and ubiquitous computing to make intelligent systems more personalised, privacy-preserving, and trustworthy in real-world settings. Applications include education, healthcare, mobility, and intelligent services. His research has appeared in leading venues including ACM TOIS, IEEE TMC, IEEE TKDE, AAAI, ICML, KDD, and The Web Conference, and has been recognised with Best Paper Awards at IEEE INFOCOM and IEEE ICNP, as well as a Gold Medal at the International Exhibition of Inventions Geneva.
 </div>
 
 <div class="home-bio--compact" markdown="1">
@@ -152,6 +152,7 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
   <a class="section-header-row__link" href="{{ '/news' | relative_url }}">Full news archive →</a>
 </div>
 
+- *2026.12* Our paper **“Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference”** was accepted by **AAAI 2027** (CCF-A).
 - *2026.11* 🏆 Our invention **“IDShield: AI Behavioural Fingerprinting for Anonymous Dialogue Decode”** received the **Gold Award with Congratulations of the Jury** at the 6th Asia Exhibition of Innovations and Inventions Hong Kong.
 - *2026.11* 🏆 Our paper **“LLM4Rail: An LLM-Augmented Personalized Railway Services Platform”** won the **Best Paper Award** at ADMA 2026.
 - *2026.10* Our paper on combinatorial incentive mechanisms for spatial crowdsourcing was accepted by **IEEE Transactions on Networking** (CCF-A).

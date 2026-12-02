@@ -53,6 +53,7 @@ URL: {{ site.url }}/a2hd (Traditional Chinese: {{ site.url }}/zh/a2hd)
 4. **Privacy & Trust**: Investigating dialogue attribution and user re-identification risks in LLM sessions, trajectory unlearning, model watermarking/provenance, and task-dependent bias/fairness auditing.
 
 ### Flagship Systems & Benchmarks
+- **Reflection Steering** (*AAAI 2027*, CCF-A): Training-free activation-space disentanglement of reflection from general reasoning for token-efficient LLM inference (https://arxiv.org/abs/2608.25542).
 - **IDShield** (*WWW 2026*; Geneva Gold Medal & Hong Kong Gold Award with Congratulations of the Jury): AI behavioural fingerprinting and privacy auditing for unauthenticated human–LLM dialogue sessions (*The Chatbot Knows It's You*, PDF: {{ site.url }}/pdf/2026/wangchatbot.pdf).
 - **AutoRepairBench** (*CIKM 2026*): Benchmarking long-tailed, safety-critical automotive repair reasoning with real industrial diagnostic cases (PDF: {{ site.url }}/pdf/2026/zuo2026autorepairbench.pdf).
 - **LLM4Rail** (*ADMA 2026 Best Paper Award*): LLM-augmented personalised railway services platform bridging domain constraints and passenger assistance (DOI: https://doi.org/10.1007/978-981-92-7735-3_27).

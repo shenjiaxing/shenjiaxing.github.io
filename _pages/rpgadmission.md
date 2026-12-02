@@ -77,7 +77,7 @@ author_profile: true
   <section class="recruitment-section" aria-labelledby="why-a2hd">
     <h2 id="why-a2hd">Why A2HD?</h2>
     <p id="what-you-can-expect">You’ll receive close mentorship in Lingnan University’s School of Data Science and have access to high-performance computing resources—including at least eight NVIDIA H100 NVL (94 GB) GPUs—as well as real-world datasets from funded academic and industry projects. You can shape your own research questions and develop your work for top-tier publication.</p>
-    <p id="selected-strengths">Our work has appeared in ICML, KDD, The Web Conference (WWW), Findings of EMNLP, ACM TOIS, IEEE TMC, IEEE TKDE, IEEE TON, and IEEE INFOCOM, with Best Paper Awards at IEEE INFOCOM, IEEE ICNP, and ADMA, plus Gold Medals at Geneva and Hong Kong invention exhibitions. Former members have gone on to faculty and PhD positions at UESTC, HKUST, and HKU. Explore our <a href="{{ '/projects' | relative_url }}">projects</a> and <a href="{{ '/publications' | relative_url }}">publications</a>.</p>
+    <p id="selected-strengths">Our work has appeared in AAAI, ICML, KDD, The Web Conference (WWW), Findings of EMNLP, ACM TOIS, IEEE TMC, IEEE TKDE, IEEE TON, and IEEE INFOCOM, with Best Paper Awards at IEEE INFOCOM, IEEE ICNP, and ADMA, plus Gold Medals at Geneva and Hong Kong invention exhibitions. Former members have gone on to faculty and PhD positions at UESTC, HKUST, and HKU. Explore our <a href="{{ '/projects' | relative_url }}">projects</a> and <a href="{{ '/publications' | relative_url }}">publications</a>.</p>
   </section>
 
   <section class="recruitment-section" aria-labelledby="phd-opportunities">

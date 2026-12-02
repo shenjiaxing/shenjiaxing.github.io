@@ -51,7 +51,7 @@ author_profile: true
     <section class="pub-year-section" id="year-{{ group.slug }}" data-year-group="{{ group.slug }}">
       <h2 class="pub-year-heading">
         <span>{{ group.label }}</span>
-        <span class="pub-year-count" data-year-count>{{ group.items | size }} papers</span>
+        <span class="pub-year-count" data-year-count>{{ group.items | size }} {% if group.items.size == 1 %}paper{% else %}papers{% endif %}</span>
       </h2>
 
       <ol class="pub-list" role="list">

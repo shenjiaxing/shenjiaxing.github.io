@@ -10,6 +10,7 @@ author_profile: true
 <h1>動態與新聞</h1>
 
 <h2>2026</h2>
+- *2026.12* 論文 “Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference” 被 **AAAI 2027** 錄用。
 - *2026.11* 🏆 發明項目「IDShield：面向匿名對話解碼的 AI 行為指紋技術」榮獲第六屆香港亞洲創新發明展覽會**評審團嘉許金獎**。
 - *2026.11* 🏆 論文 “LLM4Rail: An LLM-Augmented Personalized Railway Services Platform” 榮獲 **ADMA 2026 最佳論文獎**。
 - *2026.10* 論文 “Combinatorial Incentive Mechanism for Bundling Task Assignment in Spatial Crowdsourcing with Non-stationary Agents” 被 **IEEE Transactions on Networking** 錄用。

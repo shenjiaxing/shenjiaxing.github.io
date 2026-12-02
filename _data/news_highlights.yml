@@ -1,3 +1,8 @@
+- id: "news-2026-12-aaai27-reflection-steering"
+  date: "2026-12-03T00:00:00+08:00"
+  title: "Paper Accepted at AAAI 2027 (CCF-A)"
+  summary: "Our paper 'Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference' was accepted by the AAAI Conference on Artificial Intelligence (AAAI 2027)."
+  url: "/publications#pub-hu2026reflection"
 - id: "news-2026-11-idshield-hk"
   date: "2026-11-15T00:00:00+08:00"
   title: "IDShield Wins Gold Award with Congratulations of the Jury in Hong Kong"

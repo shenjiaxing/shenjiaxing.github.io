@@ -12,7 +12,7 @@ author_profile: true
 <div class="home-bio--full" markdown="1">
 沈家星博士現任香港嶺南大學數據科學學院[人工智能學部](https://www.ln.edu.hk/sds/dai){: target="_blank" rel="noopener noreferrer"}助理教授，擔任[智動實驗室（A2HD Lab）]({{ '/zh/a2hd' | relative_url }})主任及數據科學理學碩士（MSc in Data Science）創始課程主任。其研究聚焦於以人為本的人工智能（Human-Centred AI），特別是建基於人類行為與情境理解的自適應智能系統。
 
-他的研究結合生成式人工智能、對話系統與移動及普適計算，致力於讓智能系統在真實場景中更加個人化、保護私隱且值得信賴，應用涵蓋教育、醫療健康、智慧出行與智能服務。其研究成果發表於 ACM TOIS、IEEE TMC、IEEE TKDE、ICML、KDD、The Web Conference（WWW）等頂尖期刊與會議，並獲頒 IEEE INFOCOM 及 IEEE ICNP 最佳論文獎，以及日內瓦國際發明展金獎。
+他的研究結合生成式人工智能、對話系統與移動及普適計算，致力於讓智能系統在真實場景中更加個人化、保護私隱且值得信賴，應用涵蓋教育、醫療健康、智慧出行與智能服務。其研究成果發表於 ACM TOIS、IEEE TMC、IEEE TKDE、AAAI、ICML、KDD、The Web Conference（WWW）等頂尖期刊與會議，並獲頒 IEEE INFOCOM 及 IEEE ICNP 最佳論文獎，以及日內瓦國際發明展金獎。
 </div>
 
 <div class="home-bio--compact" markdown="1">
@@ -153,6 +153,7 @@ author_profile: true
   <a class="section-header-row__link" href="{{ '/zh/news' | relative_url }}">查看全部動態 →</a>
 </div>
 
+- *2026.12* 論文 **“Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference”** 被 **AAAI 2027**（CCF-A）錄用。
 - *2026.11* 🏆 發明項目 **「IDShield：面向匿名對話解碼的 AI 行為指紋技術」** 榮獲第六屆香港亞洲創新發明展覽會**評審團嘉許金獎**。
 - *2026.11* 🏆 論文 **“LLM4Rail: An LLM-Augmented Personalized Railway Services Platform”** 榮獲 **ADMA 2026 最佳論文獎**。
 - *2026.10* 關於非平穩智能體空間眾包組合激勵機制的論文被 **IEEE Transactions on Networking**（CCF-A）錄用。
