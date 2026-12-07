@@ -102,9 +102,10 @@ URL: {{ site.url }}/rpgadmission (Traditional Chinese: {{ site.url }}/zh/rpgadmi
 
 ## 5. Funded Research Projects (Highlights)
 
-Total secured funding as PI/Co-PI: **HK$5.58 million+** across **26 funded projects** (RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU). Full table: {{ site.url }}/projects
+Total secured funding as PI/Co-PI: **HK$5.70 million+** across **27 funded projects** (RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU). Full table: {{ site.url }}/projects
 
 - **2027.01 – 2029.12** | *A Comprehensive Framework for Personality-Aware Conversational AI: Data, Recognition, Induction, and Validation* | HK$662,234 | PI | RGC GRF
+- **2027.01 – 2028.06** | *Evidence Before Agreement: Strengthening Students’ Critical Reasoning through an Interactive Learning Lab on AI Sycophancy* | HK$118,800 | PI | Lingnan University
 - **2026.10 – 2029.06** | *Cross-University Common Core AI Literacy Network: Human-Centred, Responsible and Personalised Generative AI Learning* (IICA with PolyU, HKUST, EdUHK; total HK$1,310,000; under official UGC approval) | HK$600,000 (LU Lead portion) | PI (Lead) | UGC FITE
 - **2026.10 – 2027.12** | *Research Matching Grant* | HK$195,652 | PI | RGC
 - **2026.10 – 2027.12** | *Donation for AI-Empowered Intelligent Automotive Diagnostic Services* | HK$300,000 | PI | Industry
@@ -128,7 +129,7 @@ Full details: {{ site.url }}/service and {{ site.url }}/teaching
 - **Conference & Workshop Organization**: ICAIT 2026 Workshop (Digital Twin-Augmented LLM Agents), IEEE ICDM 2026 Workshop (HDAI 2026), IEEE MASS 2026 Workshop (NMIC 2026), BESC 2026 & 2024, GPC 2025.
 - **Technical Program Committees**: AAAI (2026, 2027), IEEE INFOCOM (2027), ACM WWW (2026), ACM MM (2026), ACM CIKM (2026), IEEE ICDM (2026), DASFAA (2027), BESC (2025), ICDSC (2025), IEEE MASS (2022).
 - **Selected Courses Taught**:
-  - Lingnan University: CDS536 Data Science Projects (PG), CDS529 Project for AI & Business Analytics (PG), CCC8015 Generative Artificial Intelligence (UG Common Core, Coordinator), BUS1102 Statistics for Business (UG), CDS4004 Web Technologies and Social Networks (UG).
+  - Lingnan University: CDS536 Data Science Project (PG, MScDS, 2025 T2 & 2026/27 T2), CDS529 Project for AI & Business Analytics (PG, MScAIBA, 2022–2026/27 T2), CDS553 Smart City Project (PG, MScSCTA, 2026/27 T2), CCC8015 Generative Artificial Intelligence (UG Common Core, Coordinator), BUS1102 Statistics for Business (UG), CDS4004 Web Technologies and Social Networks (UG).
   - PolyU: COMP4442 Service and Cloud Computing, COMP4911 Capstone Project, COMP1011 Programming Fundamentals.
 
 ---

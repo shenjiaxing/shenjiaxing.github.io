@@ -28,7 +28,7 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
     <span class="home-stat__label">Best Paper Awards</span>
   </a>
   <a class="home-stat" href="{{ '/projects' | relative_url }}">
-    <span class="home-stat__value">HK$5.58M</span>
+    <span class="home-stat__value">HK$5.70M</span>
     <span class="home-stat__label">PI / Co-PI Research Funding</span>
   </a>
   <a class="home-stat" href="{{ '/a2hd' | relative_url }}">

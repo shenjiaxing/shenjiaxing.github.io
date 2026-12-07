@@ -12,7 +12,7 @@ permalink: /llms.txt
 - **Position**: Assistant Professor, Division of Artificial Intelligence, School of Data Science, Lingnan University, Hong Kong
 - **Leadership**: Director, Adaptive AI & Human Dynamics (A2HD) Lab; Founding Programme Director, MSc in Data Science (MScDS); Common Core Course Coordinator, Generative Artificial Intelligence (CCC8015)
 - **Contact**: {{ site.author.email }} | {{ site.author.phone }} | {{ site.author.location }}
-- **Research Output**: {{ site.data.publications.counts.total }} peer-reviewed publications ({{ site.data.publications.counts.ccfa }} CCF-A, {{ site.data.publications.counts.awards }} award-winning papers), HK$5.58M+ in secured PI/Co-PI funding across 26 projects, and Gold Medals at Geneva and Hong Kong international invention exhibitions (*IDShield*).
+- **Research Output**: {{ site.data.publications.counts.total }} peer-reviewed publications ({{ site.data.publications.counts.ccfa }} CCF-A, {{ site.data.publications.counts.awards }} award-winning papers), HK$5.70M+ in secured PI/Co-PI funding across 27 projects, and Gold Medals at Geneva and Hong Kong international invention exhibitions (*IDShield*).
 - **Recruitment**: PhD openings ({{ site.data.a2hd_recruitment.phd_opening }}) and Postdoctoral Fellow enquiries welcome; lab computing includes at least 8× NVIDIA H100 NVL (94 GB) GPUs.
 
 ## Core Pages (English)
@@ -20,7 +20,7 @@ permalink: /llms.txt
 - [Home & Biography]({{ site.url }}/): Academic profile, selected publications, recent news, positions, education, and honors.
 - [A2HD Lab]({{ site.url }}/a2hd): Research map across 4 directions (Human Dynamics, Adaptive Intelligence, Domain-Specific Evaluation, Privacy & Trust), flagship systems & benchmarks, and lab members/alumni.
 - [Publications]({{ site.url }}/publications): Complete list of {{ site.data.publications.counts.total }} peer-reviewed publications with venues, tiers, awards, PDFs, DOIs, and BibTeX.
-- [Projects & Funding]({{ site.url }}/projects): 26 funded research projects totaling HK$5.58M+ from RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU.
+- [Projects & Funding]({{ site.url }}/projects): 27 funded research projects totaling HK$5.70M+ from RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU.
 - [Join the A2HD Lab (PhD & Postdoc)]({{ site.url }}/rpgadmission): Current openings, compute/data resources, qualifications, and application instructions.
 - [Academic Service]({{ site.url }}/service): University leadership, Youth Editorial Board appointments (BDMA; Journal of Wuhan University Natural Science Edition), guest editorships, workshop organization, TPCs, and journal reviewing.
 - [Teaching]({{ site.url }}/teaching): Courses taught at Lingnan University and PolyU, plus Lingnan University Teaching Excellence Awards (2025/26 Winner, 2023/24 Merit).

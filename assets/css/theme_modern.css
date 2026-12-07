@@ -1653,6 +1653,167 @@ html[data-theme="dark"] .theme-toggle__icon-sun {
   margin-top: 0.16rem;
 }
 
+.course-card__actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+}
+
+/* MSc Project Topics for Student Reference (Teaching Page) */
+.project-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0.65rem 0 1.85rem;
+  scroll-margin-top: 5rem;
+}
+
+.project-topic {
+  padding: 1.05rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.project-topic__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.project-topic__badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.project-topic__title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.42;
+  color: var(--ink-primary);
+  margin: 0 0 0.35rem !important;
+}
+
+.project-topic__summary {
+  font-size: 0.87rem;
+  line-height: 1.56;
+  color: var(--ink-secondary);
+  margin: 0 0 0.55rem !important;
+}
+
+.project-topic__metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.95rem;
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 0.6rem;
+}
+
+.project-topic__metrics strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.project-topic__details {
+  margin-top: 0.35rem;
+}
+
+.project-topic__summary-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.project-topic__summary-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.project-topic__summary-toggle::before {
+  content: "▸";
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.project-topic__details[open] .project-topic__summary-toggle::before {
+  transform: rotate(90deg);
+}
+
+.project-topic__summary-toggle:hover {
+  color: var(--navy-hover);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.project-topic__body {
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.86rem;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.project-topic__body h4 {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  margin: 0.95rem 0 0.35rem;
+}
+
+.project-topic__body h4:first-child {
+  margin-top: 0;
+}
+
+.project-topic__body p {
+  font-size: 0.86rem;
+  margin: 0 0 0.65rem;
+}
+
+.project-topic__body ul,
+.project-topic__body ol {
+  margin: 0.25rem 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.project-topic__body li {
+  margin-bottom: 0.3rem;
+}
+
+.project-topic__figure {
+  margin: 0.9rem 0 0.4rem;
+}
+
+.project-topic__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+}
+
+.project-topic__figcaption {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 0.4rem;
+  line-height: 1.42;
+}
+
 /* ==========================================================================
    Acknowledgements / Supporting Logos
    ========================================================================== */

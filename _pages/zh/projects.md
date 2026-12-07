@@ -9,15 +9,15 @@ author_profile: true
 
 <h1>科研項目與資助</h1>
 
-<p>沈家星博士作為項目負責人（PI）及共同負責人（Co-PI），累計獲得超過 <strong>558 萬港元</strong>、共 26 項科研資助，涵蓋個人化對話式人工智能、大語言模型私隱與可信安全、知識圖譜驅動的工業診斷、智慧出行及自適應教育人工智能等方向。</p>
+<p>沈家星博士作為項目負責人（PI）及共同負責人（Co-PI），累計獲得超過 <strong>570 萬港元</strong>、共 27 項科研資助，涵蓋個人化對話式人工智能、大語言模型私隱與可信安全、知識圖譜驅動的工業診斷、智慧出行及自適應教育人工智能等方向。</p>
 
 <div class="kpi-grid" aria-label="資助概覽">
   <div class="kpi-card">
-    <div class="kpi-card__num">HK$5.58M</div>
+    <div class="kpi-card__num">HK$5.70M</div>
     <div class="kpi-card__label">累計獲批科研經費</div>
   </div>
   <div class="kpi-card">
-    <div class="kpi-card__num">26</div>
+    <div class="kpi-card__num">27</div>
     <div class="kpi-card__label">獲批科研項目</div>
   </div>
   <div class="kpi-card">
@@ -134,6 +134,13 @@ author_profile: true
       </tr>
     </thead>
     <tbody>
+      <tr>
+        <td class="grants-table__period"><span class="grants-table__period-start">2027.01 –</span> <span class="grants-table__period-end">2028.06</span></td>
+        <td><span class="grants-table__title">Evidence Before Agreement: Strengthening Students’ Critical Reasoning through an Interactive Learning Lab on AI Sycophancy</span></td>
+        <td class="grants-table__amount">118,800</td>
+        <td>PI</td>
+        <td>嶺南大學</td>
+      </tr>
       <tr>
         <td class="grants-table__period"><span class="grants-table__period-start">2026.09 –</span> <span class="grants-table__period-end">2027.08</span></td>
         <td><span class="grants-table__title">Prompt-Enhanced Logit Adaptation for Transferable Personality-Trait Steering in Large Language Models</span></td>
