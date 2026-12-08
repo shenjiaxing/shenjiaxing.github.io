@@ -152,6 +152,7 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
   <a class="section-header-row__link" href="{{ '/news' | relative_url }}">Full news archive →</a>
 </div>
 
+- *2026.12* Two papers—**“SwiftCF: Toward Efficient Per-Flow Cardinality Measurement via Unpromising Flow Filtering”** and **“Towards Routing- and Distribution-Agnostic Per-Flow Spread Measurement in Bounded Memory”**—were accepted by **IEEE INFOCOM 2027** (CCF-A).
 - *2026.12* Our paper **“Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference”** was accepted by **AAAI 2027** (CCF-A).
 - *2026.11* 🏆 Our invention **“IDShield: AI Behavioural Fingerprinting for Anonymous Dialogue Decode”** received the **Gold Award with Congratulations of the Jury** at the 6th Asia Exhibition of Innovations and Inventions Hong Kong.
 - *2026.11* 🏆 Our paper **“LLM4Rail: An LLM-Augmented Personalized Railway Services Platform”** won the **Best Paper Award** at ADMA 2026.

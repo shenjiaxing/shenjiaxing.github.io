@@ -153,6 +153,7 @@ author_profile: true
   <a class="section-header-row__link" href="{{ '/zh/news' | relative_url }}">查看全部動態 →</a>
 </div>
 
+- *2026.12* 兩篇論文 **“SwiftCF: Toward Efficient Per-Flow Cardinality Measurement via Unpromising Flow Filtering”** 與 **“Towards Routing- and Distribution-Agnostic Per-Flow Spread Measurement in Bounded Memory”** 被 **IEEE INFOCOM 2027**（CCF-A）錄用。
 - *2026.12* 論文 **“Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference”** 被 **AAAI 2027**（CCF-A）錄用。
 - *2026.11* 🏆 發明項目 **「IDShield：面向匿名對話解碼的 AI 行為指紋技術」** 榮獲第六屆香港亞洲創新發明展覽會**評審團嘉許金獎**。
 - *2026.11* 🏆 論文 **“LLM4Rail: An LLM-Augmented Personalized Railway Services Platform”** 榮獲 **ADMA 2026 最佳論文獎**。
