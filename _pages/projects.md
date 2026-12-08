@@ -8,15 +8,15 @@ author_profile: true
 
 <h1>Projects &amp; Funding</h1>
 
-<p>As Principal Investigator (PI) and Co-PI, Dr. Jiaxing Shen has secured over <strong>HK$5.70 million</strong> across 27 funded projects spanning personalised conversational AI, LLM privacy and trustworthiness, knowledge-graph-driven industrial diagnostics, intelligent mobility, and adaptive educational AI.</p>
+<p>As Principal Investigator (PI) and Co-PI, Dr. Jiaxing Shen has secured <strong>HK$6.30 million</strong> across 28 funded projects spanning personalised conversational AI, LLM privacy and trustworthiness, knowledge-graph-driven industrial diagnostics, intelligent mobility, and adaptive educational AI.</p>
 
 <div class="kpi-grid" aria-label="Funding summary">
   <div class="kpi-card">
-    <div class="kpi-card__num">HK$5.70M</div>
+    <div class="kpi-card__num">HK$6.30M</div>
     <div class="kpi-card__label">Total Secured Funding (PI / Co-PI)</div>
   </div>
   <div class="kpi-card">
-    <div class="kpi-card__num">27</div>
+    <div class="kpi-card__num">28</div>
     <div class="kpi-card__label">Funded Research Projects</div>
   </div>
   <div class="kpi-card">

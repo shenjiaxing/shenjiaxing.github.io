@@ -29,7 +29,7 @@ author_profile: true
     <span class="home-stat__label">最佳論文獎</span>
   </a>
   <a class="home-stat" href="{{ '/zh/projects' | relative_url }}">
-    <span class="home-stat__value">HK$5.70M</span>
+    <span class="home-stat__value">HK$6.30M</span>
     <span class="home-stat__label">主持及參與科研經費</span>
   </a>
   <a class="home-stat" href="{{ '/zh/a2hd' | relative_url }}">

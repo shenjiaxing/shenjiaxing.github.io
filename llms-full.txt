@@ -102,7 +102,7 @@ URL: {{ site.url }}/rpgadmission (Traditional Chinese: {{ site.url }}/zh/rpgadmi
 
 ## 5. Funded Research Projects (Highlights)
 
-Total secured funding as PI/Co-PI: **HK$5.70 million+** across **27 funded projects** (RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU). Full table: {{ site.url }}/projects
+Total secured funding as PI/Co-PI: **HK$6.30 million** across **28 funded projects** (RGC, UGC, JHMUA, industry partners, Lingnan University, and PolyU). Full table: {{ site.url }}/projects
 
 - **2027.01 – 2029.12** | *A Comprehensive Framework for Personality-Aware Conversational AI: Data, Recognition, Induction, and Validation* | HK$662,234 | PI | RGC GRF
 - **2027.01 – 2028.06** | *Evidence Before Agreement: Strengthening Students’ Critical Reasoning through an Interactive Learning Lab on AI Sycophancy* | HK$118,800 | PI | Lingnan University

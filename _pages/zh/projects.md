@@ -9,15 +9,15 @@ author_profile: true
 
 <h1>科研項目與資助</h1>
 
-<p>沈家星博士作為項目負責人（PI）及共同負責人（Co-PI），累計獲得超過 <strong>570 萬港元</strong>、共 27 項科研資助，涵蓋個人化對話式人工智能、大語言模型私隱與可信安全、知識圖譜驅動的工業診斷、智慧出行及自適應教育人工智能等方向。</p>
+<p>沈家星博士作為項目負責人（PI）及共同負責人（Co-PI），累計獲得 <strong>630 萬港元</strong>、共 28 項科研資助，涵蓋個人化對話式人工智能、大語言模型私隱與可信安全、知識圖譜驅動的工業診斷、智慧出行及自適應教育人工智能等方向。</p>
 
 <div class="kpi-grid" aria-label="資助概覽">
   <div class="kpi-card">
-    <div class="kpi-card__num">HK$5.70M</div>
+    <div class="kpi-card__num">HK$6.30M</div>
     <div class="kpi-card__label">累計獲批科研經費</div>
   </div>
   <div class="kpi-card">
-    <div class="kpi-card__num">27</div>
+    <div class="kpi-card__num">28</div>
     <div class="kpi-card__label">獲批科研項目</div>
   </div>
   <div class="kpi-card">
