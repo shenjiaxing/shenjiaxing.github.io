@@ -123,6 +123,7 @@ Dr. Jiaxing Shen directs the [Adaptive AI &amp; Human Dynamics Lab]({{ '/a2hd' |
       <p class="featured-paper__authors">Haoxuan Kou, Wenxuan Wang, Zirui Liu, <strong>Jiaxing Shen*</strong></p>
     </div>
     <div class="featured-paper__actions">
+      <a class="action-link" href="{{ '/pdf/2026/kou2026pela.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
       <a class="action-link" href="https://aclanthology.org/2026.findings-emnlp.795/" target="_blank" rel="noopener noreferrer">Paper</a>
       <a class="action-link" href="{{ '/publications#pub-kou2026pela' | relative_url }}">Details</a>
     </div>
